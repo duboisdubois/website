@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16597,
+        "followersCount": 16601,
         "followingCount": 986,
-        "statusesCount": 30987,
-        "likeCount": 87945,
+        "statusesCount": 30989,
+        "likeCount": 87979,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "4c1c0304-522b-44b4-a570-94316507e69b"
+        "requestId": "6211f0ba-d5fd-4c39-b283-a0ce31eeb1ce"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 380,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 101442,
+          "viewCount": 101452,
           "quoteCount": 9,
           "bookmarkCount": 25,
           "media": [
@@ -67,6 +67,83 @@
           "retweetedPost": null
         },
         {
+          "id": "2126824166968242571",
+          "text": "RT @AaronGuhreen: Check out these election results.\n\nCD13 - @HugoForCD13  \nCD1 - @EunissesH \nCD14 - @YsabelJuradoLA \n\nAll three endorsed Ba…",
+          "url": "https://x.com/UnrigLA/status/2126824166968242571",
+          "lang": "en",
+          "createdAt": "2026-11-28T23:42:50.000Z",
+          "conversationId": "2126824166968242571",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16601,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 23,
+          "replyCount": 0,
+          "viewCount": 47,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "AaronGuhreen",
+              "HugoForCD13",
+              "EunissesH",
+              "YsabelJuradoLA"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2126682462600511897",
+            "text": "Check out these election results.\n\nCD13 - @HugoForCD13  \nCD1 - @EunissesH \nCD14 - @YsabelJuradoLA \n\nAll three endorsed Bass. Miles and miles out of step with their constituents. \n\nWhat were they thinking? https://t.co/701Jvd7z4f",
+            "url": "https://x.com/AaronGuhreen/status/2126682462600511897",
+            "lang": "en",
+            "createdAt": "2026-11-28T14:19:45.000Z",
+            "conversationId": "2126682462600511897",
+            "inReplyToId": null,
+            "author": {
+              "id": "1394344342542708738",
+              "username": "AaronGuhreen",
+              "name": "Aaron Green",
+              "verified": false,
+              "followersCount": 4527,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1394346147892797444/w1mM1GvV_normal.jpg"
+            },
+            "likeCount": 245,
+            "retweetCount": 23,
+            "replyCount": 13,
+            "viewCount": 11347,
+            "quoteCount": 5,
+            "bookmarkCount": 18,
+            "media": [
+              {
+                "id": "2126682154851835904",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYN-JvYbIAAfc02.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [
+                "HugoForCD13",
+                "EunissesH",
+                "YsabelJuradoLA"
+              ],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2126524703921881122",
           "text": "RT @TheBasinLA: Our election map is now live and final! https://t.co/0VLiPSib9m",
           "url": "https://x.com/UnrigLA/status/2126524703921881122",
@@ -79,13 +156,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 44,
+          "retweetCount": 46,
           "replyCount": 0,
-          "viewCount": 49,
+          "viewCount": 51,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -118,15 +195,15 @@
               "username": "TheBasinLA",
               "name": "The Basin",
               "verified": true,
-              "followersCount": 4658,
+              "followersCount": 4934,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2088649543797673984/7FDzeNgM_normal.jpg"
             },
-            "likeCount": 318,
-            "retweetCount": 44,
-            "replyCount": 3,
-            "viewCount": 27913,
-            "quoteCount": 13,
-            "bookmarkCount": 59,
+            "likeCount": 356,
+            "retweetCount": 46,
+            "replyCount": 5,
+            "viewCount": 35505,
+            "quoteCount": 15,
+            "bookmarkCount": 69,
             "media": [
               {
                 "id": "2126523286041579520",
@@ -156,13 +233,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 1,
           "replyCount": 0,
-          "viewCount": 55,
+          "viewCount": 57,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -188,13 +265,13 @@
               "username": "small_big_pony",
               "name": "🌈plushpony⚡",
               "verified": false,
-              "followersCount": 587,
+              "followersCount": 586,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2124363317347258368/peHZBdHR_normal.jpg"
             },
             "likeCount": 6,
             "retweetCount": 1,
             "replyCount": 1,
-            "viewCount": 382,
+            "viewCount": 419,
             "quoteCount": 0,
             "bookmarkCount": 0,
             "media": [],
@@ -219,14 +296,14 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 69,
           "retweetCount": 8,
-          "replyCount": 9,
-          "viewCount": 9818,
-          "quoteCount": 10,
+          "replyCount": 10,
+          "viewCount": 10324,
+          "quoteCount": 11,
           "bookmarkCount": 7,
           "media": [
             {
@@ -255,13 +332,13 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16601,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
             "likeCount": 42,
             "retweetCount": 5,
             "replyCount": 5,
-            "viewCount": 11084,
+            "viewCount": 11272,
             "quoteCount": 4,
             "bookmarkCount": 3,
             "media": [
@@ -294,13 +371,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 13,
+          "likeCount": 14,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 931,
+          "viewCount": 968,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -344,15 +421,15 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16601,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
             "likeCount": 142,
             "retweetCount": 29,
             "replyCount": 16,
-            "viewCount": 13738,
+            "viewCount": 13779,
             "quoteCount": 5,
-            "bookmarkCount": 31,
+            "bookmarkCount": 32,
             "media": [
               {
                 "id": "2119919986269634560",
@@ -395,13 +472,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 80,
           "replyCount": 0,
-          "viewCount": 58,
+          "viewCount": 59,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -430,10 +507,10 @@
               "followersCount": 7837,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1006337646908456960/2WuLT-1m_normal.jpg"
             },
-            "likeCount": 277,
+            "likeCount": 289,
             "retweetCount": 80,
             "replyCount": 9,
-            "viewCount": 29578,
+            "viewCount": 31103,
             "quoteCount": 16,
             "bookmarkCount": 25,
             "media": [],
@@ -460,13 +537,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 7138,
           "replyCount": 0,
-          "viewCount": 60,
+          "viewCount": 61,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -499,15 +576,15 @@
               "username": "RedistrictNet",
               "name": "The Redistrict Network",
               "verified": true,
-              "followersCount": 16146,
+              "followersCount": 16141,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1849852216389271555/ZjIQYaJU_normal.jpg"
             },
-            "likeCount": 51477,
+            "likeCount": 51476,
             "retweetCount": 7138,
             "replyCount": 194,
-            "viewCount": 3516040,
+            "viewCount": 3516043,
             "quoteCount": 380,
-            "bookmarkCount": 1218,
+            "bookmarkCount": 1217,
             "media": [
               {
                 "id": "1727435181458427904",
@@ -537,13 +614,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 812,
           "replyCount": 0,
-          "viewCount": 64,
+          "viewCount": 65,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -572,12 +649,12 @@
               "followersCount": 2483,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1593754039073767426/rZ9VR4gi_normal.jpg"
             },
-            "likeCount": 17752,
+            "likeCount": 17748,
             "retweetCount": 812,
             "replyCount": 42,
-            "viewCount": 255388,
+            "viewCount": 255634,
             "quoteCount": 8,
-            "bookmarkCount": 446,
+            "bookmarkCount": 445,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -600,13 +677,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16601,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 67,
+          "viewCount": 68,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -645,7 +722,7 @@
             "likeCount": 31,
             "retweetCount": 2,
             "replyCount": 1,
-            "viewCount": 1710,
+            "viewCount": 1733,
             "quoteCount": 0,
             "bookmarkCount": 2,
             "media": [
@@ -663,79 +740,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2125809786264625233",
-          "text": "Just complete BS. The Police Protective League spent $0 against Pratt. \n\nThey wanted a Pratt runoff so badly they spent $200k trying to boost Rae Huang in an effort to squeeze Nithya Raman out of the runoff.",
-          "url": "https://x.com/UnrigLA/status/2125809786264625233",
-          "lang": "en",
-          "createdAt": "2026-11-26T04:32:03.000Z",
-          "conversationId": "2125809786264625233",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16597,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 64,
-          "retweetCount": 7,
-          "replyCount": 2,
-          "viewCount": 3204,
-          "quoteCount": 0,
-          "bookmarkCount": 8,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2125805419381530904",
-            "text": "I told you. This is just the tip of the iceberg. A lot of the political consultants want you to lose. The Police Union spent millions doing ads against me in the primary, then they were freaking out and spent millions trying to beat Raman. It's all a grift. https://t.co/29qc22X0no",
-            "url": "https://x.com/spencerpratt/status/2125805419381530904",
-            "lang": "en",
-            "createdAt": "2026-11-26T04:14:42.000Z",
-            "conversationId": "2125805419381530904",
-            "inReplyToId": null,
-            "author": {
-              "id": "23395456",
-              "username": "spencerpratt",
-              "name": "Spencer Pratt",
-              "verified": true,
-              "followersCount": 1480606,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2087563439225159680/pRMJRkqz_normal.jpg"
-            },
-            "likeCount": 16172,
-            "retweetCount": 3105,
-            "replyCount": 266,
-            "viewCount": 538425,
-            "quoteCount": 55,
-            "bookmarkCount": 738,
-            "media": [
-              {
-                "id": "2125805416760115200",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYBgw3eWgAAkpKA.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
-          "retweetedPost": null
         }
       ],
       "meta": {
-        "requestId": "bca2ae01-2101-4ba6-9a80-c7b1a9604bab",
-        "nextCursor": "v2.1cqwhIB9i1bWwznTNnx0im8dIP2nbDEm9yj8fUBnaRtWeYrmrd9JEeCIFchEYljzyQx9WcxqBHJFqenPK_EgK4lOEOqJDSP8DA5YaqBAQBaFUGIv9NAofs_THf2DEw"
+        "requestId": "b136dc6e-94ea-4fb9-8421-982c1dd288a7",
+        "nextCursor": "v2.yGff9xk7MGgSmH7V7btlEXjnljox3opMDgmveV5DRDiuogi18u_v4rGIrYSeGYYHGoGi4DGbI7XYcca-iAejuOPWHAN83L433HSIdzweu86kRbj5EzEXPoVDkraT1g"
       }
     }
   },
@@ -762,7 +771,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "ccbbf108-c51a-4f70-87d5-b3b32a899e10"
+        "requestId": "f1fc694f-5d40-4fe4-84b3-575c43703363"
       }
     },
     "posts": {
@@ -1115,7 +1124,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4679,
+              "followersCount": 4673,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1183,7 +1192,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 214646,
+              "followersCount": 214327,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1244,8 +1253,8 @@
         }
       ],
       "meta": {
-        "requestId": "76c38327-b9d2-4cd8-8bfa-6fd65e654dc0",
-        "nextCursor": "v2.etJGOMtLkCvI0WuUwpvAZQC2gUt0wKrlNDXh0LKxt0f20flAOCqejNDY2ssZbObjaiiV_8MSLaeM5sXQsLaJjBGCq89QotTZkayeudoVy-ORe6Rn-UzMRWmEuBSykA"
+        "requestId": "d137546f-7e18-4baa-8aff-6198310cfce2",
+        "nextCursor": "v2.mYlcA3gjDgiXDW8VIbZAV3I0yeHTIvA6_1Bnqg5MVlrkbeP4dYOmNu7ZGG-B-Q82drJkPl-XMHv53CTci4tkLnJhTNRS4V9V5-l-bXptc3tztWNNI8Xk2GpNOYPm_g"
       }
     }
   }
