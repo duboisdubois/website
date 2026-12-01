@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16596,
         "followingCount": 986,
-        "statusesCount": 30994,
-        "likeCount": 88001,
+        "statusesCount": 31006,
+        "likeCount": 88038,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "cdcb497f-ca2f-47da-999e-b52c36997a73"
+        "requestId": "49550bdf-7e4d-417f-8019-62b7eff3df1d"
       }
     },
     "posts": {
@@ -46,9 +46,9 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 101495,
+          "viewCount": 101569,
           "quoteCount": 9,
-          "bookmarkCount": 25,
+          "bookmarkCount": 24,
           "media": [
             {
               "id": "1938684966671667200",
@@ -67,89 +67,12 @@
           "retweetedPost": null
         },
         {
-          "id": "2127284189317968265",
-          "text": "THRIVING https://t.co/drmvSls35a",
-          "url": "https://x.com/UnrigLA/status/2127284189317968265",
+          "id": "2127583395115143410",
+          "text": "RT @FilmThePoliceLA: They keep saying the weather will be extreme and people should stay home from work. But safe enough for kids to go to…",
+          "url": "https://x.com/UnrigLA/status/2127583395115143410",
           "lang": "en",
-          "createdAt": "2026-11-30T06:10:48.000Z",
-          "conversationId": "2127284189317968265",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 21,
-          "retweetCount": 0,
-          "replyCount": 1,
-          "viewCount": 1083,
-          "quoteCount": 0,
-          "bookmarkCount": 1,
-          "media": [
-            {
-              "id": "2127284185731907584",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYWhsjLbQAAr6L0.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "1767689665606537690",
-            "text": "Wow, huge bump for CM Raman in this update. She's now crossed the 50% mark and is sitting at 50.19%\n\nEven Mr. Yebri must admit she's THRIVING w/ these later votes. HUGE if she is able to hold onto this.  \nhttps://t.co/73YjerL9h0 https://t.co/tmcfqWPnSH",
-            "url": "https://x.com/UnrigLA/status/1767689665606537690",
-            "lang": "en",
-            "createdAt": "2024-03-12T23:10:33.000Z",
-            "conversationId": "1767688835021119528",
-            "inReplyToId": "1767688835021119528",
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16596,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 46,
-            "retweetCount": 9,
-            "replyCount": 2,
-            "viewCount": 23607,
-            "quoteCount": 4,
-            "bookmarkCount": 3,
-            "media": [
-              {
-                "id": "1767689337083490304",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/GIgYFiIbcAARXcL.png?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://x.com/UnrigLA/status/1767330695142404584?s=20"
-              ]
-            },
-            "article": null
-          },
-          "retweetedPost": null
-        },
-        {
-          "id": "2127236498408005944",
-          "text": "RT @FilmThePoliceLA: Source tells me an LAPD officer shot themselves in the watch commander’s office (from negligent discharge). \n\n“Most li…",
-          "url": "https://x.com/UnrigLA/status/2127236498408005944",
-          "lang": "en",
-          "createdAt": "2026-11-30T03:01:18.000Z",
-          "conversationId": "2127236498408005944",
+          "createdAt": "2026-12-01T01:59:44.000Z",
+          "conversationId": "2127583395115143410",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -160,9 +83,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 26,
+          "retweetCount": 11,
           "replyCount": 0,
-          "viewCount": 42,
+          "viewCount": 25,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -176,27 +99,27 @@
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2127235304952340929",
-            "text": "Source tells me an LAPD officer shot themselves in the watch commander’s office (from negligent discharge). \n\n“Most likely showing off their new gun.”",
-            "url": "https://x.com/FilmThePoliceLA/status/2127235304952340929",
+            "id": "2127582785443631427",
+            "text": "They keep saying the weather will be extreme and people should stay home from work. But safe enough for kids to go to school. 🤷🏾‍♂️",
+            "url": "https://x.com/FilmThePoliceLA/status/2127582785443631427",
             "lang": "en",
-            "createdAt": "2026-11-30T02:56:33.000Z",
-            "conversationId": "2127235304952340929",
+            "createdAt": "2026-12-01T01:57:19.000Z",
+            "conversationId": "2127582785443631427",
             "inReplyToId": null,
             "author": {
               "id": "16858860",
               "username": "FilmThePoliceLA",
               "name": "Film The Police LA",
               "verified": true,
-              "followersCount": 96783,
+              "followersCount": 96776,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
             },
-            "likeCount": 121,
-            "retweetCount": 26,
-            "replyCount": 7,
-            "viewCount": 5282,
+            "likeCount": 59,
+            "retweetCount": 11,
+            "replyCount": 5,
+            "viewCount": 1151,
             "quoteCount": 1,
-            "bookmarkCount": 5,
+            "bookmarkCount": 0,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -207,12 +130,75 @@
           }
         },
         {
-          "id": "2127202025478005073",
-          "text": "RT @NWSLosAngeles: Significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is…",
-          "url": "https://x.com/UnrigLA/status/2127202025478005073",
+          "id": "2127582887046418822",
+          "text": "Now the question is how long til they reverse themselves?",
+          "url": "https://x.com/UnrigLA/status/2127582887046418822",
           "lang": "en",
-          "createdAt": "2026-11-30T00:44:19.000Z",
-          "conversationId": "2127202025478005073",
+          "createdAt": "2026-12-01T01:57:43.000Z",
+          "conversationId": "2127582887046418822",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 6,
+          "retweetCount": 1,
+          "replyCount": 1,
+          "viewCount": 211,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2127580582859395435",
+            "text": "LAUSD remains open tomorrow https://t.co/0O69Q7pXXG",
+            "url": "https://x.com/_hamilton_matt/status/2127580582859395435",
+            "lang": "en",
+            "createdAt": "2026-12-01T01:48:34.000Z",
+            "conversationId": "2127580582859395435",
+            "inReplyToId": null,
+            "author": {
+              "id": "76459927",
+              "username": "_hamilton_matt",
+              "name": "Matt Hamilton",
+              "verified": true,
+              "followersCount": 9949,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2018851479755653120/_juP_UOD_normal.jpg"
+            },
+            "likeCount": 8,
+            "retweetCount": 1,
+            "replyCount": 1,
+            "viewCount": 2416,
+            "quoteCount": 5,
+            "bookmarkCount": 0,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.lausd.org/apps/news/article/2260298?categoryId=23516"
+              ]
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2127550526904787370",
+          "text": "RT @reporterliz: Two proposals that call for giving more powers to the council, potentially weakening the LA mayor's powers are up in commi…",
+          "url": "https://x.com/UnrigLA/status/2127550526904787370",
+          "lang": "en",
+          "createdAt": "2026-11-30T23:49:08.000Z",
+          "conversationId": "2127550526904787370",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -223,69 +209,61 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 83,
+          "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 47,
+          "viewCount": 40,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "NWSLosAngeles"
+              "reporterliz"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2127176639553409233",
-            "text": "Significant storm is expected Monday Night through Tuesday with widespread moderate to heavy rainfall. A Flood Watch is in effect from 1 AM to 10 PM Tuesday. \n\nPrepare for flooded roadways, travel delays and downed trees! #LArain #CAwx https://t.co/eKmL7mhwae",
-            "url": "https://x.com/NWSLosAngeles/status/2127176639553409233",
+            "id": "2127549121796116876",
+            "text": "Two proposals that call for giving more powers to the council, potentially weakening the LA mayor's powers are up in committee rn, but they took up a few other things first, including the roles of the elected City Attorney's Office. \n\nYou can tune in here: https://t.co/M8CqlWMgNf",
+            "url": "https://x.com/reporterliz/status/2127549121796116876",
             "lang": "en",
-            "createdAt": "2026-11-29T23:03:26.000Z",
-            "conversationId": "2127176639553409233",
+            "createdAt": "2026-11-30T23:43:33.000Z",
+            "conversationId": "2127549121796116876",
             "inReplyToId": null,
             "author": {
-              "id": "599632006",
-              "username": "NWSLosAngeles",
-              "name": "NWS Los Angeles",
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 338933,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1138541441410404352/oI53_2hB_normal.png"
+              "followersCount": 5187,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 331,
-            "retweetCount": 83,
-            "replyCount": 6,
-            "viewCount": 32017,
-            "quoteCount": 9,
-            "bookmarkCount": 31,
-            "media": [
-              {
-                "id": "2127175084217376768",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYU-eAXWoAAI3pV.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
+            "likeCount": 9,
+            "retweetCount": 2,
+            "replyCount": 0,
+            "viewCount": 1934,
+            "quoteCount": 1,
+            "bookmarkCount": 0,
+            "media": [],
             "entities": {
-              "hashtags": [
-                "LArain",
-                "CAwx"
-              ],
+              "hashtags": [],
               "mentions": [],
-              "urls": []
+              "urls": [
+                "https://www.youtube.com/live/3ThZTbONttw?si=jAvs7AGHB4IgHg9f"
+              ]
             },
             "article": null
           }
         },
         {
-          "id": "2127201988383543314",
-          "text": "RT @NWSWPC: UPGRADE: A High Risk of Excessive Rainfall is now in effect for parts of Southern California Tuesday into early Wednesday. Wide…",
-          "url": "https://x.com/UnrigLA/status/2127201988383543314",
+          "id": "2127533043154055554",
+          "text": "RT @LATACO: \"As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting,\" writes @ShotOn35mm. \n\nThi…",
+          "url": "https://x.com/UnrigLA/status/2127533043154055554",
           "lang": "en",
-          "createdAt": "2026-11-30T00:44:10.000Z",
-          "conversationId": "2127201988383543314",
+          "createdAt": "2026-11-30T22:39:39.000Z",
+          "conversationId": "2127533043154055554",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -296,22 +274,314 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 521,
+          "retweetCount": 3,
           "replyCount": 0,
-          "viewCount": 43,
+          "viewCount": 37,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "NWSWPC"
+              "LATACO",
+              "ShotOn35mm"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
+            "id": "2127528821503172900",
+            "text": "\"As far as I know, I’m the only journalist in Los Angeles currently facing charges for my reporting,\" writes @ShotOn35mm. \n\nThis story is part of L.A. TACO’s weekly Investigations Newsletter, see more here: https://t.co/xUuMKZWHtB\n\nBy Lexis-Olivier Ray and Jaylyn Preslicka https://t.co/G04ucnwSx6",
+            "url": "https://x.com/LATACO/status/2127528821503172900",
+            "lang": "en",
+            "createdAt": "2026-11-30T22:22:53.000Z",
+            "conversationId": "2127528821503172900",
+            "inReplyToId": null,
+            "author": {
+              "id": "8957592",
+              "username": "LATACO",
+              "name": "L.A. TACO🌴🌮",
+              "verified": true,
+              "followersCount": 77221,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1830577724005462016/-HFWsUfk_normal.jpg"
+            },
+            "likeCount": 31,
+            "retweetCount": 3,
+            "replyCount": 1,
+            "viewCount": 1514,
+            "quoteCount": 1,
+            "bookmarkCount": 5,
+            "media": [
+              {
+                "id": "2127528753035358208",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYaAIPYaMAASQiS.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [
+                "ShotOn35mm"
+              ],
+              "urls": [
+                "https://lataco.com/lapd-charges-reporter-jaywalking"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2127527734511587623",
+          "text": "RT @latimes: LAPD officer shoots self in 'unintentional discharge' inside commander's office https://t.co/hAAlGFjkT8",
+          "url": "https://x.com/UnrigLA/status/2127527734511587623",
+          "lang": "en",
+          "createdAt": "2026-11-30T22:18:34.000Z",
+          "conversationId": "2127527734511587623",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 7,
+          "replyCount": 0,
+          "viewCount": 34,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "latimes"
+            ],
+            "urls": [
+              "https://www.latimes.com/california/story/2026-11-30/lapd-unintentional-shooting-self"
+            ]
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2127519541638910387",
+            "text": "LAPD officer shoots self in 'unintentional discharge' inside commander's office https://t.co/hAAlGFjkT8",
+            "url": "https://x.com/latimes/status/2127519541638910387",
+            "lang": "en",
+            "createdAt": "2026-11-30T21:46:00.000Z",
+            "conversationId": "2127519541638910387",
+            "inReplyToId": null,
+            "author": {
+              "id": "16664681",
+              "username": "latimes",
+              "name": "Los Angeles Times",
+              "verified": true,
+              "followersCount": 3814061,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1587517258129035264/GVhkwB-D_normal.jpg"
+            },
+            "likeCount": 22,
+            "retweetCount": 7,
+            "replyCount": 5,
+            "viewCount": 5947,
+            "quoteCount": 3,
+            "bookmarkCount": 2,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.latimes.com/california/story/2026-11-30/lapd-unintentional-shooting-self"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2127482252963831940",
+          "text": "They chose the wrong KFC https://t.co/HSmA6675Qc",
+          "url": "https://x.com/UnrigLA/status/2127482252963831940",
+          "lang": "en",
+          "createdAt": "2026-11-30T19:17:50.000Z",
+          "conversationId": "2127482252963831940",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 611,
+          "retweetCount": 49,
+          "replyCount": 8,
+          "viewCount": 13588,
+          "quoteCount": 3,
+          "bookmarkCount": 8,
+          "media": [
+            {
+              "id": "2127482248190672896",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYZV1TVawAAGR7m.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2127429111945785626",
+            "text": "A giant sandworm has been placed on top of a KFC in LA to promote ‘DUNE: PART 3’. https://t.co/ALqnSYnDuL",
+            "url": "https://x.com/DiscussingFilm/status/2127429111945785626",
+            "lang": "en",
+            "createdAt": "2026-11-30T15:46:40.000Z",
+            "conversationId": "2127429111945785626",
+            "inReplyToId": null,
+            "author": {
+              "id": "780460754910732288",
+              "username": "DiscussingFilm",
+              "name": "DiscussingFilm",
+              "verified": true,
+              "followersCount": 3282610,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1706429397467549696/hmvwfChQ_normal.jpg"
+            },
+            "likeCount": 37695,
+            "retweetCount": 2088,
+            "replyCount": 448,
+            "viewCount": 1402885,
+            "quoteCount": 624,
+            "bookmarkCount": 2294,
+            "media": [
+              {
+                "id": "2127429081977217024",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2127429081977217024/vid/avc1/718x1110/e3eYhkHdUnKwiw4F.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2127429081977217024/img/CX69ZzcHcPQ0YpEq.jpg"
+              },
+              {
+                "id": "2127429081981419520",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYYlenxWgAAUrEV.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2127507264907235830",
+          "text": "They have been punished by the gods.\nhttps://t.co/X3b5Th1MWg",
+          "url": "https://x.com/UnrigLA/status/2127507264907235830",
+          "lang": "en",
+          "createdAt": "2026-11-30T20:57:13.000Z",
+          "conversationId": "2127482252963831940",
+          "inReplyToId": "2127482252963831940",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 2,
+          "retweetCount": 0,
+          "replyCount": 0,
+          "viewCount": 346,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": [
+              "https://x.com/aaroncouch/status/2127498184612270136?a=Z7crqM7DCCeMz9wNPnA&s=46"
+            ]
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2127498184612270136",
+            "text": "Dune 3's premiere has been delayed by tomorrow's potential floods https://t.co/1cNLoXT5WA",
+            "url": "https://x.com/AaronCouch/status/2127498184612270136",
+            "lang": "en",
+            "createdAt": "2026-11-30T20:21:08.000Z",
+            "conversationId": "2127498184612270136",
+            "inReplyToId": null,
+            "author": {
+              "id": "17276219",
+              "username": "AaronCouch",
+              "name": "Aaron Couch",
+              "verified": false,
+              "followersCount": 19777,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1387909463651196933/qsbvL8Bd_normal.jpg"
+            },
+            "likeCount": 12,
+            "retweetCount": 2,
+            "replyCount": 0,
+            "viewCount": 5364,
+            "quoteCount": 2,
+            "bookmarkCount": 3,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.hollywoodreporter.com/movies/movie-news/dune-3-premiere-delayed-amid-l-a-flood-1236765082/"
+              ]
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2127495801937248404",
+          "text": "Council/Committee meetings scheduled for tomorrow have been cancelled. https://t.co/pNmygoj494",
+          "url": "https://x.com/UnrigLA/status/2127495801937248404",
+          "lang": "en",
+          "createdAt": "2026-11-30T20:11:40.000Z",
+          "conversationId": "2127495801937248404",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 12,
+          "retweetCount": 2,
+          "replyCount": 0,
+          "viewCount": 1030,
+          "quoteCount": 0,
+          "bookmarkCount": 1,
+          "media": [
+            {
+              "id": "2127495744039116800",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYZiG3SbYAAT54T.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
             "id": "2127145360380330057",
             "text": "UPGRADE: A High Risk of Excessive Rainfall is now in effect for parts of Southern California Tuesday into early Wednesday. Widespread, life-threatening flash flooding is expected. Have multiple ways to receive warnings and NEVER drive or walk through floodwaters. https://t.co/VQ2vVvTWkY",
             "url": "https://x.com/NWSWPC/status/2127145360380330057",
@@ -324,15 +594,15 @@
               "username": "NWSWPC",
               "name": "NWS Weather Prediction Center",
               "verified": false,
-              "followersCount": 341299,
+              "followersCount": 341718,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1054559323421134848/aOoAOM1P_normal.jpg"
             },
-            "likeCount": 2866,
-            "retweetCount": 521,
+            "likeCount": 3340,
+            "retweetCount": 597,
             "replyCount": 31,
-            "viewCount": 349743,
-            "quoteCount": 222,
-            "bookmarkCount": 453,
+            "viewCount": 474369,
+            "quoteCount": 299,
+            "bookmarkCount": 539,
             "media": [
               {
                 "id": "2127145357486223360",
@@ -347,15 +617,16 @@
               "urls": []
             },
             "article": null
-          }
+          },
+          "retweetedPost": null
         },
         {
-          "id": "2127156752693305367",
-          "text": "RT @MattBinder: \"Thanksgiving is capitalized in America\" https://t.co/jl3jTqJKMR",
-          "url": "https://x.com/UnrigLA/status/2127156752693305367",
+          "id": "2127494221959762102",
+          "text": "RT @LindseyPHorvath: Los Angeles County Winter Storm Public Safety Guidance Press Conference https://t.co/IrY9R3WE9O",
+          "url": "https://x.com/UnrigLA/status/2127494221959762102",
           "lang": "en",
-          "createdAt": "2026-11-29T21:44:25.000Z",
-          "conversationId": "2127156752693305367",
+          "createdAt": "2026-11-30T20:05:24.000Z",
+          "conversationId": "2127494221959762102",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -366,386 +637,60 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 136,
+          "retweetCount": 6,
           "replyCount": 0,
-          "viewCount": 47,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2127084755262873601",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYTsUKyXoAE83IO.png?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "MattBinder"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2127084949501079896",
-            "text": "\"Thanksgiving is capitalized in America\" https://t.co/jl3jTqJKMR",
-            "url": "https://x.com/MattBinder/status/2127084949501079896",
-            "lang": "en",
-            "createdAt": "2026-11-29T16:59:05.000Z",
-            "conversationId": "2127084949501079896",
-            "inReplyToId": null,
-            "author": {
-              "id": "14931637",
-              "username": "MattBinder",
-              "name": "Matt Binder",
-              "verified": true,
-              "followersCount": 162820,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1177635972466515968/wagz7QQt_normal.jpg"
-            },
-            "likeCount": 1719,
-            "retweetCount": 136,
-            "replyCount": 18,
-            "viewCount": 54847,
-            "quoteCount": 15,
-            "bookmarkCount": 45,
-            "media": [
-              {
-                "id": "2127084755262873601",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYTsUKyXoAE83IO.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2127084763731111936",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYTsUqVWsAA2oj_.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2127084779212283905",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYTsVkAWoAETFgM.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2127084797046456320",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYTsWmcWgAAa9_k.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2127084807578390528",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYTsXNrXEAAlP92.png?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2126824166968242571",
-          "text": "RT @AaronGuhreen: Check out these election results.\n\nCD13 - @HugoForCD13  \nCD1 - @EunissesH \nCD14 - @YsabelJuradoLA \n\nAll three endorsed Ba…",
-          "url": "https://x.com/UnrigLA/status/2126824166968242571",
-          "lang": "en",
-          "createdAt": "2026-11-28T23:42:50.000Z",
-          "conversationId": "2126824166968242571",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 25,
-          "replyCount": 0,
-          "viewCount": 55,
+          "viewCount": 46,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "AaronGuhreen",
-              "HugoForCD13",
-              "EunissesH",
-              "YsabelJuradoLA"
+              "LindseyPHorvath"
             ],
-            "urls": []
+            "urls": [
+              "https://x.com/i/broadcasts/2onyZoYzkZEvWE"
+            ]
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2126682462600511897",
-            "text": "Check out these election results.\n\nCD13 - @HugoForCD13  \nCD1 - @EunissesH \nCD14 - @YsabelJuradoLA \n\nAll three endorsed Bass. Miles and miles out of step with their constituents. \n\nWhat were they thinking? https://t.co/701Jvd7z4f",
-            "url": "https://x.com/AaronGuhreen/status/2126682462600511897",
+            "id": "2127492660860461216",
+            "text": "Los Angeles County Winter Storm Public Safety Guidance Press Conference https://t.co/IrY9R3WE9O",
+            "url": "https://x.com/LindseyPHorvath/status/2127492660860461216",
             "lang": "en",
-            "createdAt": "2026-11-28T14:19:45.000Z",
-            "conversationId": "2126682462600511897",
+            "createdAt": "2026-11-30T19:59:11.000Z",
+            "conversationId": "2127492660860461216",
             "inReplyToId": null,
             "author": {
-              "id": "1394344342542708738",
-              "username": "AaronGuhreen",
-              "name": "Aaron Green",
-              "verified": false,
-              "followersCount": 4531,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1394346147892797444/w1mM1GvV_normal.jpg"
-            },
-            "likeCount": 280,
-            "retweetCount": 25,
-            "replyCount": 13,
-            "viewCount": 14801,
-            "quoteCount": 6,
-            "bookmarkCount": 23,
-            "media": [
-              {
-                "id": "2126682154851835904",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYN-JvYbIAAfc02.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [
-                "HugoForCD13",
-                "EunissesH",
-                "YsabelJuradoLA"
-              ],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2126524703921881122",
-          "text": "RT @TheBasinLA: Our election map is now live and final! https://t.co/0VLiPSib9m",
-          "url": "https://x.com/UnrigLA/status/2126524703921881122",
-          "lang": "en",
-          "createdAt": "2026-11-28T03:52:52.000Z",
-          "conversationId": "2126524703921881122",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 47,
-          "replyCount": 0,
-          "viewCount": 54,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2126523286041579520",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYLtqW8a0AAayQG.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "TheBasinLA"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2126524294419415339",
-            "text": "Our election map is now live and final! https://t.co/0VLiPSib9m",
-            "url": "https://x.com/TheBasinLA/status/2126524294419415339",
-            "lang": "en",
-            "createdAt": "2026-11-28T03:51:15.000Z",
-            "conversationId": "2126524294419415339",
-            "inReplyToId": null,
-            "author": {
-              "id": "2088296495518748672",
-              "username": "TheBasinLA",
-              "name": "The Basin",
+              "id": "192390432",
+              "username": "LindseyPHorvath",
+              "name": "Lindsey P. Horvath",
               "verified": true,
-              "followersCount": 5085,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2088649543797673984/7FDzeNgM_normal.jpg"
+              "followersCount": 25214,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1679923512344195072/KpVxqEuQ_normal.jpg"
             },
-            "likeCount": 385,
-            "retweetCount": 47,
-            "replyCount": 5,
-            "viewCount": 48482,
-            "quoteCount": 17,
-            "bookmarkCount": 75,
-            "media": [
-              {
-                "id": "2126523286041579520",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYLtqW8a0AAayQG.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2126419455647662266",
-          "text": "RT @small_big_pony: I am so fucked up I thought this said los santos",
-          "url": "https://x.com/UnrigLA/status/2126419455647662266",
-          "lang": "en",
-          "createdAt": "2026-11-27T20:54:39.000Z",
-          "conversationId": "2126419455647662266",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 1,
-          "replyCount": 0,
-          "viewCount": 58,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "small_big_pony"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2126418451858428260",
-            "text": "I am so fucked up I thought this said los santos",
-            "url": "https://x.com/small_big_pony/status/2126418451858428260",
-            "lang": "en",
-            "createdAt": "2026-11-27T20:50:40.000Z",
-            "conversationId": "2126418451858428260",
-            "inReplyToId": null,
-            "author": {
-              "id": "1691148109726756882",
-              "username": "small_big_pony",
-              "name": "🌈plushpony⚡",
-              "verified": false,
-              "followersCount": 584,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2124363317347258368/peHZBdHR_normal.jpg"
-            },
-            "likeCount": 6,
-            "retweetCount": 1,
-            "replyCount": 1,
-            "viewCount": 443,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
+            "likeCount": 15,
+            "retweetCount": 6,
+            "replyCount": 0,
+            "viewCount": 1323,
+            "quoteCount": 1,
+            "bookmarkCount": 1,
             "media": [],
             "entities": {
               "hashtags": [],
               "mentions": [],
-              "urls": []
+              "urls": [
+                "https://x.com/i/broadcasts/2onyZoYzkZEvWE"
+              ]
             },
             "article": null
           }
-        },
-        {
-          "id": "2126416881456402733",
-          "text": "Final results in CD 9 leave Ugarte 66 votes ahead. https://t.co/5pBXY4lrBN",
-          "url": "https://x.com/UnrigLA/status/2126416881456402733",
-          "lang": "en",
-          "createdAt": "2026-11-27T20:44:26.000Z",
-          "conversationId": "2126416881456402733",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 69,
-          "retweetCount": 8,
-          "replyCount": 10,
-          "viewCount": 10570,
-          "quoteCount": 11,
-          "bookmarkCount": 7,
-          "media": [
-            {
-              "id": "2126416877421547520",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYKM4j8bUAAZdix.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2125747047638892787",
-            "text": "Estuardo gains a little bit is still down 69 votes.\n\nUgarte: +25 (36.76%)\nMazariegos: +43 (63.24%) https://t.co/OfuyCLvo4t",
-            "url": "https://x.com/UnrigLA/status/2125747047638892787",
-            "lang": "en",
-            "createdAt": "2026-11-26T00:22:45.000Z",
-            "conversationId": "2125747047638892787",
-            "inReplyToId": null,
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16596,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 42,
-            "retweetCount": 5,
-            "replyCount": 5,
-            "viewCount": 11450,
-            "quoteCount": 4,
-            "bookmarkCount": 3,
-            "media": [
-              {
-                "id": "2125747042333138944",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYArrByaoAASj0B.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
-          "retweetedPost": null
         }
       ],
       "meta": {
-        "requestId": "ccb4548b-7a6c-466c-805b-74afe32c84ac",
-        "nextCursor": "v2.NItcvlrDYerS5Rb49w8olpuLkjCIPUQXuVWB0Phj_8Zqja1_Tqy3PuvkJBTInWcU-XNDMBCYQsHED1GUU0GzWli9TbkG8HKpS7h-3FAI_IXOZ6Pdb68AhVwh1fCNXQ"
+        "requestId": "79518d0d-9c8c-4c9c-84a4-52b6ea42e950",
+        "nextCursor": "v2.22UXVOcOZSd6HSyzse6t7CGWh1sR3Ao2ame3NtYtN6z-1I8DUakxi9G6P_a5LluXNvfY8duhtxDtpQg4V-AMpL8rTakfEW7MgrwnVv2raGaz4hKtLSE6WrvCqMSquQ"
       }
     }
   },
@@ -761,7 +706,7 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1125141238192021504/1629868702",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 6943,
+        "followersCount": 6942,
         "followingCount": 335,
         "statusesCount": 1089,
         "likeCount": 608,
@@ -772,7 +717,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "9694f50c-98cc-4b7a-8d24-825d0f485b3b"
+        "requestId": "0979cbd9-ffbb-43de-8bbd-766e2e24613f"
       }
     },
     "posts": {
@@ -790,7 +735,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 10,
@@ -831,7 +776,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 9,
@@ -872,7 +817,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 17,
@@ -906,7 +851,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 6,
@@ -945,7 +890,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 4,
@@ -986,7 +931,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1054,7 +999,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 24,
@@ -1090,7 +1035,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1125,7 +1070,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4680,
+              "followersCount": 4682,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1160,7 +1105,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1193,7 +1138,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 214116,
+              "followersCount": 214087,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1226,7 +1171,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6943,
+            "followersCount": 6942,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 15,
@@ -1254,8 +1199,8 @@
         }
       ],
       "meta": {
-        "requestId": "0edf9bd7-1302-4e5a-bdd0-9ea8d8d3e82a",
-        "nextCursor": "v2.ERMRHldyBzxMp6RQptacVgLIMMG4x5ItqUmwwesF1fUKabEtie6SEFsUHatM2mC1OyQcDnFVOvu24fB79cOXBsuVk2vipB3BQE2OIKOFUCzxiuxnN2SJBkfbjx5OhA"
+        "requestId": "bedf855b-ac20-4874-950f-fc041a128eda",
+        "nextCursor": "v2.ZSSWBOLNhvCsxSlKHKfcQG6eO6uyB6SNYjjDscJc32yiol3-rRLHr-abYj1RH4WvQrF3FgBZqE1zQXVNf9Pb-CSgHD71m_cWlCk8TqeKhulnUXqRAwDmA5NCHY1tvg"
       }
     }
   }
