@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16595,
+        "followersCount": 16596,
         "followingCount": 986,
-        "statusesCount": 31032,
-        "likeCount": 88140,
+        "statusesCount": 31063,
+        "likeCount": 88149,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "4f35dbf3-f35d-436b-a5fd-0c8346e15ee4"
+        "requestId": "a2eb9258-fd0b-49de-a9d4-c0a34c684b1c"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16595,
+            "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 101795,
+          "viewCount": 101849,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,361 +67,32 @@
           "retweetedPost": null
         },
         {
-          "id": "2128628210309193995",
-          "text": "The proposed Recess Schedule for City Council is out &amp; it calls for their 1st meeting of 2027 to occur on January 12th. \n\nIf City Council fails to call a Special Election in CD 4 before they go into Winter Recess that would delay potentially electing a new CM by an entire month. https://t.co/HaMGLMpUwa",
-          "url": "https://x.com/UnrigLA/status/2128628210309193995",
+          "id": "2128955799682814335",
+          "text": "Looks like we have 3 councilmembers on the floor for comment. Hard to know w/o being there in person, could be off to the side out of camera view. https://t.co/DKizVHft8x",
+          "url": "https://x.com/UnrigLA/status/2128955799682814335",
           "lang": "en",
-          "createdAt": "2026-12-03T23:11:27.000Z",
-          "conversationId": "2128628210309193995",
+          "createdAt": "2026-12-04T20:53:11.000Z",
+          "conversationId": "2128955799682814335",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16595,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 8,
-          "retweetCount": 0,
-          "replyCount": 1,
-          "viewCount": 1220,
-          "quoteCount": 1,
-          "bookmarkCount": 3,
-          "media": [
-            {
-              "id": "2128627690370686976",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYpnmz-a4AA1xTk.jpg?name=orig",
-              "previewImageUrl": null
-            },
-            {
-              "id": "2128627690379026432",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYpnm0AaIAAZjdk.png?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2122812936494436631",
-            "text": "Supporting a report back =/= supporting a special election. Short of MHD going on the record in support there’s no reason to assume he’s moved from where he was on this issue.\nhttps://t.co/bSdGvsIfXg",
-            "url": "https://x.com/UnrigLA/status/2122812936494436631",
-            "lang": "en",
-            "createdAt": "2026-11-17T22:03:38.000Z",
-            "conversationId": "2122768665749905651",
-            "inReplyToId": "2122805635825967297",
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16595,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 2,
-            "retweetCount": 0,
-            "replyCount": 1,
-            "viewCount": 1527,
-            "quoteCount": 1,
-            "bookmarkCount": 0,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://x.com/unrigla/status/2122805635825967297?s=46&t=QuhGjgM5a9x7OqxCWiPPgw"
-              ]
-            },
-            "article": null
-          },
-          "retweetedPost": null
-        },
-        {
-          "id": "2128633294229221748",
-          "text": "Estimated cost on the special election is $4.17 mil for the primary and runoff. We can safely assume latter will be necessary, meaning a total potential cost of $8.87 mil. That's a tad above what the CD 6 special election cost us. \nhttps://t.co/FdNRqw7IMk https://t.co/nkSl8kcLba",
-          "url": "https://x.com/UnrigLA/status/2128633294229221748",
-          "lang": "en",
-          "createdAt": "2026-12-03T23:31:40.000Z",
-          "conversationId": "2128628210309193995",
-          "inReplyToId": "2128632020037505276",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16595,
+            "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 0,
-          "replyCount": 1,
-          "viewCount": 260,
-          "quoteCount": 1,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2128633206186643456",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYpsn3_bEAALZVz.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": [
-              "https://lms.lacity.gov/files/26-1653?tab=documents"
-            ]
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": null
-        },
-        {
-          "id": "2128634848151802102",
-          "text": "That's a budget headache but can be handled. It's a one time cost (not an ongoing obligation in future budget years) and we find a way to regularly come up w/ this kind of $ and more when paying out random lawsuits over LAPD and trip/falls. \nhttps://t.co/E7K12EUban",
-          "url": "https://x.com/UnrigLA/status/2128634848151802102",
-          "lang": "en",
-          "createdAt": "2026-12-03T23:37:50.000Z",
-          "conversationId": "2128628210309193995",
-          "inReplyToId": "2128633294229221748",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16595,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 0,
-          "replyCount": 1,
-          "viewCount": 173,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": [
-              "https://x.com/UnrigLA/status/2128633294229221748?a=gpLW8k-nEoLZcfdEmjo&s=20"
-            ]
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2128633294229221748",
-            "text": "Estimated cost on the special election is $4.17 mil for the primary and runoff. We can safely assume latter will be necessary, meaning a total potential cost of $8.87 mil. That's a tad above what the CD 6 special election cost us. \nhttps://t.co/FdNRqw7IMk https://t.co/nkSl8kcLba",
-            "url": "https://x.com/UnrigLA/status/2128633294229221748",
-            "lang": "en",
-            "createdAt": "2026-12-03T23:31:40.000Z",
-            "conversationId": "2128628210309193995",
-            "inReplyToId": "2128632020037505276",
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16595,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 0,
-            "retweetCount": 0,
-            "replyCount": 1,
-            "viewCount": 260,
-            "quoteCount": 1,
-            "bookmarkCount": 0,
-            "media": [
-              {
-                "id": "2128633206186643456",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYpsn3_bEAALZVz.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://lms.lacity.gov/files/26-1653?tab=documents"
-              ]
-            },
-            "article": null
-          },
-          "retweetedPost": null
-        },
-        {
-          "id": "2128605183597023615",
-          "text": "RT @FilmThePoliceLA: New LAPD report shows an unnamed LAPD officer committed 80 acts of fraud (the LAPD calls it “financial dishonesty”).…",
-          "url": "https://x.com/UnrigLA/status/2128605183597023615",
-          "lang": "en",
-          "createdAt": "2026-12-03T21:39:57.000Z",
-          "conversationId": "2128605183597023615",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16595,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 63,
           "replyCount": 0,
-          "viewCount": 39,
+          "viewCount": 34,
           "quoteCount": 0,
           "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "FilmThePoliceLA"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2128604350432113035",
-            "text": "New LAPD report shows an unnamed LAPD officer committed 80 acts of fraud (the LAPD calls it “financial dishonesty”).\n\nThey kept their job. That’s absurd. https://t.co/03F5Ug5mrH",
-            "url": "https://x.com/FilmThePoliceLA/status/2128604350432113035",
-            "lang": "en",
-            "createdAt": "2026-12-03T21:36:39.000Z",
-            "conversationId": "2128604350432113035",
-            "inReplyToId": null,
-            "author": {
-              "id": "16858860",
-              "username": "FilmThePoliceLA",
-              "name": "Film The Police LA",
-              "verified": true,
-              "followersCount": 96717,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
-            },
-            "likeCount": 217,
-            "retweetCount": 63,
-            "replyCount": 13,
-            "viewCount": 6861,
-            "quoteCount": 5,
-            "bookmarkCount": 13,
-            "media": [
-              {
-                "id": "2128604346619441152",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYpSYBuasAAioOe.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2128580297453408488",
-          "text": "RT @FilmThePoliceLA: LAPD Internal Affairs cop arrested for fraud.\n\nThey were on workers’ compensation after they were deemed “medically di…",
-          "url": "https://x.com/UnrigLA/status/2128580297453408488",
-          "lang": "en",
-          "createdAt": "2026-12-03T20:01:04.000Z",
-          "conversationId": "2128580297453408488",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16595,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 41,
-          "replyCount": 0,
-          "viewCount": 37,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "FilmThePoliceLA"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2128578861768347788",
-            "text": "LAPD Internal Affairs cop arrested for fraud.\n\nThey were on workers’ compensation after they were deemed “medically disabled” but actively competed in International Brazilian Jiu-Jitsu Federation national tournaments. https://t.co/ZfSl4WWrso",
-            "url": "https://x.com/FilmThePoliceLA/status/2128578861768347788",
-            "lang": "en",
-            "createdAt": "2026-12-03T19:55:22.000Z",
-            "conversationId": "2128578861768347788",
-            "inReplyToId": null,
-            "author": {
-              "id": "16858860",
-              "username": "FilmThePoliceLA",
-              "name": "Film The Police LA",
-              "verified": true,
-              "followersCount": 96717,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
-            },
-            "likeCount": 133,
-            "retweetCount": 41,
-            "replyCount": 7,
-            "viewCount": 4410,
-            "quoteCount": 2,
-            "bookmarkCount": 6,
-            "media": [
-              {
-                "id": "2128578839324532736",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYo7LTpaIAAHP-j.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2128579106979946547",
-          "text": "LA’s favorite comedian! https://t.co/YTP21hQ0KH",
-          "url": "https://x.com/UnrigLA/status/2128579106979946547",
-          "lang": "es",
-          "createdAt": "2026-12-03T19:56:20.000Z",
-          "conversationId": "2128579106979946547",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16595,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 25,
-          "retweetCount": 0,
-          "replyCount": 4,
-          "viewCount": 1454,
-          "quoteCount": 0,
-          "bookmarkCount": 4,
           "media": [
             {
-              "id": "2128579102445826048",
+              "id": "2128955796503568384",
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYo7an2acAAlL1f.jpg?name=orig",
+              "url": "https://pbs.twimg.com/media/HYuSBGkaoAAmmB-.jpg?name=orig",
               "previewImageUrl": null
             }
           ],
@@ -431,117 +102,72 @@
             "urls": []
           },
           "article": null,
-          "quotedPost": {
-            "id": "2090959617098743814",
-            "text": "Did you know, prior to becoming a CM, Padilla wanted to identify and write jokes for the “Latino Chappelle?”  \n\nFortunately she’s still able to bless us w/ banger jokes like this one! https://t.co/jz7KpYwFwe",
-            "url": "https://x.com/UnrigLA/status/2090959617098743814",
-            "lang": "en",
-            "createdAt": "2026-08-22T00:29:55.000Z",
-            "conversationId": "2090959617098743814",
-            "inReplyToId": null,
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16595,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 39,
-            "retweetCount": 2,
-            "replyCount": 5,
-            "viewCount": 6992,
-            "quoteCount": 2,
-            "bookmarkCount": 16,
-            "media": [
-              {
-                "id": "2090959552800030720",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2090959552800030720/vid/avc1/1280x592/PExQFR1F9A4LzUp8.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2090959552800030720/img/UFLU2XO0mWgBmVGz.jpg"
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
+          "quotedPost": null,
           "retweetedPost": null
         },
         {
-          "id": "2128355157700440301",
-          "text": "RT @TheBasinLA: https://t.co/bEVwf0Eqj5",
-          "url": "https://x.com/UnrigLA/status/2128355157700440301",
+          "id": "2128951180063883634",
+          "text": "https://t.co/YENI2N0Kca",
+          "url": "https://x.com/UnrigLA/status/2128951180063883634",
           "lang": "zxx",
-          "createdAt": "2026-12-03T05:06:27.000Z",
-          "conversationId": "2128355157700440301",
+          "createdAt": "2026-12-04T20:34:49.000Z",
+          "conversationId": "2128951180063883634",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16595,
+            "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 29,
+          "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 51,
+          "viewCount": 177,
           "quoteCount": 0,
-          "bookmarkCount": 0,
+          "bookmarkCount": 1,
           "media": [
             {
-              "id": "2128345995604029441",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYlnaBMacAEIG3K.png?name=orig",
-              "previewImageUrl": null
+              "id": "2128951153677463552",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2128951153677463552/vid/avc1/828x456/ov6RkeNI9vtOEwb-.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128951153677463552/img/a_93XQJE9binytoH.jpg"
             }
           ],
           "entities": {
             "hashtags": [],
-            "mentions": [
-              "TheBasinLA"
-            ],
+            "mentions": [],
             "urls": []
           },
           "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2128346026486755367",
-            "text": "https://t.co/bEVwf0Eqj5",
-            "url": "https://x.com/TheBasinLA/status/2128346026486755367",
-            "lang": "zxx",
-            "createdAt": "2026-12-03T04:30:10.000Z",
-            "conversationId": "2128346026486755367",
+          "quotedPost": {
+            "id": "1390350915287195649",
+            "text": "Gonna tell my kids this was Mayor Garcetti and Amy Wakeland https://t.co/7KgqxdPcrb",
+            "url": "https://x.com/UnrigLA/status/1390350915287195649",
+            "lang": "en",
+            "createdAt": "2021-05-06T17:01:04.000Z",
+            "conversationId": "1390350915287195649",
             "inReplyToId": null,
             "author": {
-              "id": "2088296495518748672",
-              "username": "TheBasinLA",
-              "name": "The Basin",
-              "verified": true,
-              "followersCount": 5117,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2088649543797673984/7FDzeNgM_normal.jpg"
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
+              "verified": false,
+              "followersCount": 16596,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 79,
-            "retweetCount": 29,
-            "replyCount": 3,
-            "viewCount": 2514,
-            "quoteCount": 0,
-            "bookmarkCount": 9,
+            "likeCount": 33,
+            "retweetCount": 2,
+            "replyCount": 2,
+            "viewCount": null,
+            "quoteCount": 1,
+            "bookmarkCount": 0,
             "media": [
               {
-                "id": "2128345995604029441",
+                "id": "1390350911323590657",
                 "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYlnaBMacAEIG3K.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2128345995624984576",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYlnaBRaMAAGjah.jpg?name=orig",
+                "url": "https://pbs.twimg.com/media/E0uEyZaVUAEpYi3.jpg?name=orig",
                 "previewImageUrl": null
               }
             ],
@@ -551,138 +177,402 @@
               "urls": []
             },
             "article": null
-          }
+          },
+          "retweetedPost": null
         },
         {
-          "id": "2128334165020131522",
-          "text": "RT @souljagoyteller: It’s called Christmas you communist",
-          "url": "https://x.com/UnrigLA/status/2128334165020131522",
+          "id": "2128950367409016933",
+          "text": "Former City Attorney Rocky Delgadillo offers a very establishmenty reinterpretation of MLK. https://t.co/ym6Ytq5M8q",
+          "url": "https://x.com/UnrigLA/status/2128950367409016933",
           "lang": "en",
-          "createdAt": "2026-12-03T03:43:02.000Z",
-          "conversationId": "2128334165020131522",
+          "createdAt": "2026-12-04T20:31:36.000Z",
+          "conversationId": "2128950367409016933",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16595,
+            "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
-          "retweetCount": 23,
+          "likeCount": 1,
+          "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 60,
+          "viewCount": 177,
           "quoteCount": 0,
           "bookmarkCount": 0,
-          "media": [],
+          "media": [
+            {
+              "id": "2128950351219068928",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2128950351219068928/vid/avc1/828x450/uiO3wQJktcvP1aGq.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128950351219068928/img/T9gA0PLLYqViz9y7.jpg"
+            }
+          ],
           "entities": {
             "hashtags": [],
-            "mentions": [
-              "souljagoyteller"
-            ],
+            "mentions": [],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
-          "retweetedPost": {
-            "id": "2128324795934949816",
-            "text": "It’s called Christmas you communist",
-            "url": "https://x.com/souljagoyteller/status/2128324795934949816",
-            "lang": "en",
-            "createdAt": "2026-12-03T03:05:48.000Z",
-            "conversationId": "2128324795934949816",
-            "inReplyToId": null,
-            "author": {
-              "id": "862855129908862976",
-              "username": "souljagoyteller",
-              "name": "Sami Gold",
-              "verified": true,
-              "followersCount": 34435,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1739391977060237313/Dm5b32Nx_normal.jpg"
-            },
-            "likeCount": 362,
-            "retweetCount": 23,
-            "replyCount": 1,
-            "viewCount": 5422,
-            "quoteCount": 0,
-            "bookmarkCount": 4,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
+          "retweetedPost": null
         },
         {
-          "id": "2128315480331149600",
-          "text": "RT @FilmThePoliceLA: The city just settled a lawsuit over this shooting for $4.4M.",
-          "url": "https://x.com/UnrigLA/status/2128315480331149600",
+          "id": "2128944447044080044",
+          "text": "After one term of Bass &amp; Hydee these two don’t seem so bad. https://t.co/6hUrtgbbC7",
+          "url": "https://x.com/UnrigLA/status/2128944447044080044",
           "lang": "en",
-          "createdAt": "2026-12-03T02:28:47.000Z",
-          "conversationId": "2128315480331149600",
+          "createdAt": "2026-12-04T20:08:04.000Z",
+          "conversationId": "2128944447044080044",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16595,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 6,
+          "retweetCount": 0,
+          "replyCount": 1,
+          "viewCount": 376,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [
+            {
+              "id": "2128944441516036096",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYuHsJ8bEAAk2VU.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": null
+        },
+        {
+          "id": "2128929182847762744",
+          "text": "RT @SecantSphinx: The county said if we voted on it in 2026 it would be ready no sooner than 2032.\n\nIf we switched to a new city-run electi…",
+          "url": "https://x.com/UnrigLA/status/2128929182847762744",
+          "lang": "en",
+          "createdAt": "2026-12-04T19:07:25.000Z",
+          "conversationId": "2128929182847762744",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 52,
+          "viewCount": 34,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "FilmThePoliceLA"
+              "SecantSphinx"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2128313263767388223",
-            "text": "The city just settled a lawsuit over this shooting for $4.4M.",
-            "url": "https://x.com/FilmThePoliceLA/status/2128313263767388223",
+            "id": "2128923677379154269",
+            "text": "The county said if we voted on it in 2026 it would be ready no sooner than 2032.\n\nIf we switched to a new city-run election, the entire system would need to go through Secretary of State approval.\n\nThat includes education, counting, and distribution\n\nWe would never have a special",
+            "url": "https://x.com/SecantSphinx/status/2128923677379154269",
             "lang": "en",
-            "createdAt": "2026-12-03T02:19:58.000Z",
-            "conversationId": "2128313263767388223",
+            "createdAt": "2026-12-04T18:45:32.000Z",
+            "conversationId": "2128923677379154269",
             "inReplyToId": null,
             "author": {
-              "id": "16858860",
-              "username": "FilmThePoliceLA",
-              "name": "Film The Police LA",
-              "verified": true,
-              "followersCount": 96717,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+              "id": "27508452",
+              "username": "SecantSphinx",
+              "name": "Maths Cat",
+              "verified": false,
+              "followersCount": 575,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1471544435930386435/GjJvHpk8_normal.jpg"
             },
-            "likeCount": 17,
+            "likeCount": 5,
             "retweetCount": 2,
-            "replyCount": 0,
-            "viewCount": 1413,
-            "quoteCount": 0,
-            "bookmarkCount": 1,
+            "replyCount": 2,
+            "viewCount": 269,
+            "quoteCount": 1,
+            "bookmarkCount": 0,
             "media": [],
             "entities": {
               "hashtags": [],
               "mentions": [],
               "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2128922486083551662",
+          "text": "Please don't fall for this, it's a shameless attempt to delay/avoid a special election in CD 4. \n\nZERO legal or administrative viability. I support RCV &amp; I literally pitched this idea (RCV for special elections only) to RCV advocates last year as a fallback option to build from.",
+          "url": "https://x.com/UnrigLA/status/2128922486083551662",
+          "lang": "en",
+          "createdAt": "2026-12-04T18:40:48.000Z",
+          "conversationId": "2128922486083551662",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 23,
+          "retweetCount": 3,
+          "replyCount": 3,
+          "viewCount": 1380,
+          "quoteCount": 2,
+          "bookmarkCount": 4,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2128899128881291769",
+            "text": "The LA City Council's Rules Committee just moved to try to do a ranked choice voting process to elect a replacement for Nithya Raman to rep the 4th District. \n\nHere's Council President Harris-Dawson explaining the reasoning... https://t.co/S0jjp5fI2Q",
+            "url": "https://x.com/reporterliz/status/2128899128881291769",
+            "lang": "en",
+            "createdAt": "2026-12-04T17:08:00.000Z",
+            "conversationId": "2128899128881291769",
+            "inReplyToId": null,
+            "author": {
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
+              "verified": false,
+              "followersCount": 5191,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
+            },
+            "likeCount": 42,
+            "retweetCount": 13,
+            "replyCount": 9,
+            "viewCount": 9962,
+            "quoteCount": 10,
+            "bookmarkCount": 10,
+            "media": [
+              {
+                "id": "2128899104231305216",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2128899104231305216/vid/avc1/1280x720/XFQH7v1RYxD8hY56.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128899104231305216/img/GnUpLFO9YB-xXWXf.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2128928354539798853",
+          "text": "Clerk's timeline unnecessarily delays election dates. MHD doesn't want focus on that, or the importance of having a vote before recess. For 60 years practice has been to call special elections in these situations. FOCUS ON MHD DEVIATING FROM THAT PRACTICE. https://t.co/L2YhQKkibC",
+          "url": "https://x.com/UnrigLA/status/2128928354539798853",
+          "lang": "en",
+          "createdAt": "2026-12-04T19:04:07.000Z",
+          "conversationId": "2128922486083551662",
+          "inReplyToId": "2128926699949904131",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 0,
+          "replyCount": 1,
+          "viewCount": 131,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": [
+              "https://x.com/UnrigLA/status/2128628210309193995?a=N0idlLt0iz5pywQgXLg&s=20"
+            ]
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2128628210309193995",
+            "text": "The proposed Recess Schedule for City Council is out &amp; it calls for their 1st meeting of 2027 to occur on January 12th. \n\nIf City Council fails to call a Special Election in CD 4 before they go into Winter Recess that would delay potentially electing a new CM by an entire month. https://t.co/HaMGLMpUwa",
+            "url": "https://x.com/UnrigLA/status/2128628210309193995",
+            "lang": "en",
+            "createdAt": "2026-12-03T23:11:27.000Z",
+            "conversationId": "2128628210309193995",
+            "inReplyToId": null,
+            "author": {
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
+              "verified": false,
+              "followersCount": 16596,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+            },
+            "likeCount": 9,
+            "retweetCount": 1,
+            "replyCount": 1,
+            "viewCount": 1623,
+            "quoteCount": 2,
+            "bookmarkCount": 4,
+            "media": [
+              {
+                "id": "2128627690370686976",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYpnmz-a4AA1xTk.jpg?name=orig",
+                "previewImageUrl": null
+              },
+              {
+                "id": "2128627690379026432",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYpnm0AaIAAZjdk.png?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2128929059258437903",
+          "text": "Blame goes beyond MHD though. People in City Hall from the CLA and City Attorney are well aware of basic civics, and have all been a part of these ongoing conversations re: RCV, CA law &amp; County administration. Them sitting silent as this is pitched as a serious idea is pathetic.",
+          "url": "https://x.com/UnrigLA/status/2128929059258437903",
+          "lang": "en",
+          "createdAt": "2026-12-04T19:06:55.000Z",
+          "conversationId": "2128922486083551662",
+          "inReplyToId": "2128928354539798853",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 1,
+          "retweetCount": 0,
+          "replyCount": 1,
+          "viewCount": 107,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": null
+        },
+        {
+          "id": "2128920323982852153",
+          "text": "RT @CalMatters: When then-Gov. Jerry Brown signed a bill in 2016 to update California’s primitive campaign finance website, it was supposed…",
+          "url": "https://x.com/UnrigLA/status/2128920323982852153",
+          "lang": "en",
+          "createdAt": "2026-12-04T18:32:13.000Z",
+          "conversationId": "2128920323982852153",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 11,
+          "replyCount": 0,
+          "viewCount": 34,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "CalMatters"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2128919817537077551",
+            "text": "When then-Gov. Jerry Brown signed a bill in 2016 to update California’s primitive campaign finance website, it was supposed to be ready three years later. After a decade and $92 million in projected costs, it’s still not done. https://t.co/tZYHwytPh8\n\n📷 Miguel Gutierrez Jr. https://t.co/z5uk4O3iz3",
+            "url": "https://x.com/CalMatters/status/2128919817537077551",
+            "lang": "en",
+            "createdAt": "2026-12-04T18:30:12.000Z",
+            "conversationId": "2128919817537077551",
+            "inReplyToId": null,
+            "author": {
+              "id": "2894338357",
+              "username": "CalMatters",
+              "name": "CalMatters",
+              "verified": false,
+              "followersCount": 51782,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1610793203506249731/a5PKxhD-_normal.jpg"
+            },
+            "likeCount": 12,
+            "retweetCount": 11,
+            "replyCount": 4,
+            "viewCount": 874,
+            "quoteCount": 4,
+            "bookmarkCount": 5,
+            "media": [
+              {
+                "id": "2128919813347024896",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYtxSm3XIAA8pBk.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://cal.news/3X9CZ46"
+              ]
             },
             "article": null
           }
         }
       ],
       "meta": {
-        "requestId": "6c72ca7a-5d11-42be-beac-3fb12acd2712",
-        "nextCursor": "v2.cLzGdFK0-yG0DHXBNzoj272lJ464_t0yb4xZCpHZ4p3ZwhCRJtbdY30PJbUJwClf082PwUZnokkxN_DKwFA41XRJSWfAWgqcv8lBeMWdfweZxeBo3_pR5PQOy51SeA"
+        "requestId": "db8bd426-5b00-4901-92de-39023af671f2",
+        "nextCursor": "v2.HSTiATwRNLrEUWMno1d9EXPj3gw2TWRaOMHpky6xbISFafEBInLmai03hlyDOfqqn9Q6BkaK71iTo9Cm-Ptha7smC_4MEYBbUSsEoa4mGLlfTqz8cqrnkTT3OxSfZg"
       }
     }
   },
@@ -709,7 +599,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "16e58ec5-5956-44e6-a292-708ffcc92e6a"
+        "requestId": "715154c5-2b38-46af-a306-62fc3a5b2a43"
       }
     },
     "posts": {
@@ -733,7 +623,7 @@
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5066,
+          "viewCount": 5068,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -1062,7 +952,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4689,
+              "followersCount": 4690,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1130,7 +1020,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213930,
+              "followersCount": 213912,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1191,8 +1081,8 @@
         }
       ],
       "meta": {
-        "requestId": "cd2bc7cc-81b8-487a-9541-9dfe67d9c20e",
-        "nextCursor": "v2.YMkhvH4pNPb0_vo36mCN0KO7mtLx23vmn0bHy3luv05STmoy6NAcZGSKf-IR8gPOYwMZgIQHIM7A7-feDZguE0zTHVxuup7IgD8_blaxVkHC842mtQAWgcbTM91SPw"
+        "requestId": "852664e4-a0cc-4c8b-b385-67551fad4b9a",
+        "nextCursor": "v2.6eK9FoXIJXjnMClu9W0RiGKOjFYyRGCMa8iFpGv_1Et6xg_oVoWTl-1-1wwidI_tTVCD1w6704xQ53ZvTpXZtw_zkNPfQ11sEtRUvTjVUlQ-aVT23avybW0ErhPleQ"
       }
     }
   }
