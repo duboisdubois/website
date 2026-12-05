@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16597,
+        "followersCount": 16598,
         "followingCount": 985,
-        "statusesCount": 31089,
-        "likeCount": 88171,
+        "statusesCount": 31092,
+        "likeCount": 88194,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "ca2f664e-d94e-458d-934e-1a1e8add350a"
+        "requestId": "541ad241-f1da-4b24-8fdb-84544f18adc4"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 381,
+          "likeCount": 380,
           "retweetCount": 65,
           "replyCount": 25,
-          "viewCount": 101954,
+          "viewCount": 101990,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,74 @@
           "retweetedPost": null
         },
         {
+          "id": "2129133159082230165",
+          "text": "RT @AugustaHollywd: @UnrigLA There are at least five candidates that I know of planning to run for this seat. \n\n@mhdcd8 knows very well tha…",
+          "url": "https://x.com/UnrigLA/status/2129133159082230165",
+          "lang": "en",
+          "createdAt": "2026-12-05T08:37:57.000Z",
+          "conversationId": "2129133159082230165",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16598,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 1,
+          "replyCount": 0,
+          "viewCount": 51,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "AugustaHollywd",
+              "UnrigLA",
+              "mhdcd8"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2129130844774429087",
+            "text": "@UnrigLA There are at least five candidates that I know of planning to run for this seat. \n\n@mhdcd8 knows very well that this CD4 community is desperately worried about having a smooth transition for our district. Not to mention, any delay tactic looks intentional towards our Mayor-elect.",
+            "url": "https://x.com/AugustaHollywd/status/2129130844774429087",
+            "lang": "en",
+            "createdAt": "2026-12-05T08:28:45.000Z",
+            "conversationId": "2128984828796342722",
+            "inReplyToId": "2128984828796342722",
+            "author": {
+              "id": "2495820012",
+              "username": "AugustaHollywd",
+              "name": "AugustaWeaverJohnson 🧡",
+              "verified": false,
+              "followersCount": 1649,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1069085489741754368/SUSnmEyX_normal.jpg"
+            },
+            "likeCount": 3,
+            "retweetCount": 1,
+            "replyCount": 0,
+            "viewCount": 265,
+            "quoteCount": 0,
+            "bookmarkCount": 1,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [
+                "UnrigLA",
+                "mhdcd8"
+              ],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2129101788704030832",
           "text": "Even Rupert Murdoch is wondering wtf is going on with cops in this country. https://t.co/rdincjyqR0",
           "url": "https://x.com/UnrigLA/status/2129101788704030832",
@@ -79,13 +147,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 1,
+          "likeCount": 2,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 324,
+          "viewCount": 583,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -118,15 +186,15 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 8,
-          "retweetCount": 0,
-          "replyCount": 2,
-          "viewCount": 1172,
+          "likeCount": 10,
+          "retweetCount": 1,
+          "replyCount": 3,
+          "viewCount": 1390,
           "quoteCount": 1,
-          "bookmarkCount": 2,
+          "bookmarkCount": 3,
           "media": [],
           "entities": {
             "hashtags": [],
@@ -147,15 +215,15 @@
               "username": "reporterliz",
               "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 5197,
+              "followersCount": 5196,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
             "likeCount": 8,
             "retweetCount": 1,
             "replyCount": 1,
-            "viewCount": 2031,
+            "viewCount": 2425,
             "quoteCount": 2,
-            "bookmarkCount": 2,
+            "bookmarkCount": 3,
             "media": [
               {
                 "id": "2128979812723400705",
@@ -186,13 +254,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
+          "likeCount": 1,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 246,
+          "viewCount": 269,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -218,13 +286,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 107,
+          "viewCount": 123,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -249,15 +317,15 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16598,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 8,
-            "retweetCount": 0,
-            "replyCount": 2,
-            "viewCount": 1172,
+            "likeCount": 10,
+            "retweetCount": 1,
+            "replyCount": 3,
+            "viewCount": 1390,
             "quoteCount": 1,
-            "bookmarkCount": 2,
+            "bookmarkCount": 3,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -281,15 +349,15 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 15,
+          "likeCount": 19,
           "retweetCount": 1,
-          "replyCount": 1,
-          "viewCount": 2262,
+          "replyCount": 2,
+          "viewCount": 2930,
           "quoteCount": 1,
-          "bookmarkCount": 7,
+          "bookmarkCount": 8,
           "media": [
             {
               "id": "2129004157529210880",
@@ -317,15 +385,15 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16598,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 35,
-            "retweetCount": 0,
-            "replyCount": 3,
-            "viewCount": 4511,
+            "likeCount": 37,
+            "retweetCount": 1,
+            "replyCount": 4,
+            "viewCount": 5340,
             "quoteCount": 3,
-            "bookmarkCount": 3,
+            "bookmarkCount": 4,
             "media": [
               {
                 "id": "2128944441516036096",
@@ -356,15 +424,15 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 48,
-          "retweetCount": 4,
+          "likeCount": 53,
+          "retweetCount": 5,
           "replyCount": 4,
-          "viewCount": 2975,
+          "viewCount": 3278,
           "quoteCount": 2,
-          "bookmarkCount": 6,
+          "bookmarkCount": 9,
           "media": [],
           "entities": {
             "hashtags": [],
@@ -385,15 +453,15 @@
               "username": "reporterliz",
               "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 5197,
+              "followersCount": 5196,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 61,
-            "retweetCount": 15,
-            "replyCount": 10,
-            "viewCount": 18500,
-            "quoteCount": 12,
-            "bookmarkCount": 15,
+            "likeCount": 65,
+            "retweetCount": 16,
+            "replyCount": 11,
+            "viewCount": 20511,
+            "quoteCount": 13,
+            "bookmarkCount": 16,
             "media": [
               {
                 "id": "2128899104231305216",
@@ -424,13 +492,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 201,
+          "viewCount": 214,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -455,15 +523,15 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16598,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 8,
-            "retweetCount": 0,
-            "replyCount": 2,
-            "viewCount": 1172,
+            "likeCount": 10,
+            "retweetCount": 1,
+            "replyCount": 3,
+            "viewCount": 1390,
             "quoteCount": 1,
-            "bookmarkCount": 2,
+            "bookmarkCount": 3,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -487,13 +555,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16597,
+            "followersCount": 16598,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
-          "retweetCount": 0,
+          "likeCount": 1,
+          "retweetCount": 1,
           "replyCount": 0,
-          "viewCount": 191,
+          "viewCount": 216,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -518,13 +586,13 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16597,
+              "followersCount": 16598,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
             "likeCount": 3,
             "retweetCount": 1,
             "replyCount": 1,
-            "viewCount": 523,
+            "viewCount": 555,
             "quoteCount": 1,
             "bookmarkCount": 0,
             "media": [
@@ -543,86 +611,11 @@
             "article": null
           },
           "retweetedPost": null
-        },
-        {
-          "id": "2129001240873066987",
-          "text": "RT @JeremyBWhite: As someone who's been in a toxic relationship with CalAccess for years, this @nlathanjourno  article hits so hard -- incl…",
-          "url": "https://x.com/UnrigLA/status/2129001240873066987",
-          "lang": "en",
-          "createdAt": "2026-12-04T23:53:45.000Z",
-          "conversationId": "2129001240873066987",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16597,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 7,
-          "replyCount": 0,
-          "viewCount": 38,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "JeremyBWhite",
-              "nlathanjourno"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2129000112076800182",
-            "text": "As someone who's been in a toxic relationship with CalAccess for years, this @nlathanjourno  article hits so hard -- including that they got part way through the rebuild (launched in 2016!) tore it down, and started over\n\nhttps://t.co/va0UcDDhc1 https://t.co/24YTBpARME",
-            "url": "https://x.com/JeremyBWhite/status/2129000112076800182",
-            "lang": "en",
-            "createdAt": "2026-12-04T23:49:16.000Z",
-            "conversationId": "2129000112076800182",
-            "inReplyToId": null,
-            "author": {
-              "id": "108338444",
-              "username": "JeremyBWhite",
-              "name": "Jeremy B. White",
-              "verified": false,
-              "followersCount": 55179,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1735393910426640384/dSgVljiG_normal.jpg"
-            },
-            "likeCount": 24,
-            "retweetCount": 7,
-            "replyCount": 1,
-            "viewCount": 1995,
-            "quoteCount": 0,
-            "bookmarkCount": 3,
-            "media": [
-              {
-                "id": "2129000024613023744",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYu6PhHbcAAkTUO.png?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [
-                "nlathanjourno"
-              ],
-              "urls": [
-                "https://calmatters.org/politics/2026/12/california-campaign-finance-website-2/?taid=6b12f1097b241900010f92e1&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
-              ]
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "c0bfafde-7e7b-44a2-b65d-7812aca7591a",
-        "nextCursor": "v2.yPPO1TuwVjsxhCZrPiAjUib_Jndxe7aNQBNh9mjybUL35vUVaG3uDmTpyB0yXBOJkltDyiopnNPR5TYhtIxoQfryZRnQhLICIlqk1ih-7rmxAfp1Rkk4Abh6XoiZJQ"
+        "requestId": "ebf5f674-da98-4c3d-86a6-9d5bd38573e5",
+        "nextCursor": "v2.d8Oyn66-K3rSDIysJ0X-kOHKiDP1fCaq0HFgGRmHjuHin8X1J7imVo6zVoc23gYEv70kmNtbMfDVrP5I68W7KpVf1JZm_h7honpbdSOkCDvHuotwuw3XBvVJEplQNw"
       }
     }
   },
@@ -649,7 +642,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "1f3104af-9f8c-4c01-a81e-ac77cf592092"
+        "requestId": "4b258dc2-027e-44f7-9ec1-d375e05d2ad9"
       }
     },
     "posts": {
@@ -1070,7 +1063,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213895,
+              "followersCount": 213870,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1131,8 +1124,8 @@
         }
       ],
       "meta": {
-        "requestId": "e51dbcc9-415b-470b-8752-199f6fbda6a8",
-        "nextCursor": "v2.6jmPHcX8zXznKw_scy97VLlILqlOpY3RoBwXltKPgvPz8e7gq8qVOxQiy7VWObnJ-7HMVmaQAvBMNrkMiBw1RjiaRHVB3DrHfUybeRwGJ9ZGgUJadJOsfQi_SqeZ1g"
+        "requestId": "9114e969-0047-4ddb-945a-2c9c7b2e7517",
+        "nextCursor": "v2.DwksLqizctrFzNGAFaHeOvpJkQXvKfRw7oCHXGdJmkLQ5I11w7OEI2neGS3US2kMvmWQjbTi31-Wcj9cUljsRRmVCCsq-lgvAq9lHh-Wl3gVQCCkDPIU45ITcSnpzg"
       }
     }
   }
