@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16596,
         "followingCount": 987,
-        "statusesCount": 31094,
-        "likeCount": 88241,
+        "statusesCount": 31104,
+        "likeCount": 88345,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "c4780605-637c-4d0a-b34b-54125311ab1f"
+        "requestId": "bb5c4acb-e149-46ac-9a24-cb3b328b8158"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 379,
           "retweetCount": 65,
           "replyCount": 25,
-          "viewCount": 102086,
+          "viewCount": 102147,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,142 +67,12 @@
           "retweetedPost": null
         },
         {
-          "id": "2129775687393480941",
-          "text": "RT @ladailynews: LAFD firefighter arrested in Boyle Heights on suspicion of kidnapping to commit rape https://t.co/2xoPzZwsCk",
-          "url": "https://x.com/UnrigLA/status/2129775687393480941",
+          "id": "2130484322125947174",
+          "text": "RT @reporterliz: For those keen on seeing the LA City Council take up a motion to hold a CD4 special elx sooner than later, it's on Friday'…",
+          "url": "https://x.com/UnrigLA/status/2130484322125947174",
           "lang": "en",
-          "createdAt": "2026-12-07T03:11:07.000Z",
-          "conversationId": "2129775687393480941",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 3,
-          "replyCount": 0,
-          "viewCount": 61,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "ladailynews"
-            ],
-            "urls": [
-              "https://www.dailynews.com/2026/12/06/lafd-firefighter-arrested-in-boyle-heights-on-suspicion-of-kidnapping-to-commit-rape/?utm_campaign=mrf-twitter-ladailynews&utm_source=twitter&utm_medium=social&mrfcid=202612076b115ed61961f969d6aaa76c"
-            ]
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2129768364524400840",
-            "text": "LAFD firefighter arrested in Boyle Heights on suspicion of kidnapping to commit rape https://t.co/2xoPzZwsCk",
-            "url": "https://x.com/ladailynews/status/2129768364524400840",
-            "lang": "en",
-            "createdAt": "2026-12-07T02:42:01.000Z",
-            "conversationId": "2129768364524400840",
-            "inReplyToId": null,
-            "author": {
-              "id": "5513142",
-              "username": "ladailynews",
-              "name": "L.A. Daily News",
-              "verified": false,
-              "followersCount": 66501,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/817475510024294401/RY6ugXx-_normal.jpg"
-            },
-            "likeCount": 4,
-            "retweetCount": 3,
-            "replyCount": 0,
-            "viewCount": 666,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://www.dailynews.com/2026/12/06/lafd-firefighter-arrested-in-boyle-heights-on-suspicion-of-kidnapping-to-commit-rape/?utm_campaign=mrf-twitter-ladailynews&utm_source=twitter&utm_medium=social&mrfcid=202612076b115ed61961f969d6aaa76c"
-              ]
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2129739649535070493",
-          "text": "RT @Awesomeast: My understanding is that if this requires a change to the City Charter, it has to go on the ballot for voters to decide. In…",
-          "url": "https://x.com/UnrigLA/status/2129739649535070493",
-          "lang": "en",
-          "createdAt": "2026-12-07T00:47:55.000Z",
-          "conversationId": "2129739649535070493",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 1,
-          "replyCount": 0,
-          "viewCount": 53,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "Awesomeast"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2129252563287736558",
-            "text": "My understanding is that if this requires a change to the City Charter, it has to go on the ballot for voters to decide. In the meantime, I think the Council should focus on calling the special election so District 4 residents can choose their own representative.",
-            "url": "https://x.com/Awesomeast/status/2129252563287736558",
-            "lang": "en",
-            "createdAt": "2026-12-05T16:32:25.000Z",
-            "conversationId": "2129252563287736558",
-            "inReplyToId": null,
-            "author": {
-              "id": "1758426538511597568",
-              "username": "Awesomeast",
-              "name": "Astine Suleimanyan",
-              "verified": false,
-              "followersCount": 15,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1765611613292470272/32UELFdG_normal.jpg"
-            },
-            "likeCount": 5,
-            "retweetCount": 1,
-            "replyCount": 1,
-            "viewCount": 599,
-            "quoteCount": 0,
-            "bookmarkCount": 2,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2129133159082230165",
-          "text": "RT @AugustaHollywd: @UnrigLA There are at least five candidates that I know of planning to run for this seat. \n\n@mhdcd8 knows very well tha…",
-          "url": "https://x.com/UnrigLA/status/2129133159082230165",
-          "lang": "en",
-          "createdAt": "2026-12-05T08:37:57.000Z",
-          "conversationId": "2129133159082230165",
+          "createdAt": "2026-12-09T02:06:59.000Z",
+          "conversationId": "2130484322125947174",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -215,62 +85,66 @@
           "likeCount": 0,
           "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 62,
+          "viewCount": 35,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "AugustaHollywd",
-              "UnrigLA",
-              "mhdcd8"
+              "reporterliz"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2129130844774429087",
-            "text": "@UnrigLA There are at least five candidates that I know of planning to run for this seat. \n\n@mhdcd8 knows very well that this CD4 community is desperately worried about having a smooth transition for our district. Not to mention, any delay tactic looks intentional towards our Mayor-elect.",
-            "url": "https://x.com/AugustaHollywd/status/2129130844774429087",
+            "id": "2130364689662312892",
+            "text": "For those keen on seeing the LA City Council take up a motion to hold a CD4 special elx sooner than later, it's on Friday's meeting agenda. It seems to leave room for another meeting next Tuesday, Dec. 15, before City Council breaks for recess on Dec. 16: https://t.co/DeQxqjxl7B https://t.co/VwKJGTcDVM",
+            "url": "https://x.com/reporterliz/status/2130364689662312892",
             "lang": "en",
-            "createdAt": "2026-12-05T08:28:45.000Z",
-            "conversationId": "2128984828796342722",
-            "inReplyToId": "2128984828796342722",
+            "createdAt": "2026-12-08T18:11:36.000Z",
+            "conversationId": "2130364689662312892",
+            "inReplyToId": null,
             "author": {
-              "id": "2495820012",
-              "username": "AugustaHollywd",
-              "name": "AugustaWeaverJohnson 🧡",
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 1650,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1069085489741754368/SUSnmEyX_normal.jpg"
+              "followersCount": 5204,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 4,
+            "likeCount": 10,
             "retweetCount": 2,
-            "replyCount": 1,
-            "viewCount": 476,
+            "replyCount": 0,
+            "viewCount": 903,
             "quoteCount": 0,
-            "bookmarkCount": 1,
-            "media": [],
+            "bookmarkCount": 0,
+            "media": [
+              {
+                "id": "2130364573417099264",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZCTStiaUAAcqdY.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
             "entities": {
               "hashtags": [],
-              "mentions": [
-                "UnrigLA",
-                "mhdcd8"
-              ],
-              "urls": []
+              "mentions": [],
+              "urls": [
+                "https://lms.lacity.gov/files/26-1653"
+              ]
             },
             "article": null
           }
         },
         {
-          "id": "2129101788704030832",
-          "text": "Even Rupert Murdoch is wondering wtf is going on with cops in this country. https://t.co/rdincjyqR0",
-          "url": "https://x.com/UnrigLA/status/2129101788704030832",
+          "id": "2130465443559379067",
+          "text": "RT @FilmThePoliceLA: Haha. I can’t with this City govt.",
+          "url": "https://x.com/UnrigLA/status/2130465443559379067",
           "lang": "en",
-          "createdAt": "2026-12-05T06:33:17.000Z",
-          "conversationId": "2129101788704030832",
+          "createdAt": "2026-12-09T00:51:58.000Z",
+          "conversationId": "2130465443559379067",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -280,17 +154,155 @@
             "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 6,
-          "retweetCount": 1,
+          "likeCount": 0,
+          "retweetCount": 9,
           "replyCount": 0,
-          "viewCount": 903,
+          "viewCount": 37,
           "quoteCount": 0,
           "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "FilmThePoliceLA"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2130456800042611141",
+            "text": "Haha. I can’t with this City govt.",
+            "url": "https://x.com/FilmThePoliceLA/status/2130456800042611141",
+            "lang": "en",
+            "createdAt": "2026-12-09T00:17:37.000Z",
+            "conversationId": "2130456800042611141",
+            "inReplyToId": null,
+            "author": {
+              "id": "16858860",
+              "username": "FilmThePoliceLA",
+              "name": "Film The Police LA",
+              "verified": true,
+              "followersCount": 96798,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+            },
+            "likeCount": 43,
+            "retweetCount": 9,
+            "replyCount": 1,
+            "viewCount": 2012,
+            "quoteCount": 0,
+            "bookmarkCount": 2,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2130465410948661276",
+          "text": "CM Lee and Hutt have introduced a motion seeking to update the municipal code to \"establish safe worship zones in accordance\" w/ the recently passed/signed AB 2664. https://t.co/vdMd4AFstp",
+          "url": "https://x.com/UnrigLA/status/2130465410948661276",
+          "lang": "en",
+          "createdAt": "2026-12-09T00:51:50.000Z",
+          "conversationId": "2130465410948661276",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 2,
+          "retweetCount": 0,
+          "replyCount": 0,
+          "viewCount": 541,
+          "quoteCount": 0,
+          "bookmarkCount": 1,
           "media": [
             {
-              "id": "2129101784367136768",
+              "id": "2130465385820622848",
               "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYwWytvagAA01YD.jpg?name=orig",
+              "url": "https://pbs.twimg.com/media/HZDu-xAakAABLST.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2130456636871557415",
+            "text": "The local cult is very rude to me. https://t.co/tPzLb7KXOw",
+            "url": "https://x.com/FilmThePoliceLA/status/2130456636871557415",
+            "lang": "en",
+            "createdAt": "2026-12-09T00:16:58.000Z",
+            "conversationId": "2130456636871557415",
+            "inReplyToId": null,
+            "author": {
+              "id": "16858860",
+              "username": "FilmThePoliceLA",
+              "name": "Film The Police LA",
+              "verified": true,
+              "followersCount": 96798,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+            },
+            "likeCount": 160,
+            "retweetCount": 12,
+            "replyCount": 10,
+            "viewCount": 4282,
+            "quoteCount": 2,
+            "bookmarkCount": 3,
+            "media": [
+              {
+                "id": "2130456592185454592",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2130456592185454592/vid/avc1/1080x1920/hKDjQyVdAoSzVHPA.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2130456592185454592/img/InZD9Ljs3sZdvEiz.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2130443172786618817",
+          "text": "The 2nd Financial Status Report is up, and projected overspending for the fiscal year has grown from $322 million to $423 million. https://t.co/urBoliAMHy",
+          "url": "https://x.com/UnrigLA/status/2130443172786618817",
+          "lang": "en",
+          "createdAt": "2026-12-08T23:23:28.000Z",
+          "conversationId": "2130443172786618817",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 24,
+          "retweetCount": 8,
+          "replyCount": 2,
+          "viewCount": 4062,
+          "quoteCount": 3,
+          "bookmarkCount": 3,
+          "media": [
+            {
+              "id": "2130443074195329024",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZDasDuakAAdrN3.jpg?name=orig",
               "previewImageUrl": null
             }
           ],
@@ -304,12 +316,46 @@
           "retweetedPost": null
         },
         {
-          "id": "2128984828796342722",
-          "text": "MHD insists he's not trying to undermine the Mayor-elect but that's exactly what he's doing to her district:\n-Ditching 60 yrs of precedent that we hold hold special elections in these scenarios\n-Delaying vote til after recess\n-Throw in sham illegal attempt to switch to RCV",
-          "url": "https://x.com/UnrigLA/status/2128984828796342722",
+          "id": "2130443222103298067",
+          "text": "https://t.co/ESEF02cYSW",
+          "url": "https://x.com/UnrigLA/status/2130443222103298067",
+          "lang": "zxx",
+          "createdAt": "2026-12-08T23:23:40.000Z",
+          "conversationId": "2130443172786618817",
+          "inReplyToId": "2130443172786618817",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 4,
+          "retweetCount": 1,
+          "replyCount": 0,
+          "viewCount": 385,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": [
+              "https://lms.lacity.gov/files/26-0600-S119?tab=documents"
+            ]
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": null
+        },
+        {
+          "id": "2130437909455175732",
+          "text": "Tucked into the end of tomorrow's special meeting agenda we have a closed session discussion for LA City Council re: AG Rob Bonta's meandering inquiry into the Fed Tapes scandal. https://t.co/Px2lYkaMP9",
+          "url": "https://x.com/UnrigLA/status/2130437909455175732",
           "lang": "en",
-          "createdAt": "2026-12-04T22:48:32.000Z",
-          "conversationId": "2128984828796342722",
+          "createdAt": "2026-12-08T23:02:33.000Z",
+          "conversationId": "2130437909455175732",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -319,128 +365,33 @@
             "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 10,
-          "retweetCount": 1,
-          "replyCount": 3,
-          "viewCount": 1620,
-          "quoteCount": 1,
-          "bookmarkCount": 3,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2128979816473063431",
-            "text": "Ethan Weaver, who threw his hat in for the 2028 CD4 race and is likely to run in a special elx, says this is \"undemocratic maneuvering.\"\n\n\"Radically changing our system right before an election will only further discourage voting,\" he said in a statement. https://t.co/H0Wab0VWuU",
-            "url": "https://x.com/reporterliz/status/2128979816473063431",
-            "lang": "en",
-            "createdAt": "2026-12-04T22:28:37.000Z",
-            "conversationId": "2128979816473063431",
-            "inReplyToId": null,
-            "author": {
-              "id": "37085458",
-              "username": "reporterliz",
-              "name": "Elizabeth Chou",
-              "verified": false,
-              "followersCount": 5198,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
-            },
-            "likeCount": 9,
-            "retweetCount": 1,
-            "replyCount": 1,
-            "viewCount": 2906,
-            "quoteCount": 2,
-            "bookmarkCount": 3,
-            "media": [
-              {
-                "id": "2128979812723400705",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYun3B9bIAEWBRt.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
-          "retweetedPost": null
-        },
-        {
-          "id": "2128986327236718792",
-          "text": "Beyond the giant distraction all of those extra, unnecessarily created, campaign accounts will suck up time from the Ethics Commission who will need to assist with, monitor, and audit them. Campaigns will also be forced to juggle that added legal/admin mess.",
-          "url": "https://x.com/UnrigLA/status/2128986327236718792",
-          "lang": "en",
-          "createdAt": "2026-12-04T22:54:29.000Z",
-          "conversationId": "2128984828796342722",
-          "inReplyToId": "2128985514091139553",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 1,
-          "retweetCount": 0,
+          "likeCount": 11,
+          "retweetCount": 3,
           "replyCount": 1,
-          "viewCount": 296,
+          "viewCount": 782,
           "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
+          "bookmarkCount": 1,
+          "media": [
+            {
+              "id": "2130436761256071168",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZDU8mMaEAAlmEA.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
           "entities": {
             "hashtags": [],
             "mentions": [],
             "urls": []
           },
           "article": null,
-          "quotedPost": null,
-          "retweetedPost": null
-        },
-        {
-          "id": "2129009703984550008",
-          "text": "Quite the cloud to leave hanging over the Mayor-elect’s first 30 days.\nhttps://t.co/xKzr0YVz0I",
-          "url": "https://x.com/UnrigLA/status/2129009703984550008",
-          "lang": "en",
-          "createdAt": "2026-12-05T00:27:23.000Z",
-          "conversationId": "2128984828796342722",
-          "inReplyToId": "2128986327236718792",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16596,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 0,
-          "replyCount": 0,
-          "viewCount": 141,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": [
-              "https://x.com/unrigla/status/2128984828796342722?a=kOhpEcX_wPgMIbVYO-8&s=46"
-            ]
-          },
-          "article": null,
           "quotedPost": {
-            "id": "2128984828796342722",
-            "text": "MHD insists he's not trying to undermine the Mayor-elect but that's exactly what he's doing to her district:\n-Ditching 60 yrs of precedent that we hold hold special elections in these scenarios\n-Delaying vote til after recess\n-Throw in sham illegal attempt to switch to RCV",
-            "url": "https://x.com/UnrigLA/status/2128984828796342722",
+            "id": "2108723820911878559",
+            "text": "“We will endeavor to bring the truth to light to help restore confidence in the process for the people of our state.”\n\n4 years after the fed tapes were released and we’re still waiting…",
+            "url": "https://x.com/UnrigLA/status/2108723820911878559",
             "lang": "en",
-            "createdAt": "2026-12-04T22:48:32.000Z",
-            "conversationId": "2128984828796342722",
+            "createdAt": "2026-10-10T00:58:31.000Z",
+            "conversationId": "2108723820911878559",
             "inReplyToId": null,
             "author": {
               "id": "1022564507971801088",
@@ -450,10 +401,10 @@
               "followersCount": 16596,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 10,
+            "likeCount": 16,
             "retweetCount": 1,
-            "replyCount": 3,
-            "viewCount": 1620,
+            "replyCount": 1,
+            "viewCount": 1542,
             "quoteCount": 1,
             "bookmarkCount": 3,
             "media": [],
@@ -467,13 +418,13 @@
           "retweetedPost": null
         },
         {
-          "id": "2129004181457650075",
-          "text": "“Councilmembers, friends, and hecklers…” https://t.co/ZVKcj4RYID",
-          "url": "https://x.com/UnrigLA/status/2129004181457650075",
+          "id": "2130438772722712844",
+          "text": "LA City Council discussed the potential legal exposure re: 2021 redistricting once, back in March 2025, but hasn't since. \nhttps://t.co/T4mHunwGab",
+          "url": "https://x.com/UnrigLA/status/2130438772722712844",
           "lang": "en",
-          "createdAt": "2026-12-05T00:05:26.000Z",
-          "conversationId": "2129004181457650075",
-          "inReplyToId": null,
+          "createdAt": "2026-12-08T23:05:59.000Z",
+          "conversationId": "2130437909455175732",
+          "inReplyToId": "2130437909455175732",
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
@@ -482,33 +433,28 @@
             "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 22,
+          "likeCount": 4,
           "retweetCount": 1,
-          "replyCount": 2,
-          "viewCount": 3505,
-          "quoteCount": 2,
-          "bookmarkCount": 8,
-          "media": [
-            {
-              "id": "2129004157529210880",
-              "type": "video",
-              "url": "https://video.twimg.com/amplify_video/2129004157529210880/vid/avc1/828x450/gqZYi_t3nEc_l18w.mp4?tag=29",
-              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2129004157529210880/img/hz_-DhaIJvXXIAAg.jpg"
-            }
-          ],
+          "replyCount": 0,
+          "viewCount": 292,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [],
-            "urls": []
+            "urls": [
+              "https://x.com/UnrigLA/status/1841655540558266571?a=c6j67u5spFsQPepScRg&s=20"
+            ]
           },
           "article": null,
           "quotedPost": {
-            "id": "2128944447044080044",
-            "text": "After one term of Bass &amp; Hydee these two don’t seem so bad. https://t.co/6hUrtgbbC7",
-            "url": "https://x.com/UnrigLA/status/2128944447044080044",
+            "id": "1841655540558266571",
+            "text": "“California Atty. Gen. Rob Bonta has begun pressing Los Angeles political leaders to sign a legal agreement that would force them to draw new boundaries for the city’s 15 council districts — a dramatic step that could set off shock waves at City Hall.”\nhttps://t.co/LblGNpqcUE",
+            "url": "https://x.com/UnrigLA/status/1841655540558266571",
             "lang": "en",
-            "createdAt": "2026-12-04T20:08:04.000Z",
-            "conversationId": "2128944447044080044",
+            "createdAt": "2024-10-03T01:44:31.000Z",
+            "conversationId": "1841655540558266571",
             "inReplyToId": null,
             "author": {
               "id": "1022564507971801088",
@@ -518,36 +464,31 @@
               "followersCount": 16596,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 37,
-            "retweetCount": 1,
-            "replyCount": 4,
-            "viewCount": 5873,
-            "quoteCount": 3,
+            "likeCount": 47,
+            "retweetCount": 6,
+            "replyCount": 1,
+            "viewCount": 7274,
+            "quoteCount": 4,
             "bookmarkCount": 5,
-            "media": [
-              {
-                "id": "2128944441516036096",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYuHsJ8bEAAk2VU.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
+            "media": [],
             "entities": {
               "hashtags": [],
               "mentions": [],
-              "urls": []
+              "urls": [
+                "https://www.latimes.com/california/story/2024-10-02/attorney-general-investigation-redistricting-la-city-council-redraw-district-boundaries"
+              ]
             },
             "article": null
           },
           "retweetedPost": null
         },
         {
-          "id": "2128922486083551662",
-          "text": "Please don't fall for this, it's a shameless attempt to delay/avoid a special election in CD 4. \n\nZERO legal or administrative viability. I support RCV &amp; I literally pitched this idea (RCV for special elections only) to RCV advocates last year as a fallback option to build from.",
-          "url": "https://x.com/UnrigLA/status/2128922486083551662",
+          "id": "2130428589879525573",
+          "text": "RT @StreetsblogNYC: Months after our investigation into the second-worst speeder in New York City, a Staten Island cop, we’ve finally found…",
+          "url": "https://x.com/UnrigLA/status/2130428589879525573",
           "lang": "en",
-          "createdAt": "2026-12-04T18:40:48.000Z",
-          "conversationId": "2128922486083551662",
+          "createdAt": "2026-12-08T22:25:31.000Z",
+          "conversationId": "2130428589879525573",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
@@ -557,62 +498,129 @@
             "followersCount": 16596,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 55,
-          "retweetCount": 5,
-          "replyCount": 4,
-          "viewCount": 3517,
-          "quoteCount": 2,
-          "bookmarkCount": 9,
+          "likeCount": 0,
+          "retweetCount": 329,
+          "replyCount": 0,
+          "viewCount": 46,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
-            "mentions": [],
+            "mentions": [
+              "StreetsblogNYC"
+            ],
             "urls": []
           },
           "article": null,
-          "quotedPost": {
-            "id": "2128899128881291769",
-            "text": "The LA City Council's Rules Committee just moved to try to do a ranked choice voting process to elect a replacement for Nithya Raman to rep the 4th District. \n\nHere's Council President Harris-Dawson explaining the reasoning... https://t.co/S0jjp5fI2Q",
-            "url": "https://x.com/reporterliz/status/2128899128881291769",
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2130275554276307052",
+            "text": "Months after our investigation into the second-worst speeder in New York City, a Staten Island cop, we’ve finally found number one:\n\nHis name is Eli Mbazbaz, and his Audi A6 has gotten 1,159 speeding and red light camera tickets since June 2023. https://t.co/2UOX7aMm2x https://t.co/2Djh2Ub587",
+            "url": "https://x.com/StreetsblogNYC/status/2130275554276307052",
             "lang": "en",
-            "createdAt": "2026-12-04T17:08:00.000Z",
-            "conversationId": "2128899128881291769",
+            "createdAt": "2026-12-08T12:17:25.000Z",
+            "conversationId": "2130275554276307052",
             "inReplyToId": null,
             "author": {
-              "id": "37085458",
-              "username": "reporterliz",
-              "name": "Elizabeth Chou",
-              "verified": false,
-              "followersCount": 5198,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
+              "id": "128750686",
+              "username": "StreetsblogNYC",
+              "name": "Streetsblog New York City",
+              "verified": true,
+              "followersCount": 62213,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1676660475801620483/J49almxM_normal.jpg"
             },
-            "likeCount": 65,
-            "retweetCount": 16,
-            "replyCount": 11,
-            "viewCount": 22554,
-            "quoteCount": 13,
-            "bookmarkCount": 16,
+            "likeCount": 4354,
+            "retweetCount": 329,
+            "replyCount": 167,
+            "viewCount": 730272,
+            "quoteCount": 186,
+            "bookmarkCount": 660,
             "media": [
               {
-                "id": "2128899104231305216",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2128899104231305216/vid/avc1/1280x720/XFQH7v1RYxD8hY56.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2128899104231305216/img/GnUpLFO9YB-xXWXf.jpg"
+                "id": "2130275010551877632",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZBB1d3WEAA2s5m.jpg?name=orig",
+                "previewImageUrl": null
               }
             ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://nyc.streetsblog.org/2026/12/08/the-man-with-a-thousand-speeding-tickets"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2130392926887022949",
+          "text": "RT @JayShams: it's useful to think of Mr. Beast as a private prison company with a profitable youtube account attached",
+          "url": "https://x.com/UnrigLA/status/2130392926887022949",
+          "lang": "en",
+          "createdAt": "2026-12-08T20:03:49.000Z",
+          "conversationId": "2130392926887022949",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16596,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 233,
+          "replyCount": 0,
+          "viewCount": 45,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "JayShams"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2130333332617454069",
+            "text": "it's useful to think of Mr. Beast as a private prison company with a profitable youtube account attached",
+            "url": "https://x.com/JayShams/status/2130333332617454069",
+            "lang": "en",
+            "createdAt": "2026-12-08T16:07:00.000Z",
+            "conversationId": "2130333332617454069",
+            "inReplyToId": null,
+            "author": {
+              "id": "19355276",
+              "username": "JayShams",
+              "name": "Jacob Shamsian ⚖️",
+              "verified": false,
+              "followersCount": 38092,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1679914233100902400/6cJQRNmG_normal.jpg"
+            },
+            "likeCount": 3632,
+            "retweetCount": 233,
+            "replyCount": 6,
+            "viewCount": 73563,
+            "quoteCount": 2,
+            "bookmarkCount": 146,
+            "media": [],
             "entities": {
               "hashtags": [],
               "mentions": [],
               "urls": []
             },
             "article": null
-          },
-          "retweetedPost": null
+          }
         }
       ],
       "meta": {
-        "requestId": "577b41a2-ee6c-48ae-bf28-b9ac2ad8257f",
-        "nextCursor": "v2.HdpuFOKWHTWd6mn1lyJP-kVOGriNh63XbkQagJOcIa7OVpPYLGckXEZct5jm_Bjk4jTnGq2T1GX7PhVLed43XZ7gI7juDRphRonBvndraVjG0Oz5aSbzFLKNrVCGeQ"
+        "requestId": "260a26ad-07ba-4f4e-8c70-a558bbac8869",
+        "nextCursor": "v2.wxyn732s5QshJ5FjD4-v7k0ZSKtxyEi6rPuOGADo4MiQmedmmBxtwwjSI3Z51ha7ZMI-OyDxTwKIyiARup00KTRtFKKLDTv6E0KJVfyVo8YODaUiypdu66vchfAeNw"
       }
     }
   },
@@ -628,7 +636,7 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1125141238192021504/1629868702",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 6938,
+        "followersCount": 6937,
         "followingCount": 335,
         "statusesCount": 1089,
         "likeCount": 608,
@@ -639,7 +647,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "ae912099-4cd9-476f-bdfd-5262150b044a"
+        "requestId": "e6fe76dc-4b96-47f5-b1f4-c6a6575785d2"
       }
     },
     "posts": {
@@ -657,13 +665,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5068,
+          "viewCount": 5069,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -698,7 +706,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 9,
@@ -739,7 +747,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 17,
@@ -773,7 +781,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 6,
@@ -812,7 +820,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 4,
@@ -853,7 +861,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -921,13 +929,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 24,
           "retweetCount": 7,
           "replyCount": 0,
-          "viewCount": 3835,
+          "viewCount": 3836,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -957,7 +965,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -992,7 +1000,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4700,
+              "followersCount": 4701,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1027,7 +1035,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1060,7 +1068,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213785,
+              "followersCount": 213739,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1093,13 +1101,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6938,
+            "followersCount": 6937,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 15,
           "retweetCount": 1,
           "replyCount": 2,
-          "viewCount": 1193,
+          "viewCount": 1194,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -1121,8 +1129,8 @@
         }
       ],
       "meta": {
-        "requestId": "87fed0c1-7d0b-41e0-92a5-65c661f9d346",
-        "nextCursor": "v2.LJ-qDtsNeb7Ww1nP6LUSLpbJZZDDRUt7XcQ8zNzUIfN7EBwf9ju7dnTFGhtb4HAV0PQeIj9g0-FV5jpBdEHRXAYY0us3uouPbxyGOM9UIbGKY_OqOfHxLqYitNaE8w"
+        "requestId": "848f202e-6d6c-400c-855e-df25b2fe21cd",
+        "nextCursor": "v2.ro_3adpbEzdjj-BFvaWvcqAKXxqraZHRFABAgpER_uNeE4__fObgzusbLRIaYUWrz91AiHQYdOozVauAtTm3ogvDz9FFTOsERZEdXPG_Xh2arB8UJCiXp9HliY_pYg"
       }
     }
   }
