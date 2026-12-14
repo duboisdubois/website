@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16614,
+        "followersCount": 16619,
         "followingCount": 987,
-        "statusesCount": 31212,
-        "likeCount": 88566,
+        "statusesCount": 31223,
+        "likeCount": 88600,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "993c70ca-ecfc-4606-a637-ed06373addf7"
+        "requestId": "ce357205-233b-420a-8b94-9f635fe24ce2"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 379,
+          "likeCount": 382,
           "retweetCount": 65,
           "replyCount": 25,
-          "viewCount": 102778,
+          "viewCount": 102950,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,239 +67,27 @@
           "retweetedPost": null
         },
         {
-          "id": "2132221424802894064",
-          "text": "RT @LACity: TUNE IN TODAY: Watch Nithya Raman take the oath of office as the 44th Mayor of Los Angeles at 2 p.m. \n\n🔴 Stream live at https:/…",
-          "url": "https://x.com/UnrigLA/status/2132221424802894064",
+          "id": "2132322915840585785",
+          "text": "Open the schools!",
+          "url": "https://x.com/UnrigLA/status/2132322915840585785",
           "lang": "en",
-          "createdAt": "2026-12-13T21:09:37.000Z",
-          "conversationId": "2132221424802894064",
+          "createdAt": "2026-12-14T03:52:54.000Z",
+          "conversationId": "2132322915840585785",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
-          "retweetCount": 23,
+          "likeCount": 20,
+          "retweetCount": 1,
           "replyCount": 0,
-          "viewCount": 23,
-          "quoteCount": 0,
+          "viewCount": 863,
+          "quoteCount": 1,
           "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "LACity"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132170522276348305",
-            "text": "TUNE IN TODAY: Watch Nithya Raman take the oath of office as the 44th Mayor of Los Angeles at 2 p.m. \n\n🔴 Stream live at https://t.co/jptM5Ddq6U https://t.co/uGEiSKWBRp",
-            "url": "https://x.com/LACity/status/2132170522276348305",
-            "lang": "en",
-            "createdAt": "2026-12-13T17:47:20.000Z",
-            "conversationId": "2132170522276348305",
-            "inReplyToId": null,
-            "author": {
-              "id": "880028463704363008",
-              "username": "LACity",
-              "name": "City of Los Angeles",
-              "verified": false,
-              "followersCount": 141647,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1673409706642264065/PyHbwb1N_normal.png"
-            },
-            "likeCount": 86,
-            "retweetCount": 23,
-            "replyCount": 64,
-            "viewCount": 5007,
-            "quoteCount": 9,
-            "bookmarkCount": 8,
-            "media": [
-              {
-                "id": "2132170519776575488",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZb9yn_XwAAeRoz.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://youtube.com/@lacity"
-              ]
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2132203593642193279",
-          "text": "RT @Noah__Goldberg: Mayor-elect Nithya Raman arrives at City Hall ahead of her inauguration — on a bus with family that said “not in servic…",
-          "url": "https://x.com/UnrigLA/status/2132203593642193279",
-          "lang": "en",
-          "createdAt": "2026-12-13T19:58:45.000Z",
-          "conversationId": "2132203593642193279",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16614,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 12,
-          "replyCount": 0,
-          "viewCount": 30,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "Noah__Goldberg"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132201669329121440",
-            "text": "Mayor-elect Nithya Raman arrives at City Hall ahead of her inauguration — on a bus with family that said “not in service” https://t.co/qqho9ULcEq",
-            "url": "https://x.com/Noah__Goldberg/status/2132201669329121440",
-            "lang": "en",
-            "createdAt": "2026-12-13T19:51:07.000Z",
-            "conversationId": "2132201669329121440",
-            "inReplyToId": null,
-            "author": {
-              "id": "2241682598",
-              "username": "Noah__Goldberg",
-              "name": "Noah Goldberg",
-              "verified": false,
-              "followersCount": 11067,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1562121397983277057/g8p659_k_normal.jpg"
-            },
-            "likeCount": 225,
-            "retweetCount": 12,
-            "replyCount": 12,
-            "viewCount": 13706,
-            "quoteCount": 4,
-            "bookmarkCount": 19,
-            "media": [
-              {
-                "id": "2132201633849516032",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2132201633849516032/vid/avc1/720x1280/ApMCfnLqG-dnTxTU.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132201633849516032/img/J6_16VizSXg-3j6g.jpg"
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2131992876796236126",
-          "text": "RT @UnrigLA: CM Park’s consultant mentioning a couple things that would only be relevant for someone seeking to leverage this into a run fo…",
-          "url": "https://x.com/UnrigLA/status/2131992876796236126",
-          "lang": "en",
-          "createdAt": "2026-12-13T06:01:26.000Z",
-          "conversationId": "2131992876796236126",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16614,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 4,
-          "replyCount": 0,
-          "viewCount": null,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "UnrigLA"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2131980605202338259",
-            "text": "CM Park’s consultant mentioning a couple things that would only be relevant for someone seeking to leverage this into a run for higher office. https://t.co/RjjZ5tcVBX",
-            "url": "https://x.com/UnrigLA/status/2131980605202338259",
-            "lang": "en",
-            "createdAt": "2026-12-13T05:12:41.000Z",
-            "conversationId": "2131913515372085657",
-            "inReplyToId": "2131926802323128561",
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16614,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 22,
-            "retweetCount": 4,
-            "replyCount": 1,
-            "viewCount": 898,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [
-              {
-                "id": "2131980601649737729",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZZRD71bMAEKw3W.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2131913515372085657",
-          "text": "I don’t care who it is, no Councilmember has enough time to properly tend to two Council Districts.\n\nIsn’t she supposed to be 100% focused on Palisades rebuild?",
-          "url": "https://x.com/UnrigLA/status/2131913515372085657",
-          "lang": "en",
-          "createdAt": "2026-12-13T00:46:05.000Z",
-          "conversationId": "2131913515372085657",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16614,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 115,
-          "retweetCount": 7,
-          "replyCount": 2,
-          "viewCount": 4404,
-          "quoteCount": 2,
-          "bookmarkCount": 2,
           "media": [],
           "entities": {
             "hashtags": [],
@@ -308,230 +96,424 @@
           },
           "article": null,
           "quotedPost": {
-            "id": "2131890246707212670",
-            "text": "NEW: Traci Park to be temporary overseer of Nithya Raman’s Council District https://t.co/exuf1eAuv0",
-            "url": "https://x.com/sherlyholmes/status/2131890246707212670",
+            "id": "2131937783082320237",
+            "text": "VJ EDGECOMBE OH MY GOODNESS \n\nEMPATHETIC SLAM. 🔥🔥🔥 https://t.co/wwx6owAj08",
+            "url": "https://x.com/TheHoopCentral/status/2131937783082320237",
             "lang": "en",
-            "createdAt": "2026-12-12T23:13:38.000Z",
-            "conversationId": "2131890246707212670",
+            "createdAt": "2026-12-13T02:22:31.000Z",
+            "conversationId": "2131937783082320237",
             "inReplyToId": null,
             "author": {
-              "id": "13479902",
-              "username": "sherlyholmes",
-              "name": "Julia Wick",
-              "verified": false,
-              "followersCount": 15771,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2101441690485874688/M7UVZqEt_normal.jpg"
+              "id": "3022889996",
+              "username": "TheHoopCentral",
+              "name": "Hoop Central",
+              "verified": true,
+              "followersCount": 1685228,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/789575321905270785/YAnuXhye_normal.jpg"
             },
-            "likeCount": 59,
-            "retweetCount": 19,
-            "replyCount": 12,
-            "viewCount": 22456,
-            "quoteCount": 21,
-            "bookmarkCount": 9,
-            "media": [],
+            "likeCount": 5019,
+            "retweetCount": 238,
+            "replyCount": 40,
+            "viewCount": 388340,
+            "quoteCount": 47,
+            "bookmarkCount": 137,
+            "media": [
+              {
+                "id": "2131936252572106752",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2131936252572106752/vid/avc1/1080x1080/Q71yJCBNkavLmXYd.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131936252572106752/img/obLX98hegh_r3RiI.jpg"
+              }
+            ],
             "entities": {
               "hashtags": [],
               "mentions": [],
-              "urls": [
-                "https://lamaterial.com/p/traci-park-nithya-raman-temporary-council-seat"
-              ]
+              "urls": []
             },
             "article": null
           },
           "retweetedPost": null
         },
         {
-          "id": "2131926802323128561",
-          "text": "Maybe CD 4 deserves a leader who is actually going to treat CD 4 like their top priority?!?\nhttps://t.co/cvrhvp5J4S https://t.co/RSTNQ3fAMn",
-          "url": "https://x.com/UnrigLA/status/2131926802323128561",
+          "id": "2132277348846412140",
+          "text": "This is how you appeal to Lakers fans.",
+          "url": "https://x.com/UnrigLA/status/2132277348846412140",
           "lang": "en",
-          "createdAt": "2026-12-13T01:38:53.000Z",
-          "conversationId": "2131913515372085657",
-          "inReplyToId": "2131914392363282676",
+          "createdAt": "2026-12-14T00:51:50.000Z",
+          "conversationId": "2132277348846412140",
+          "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 15,
-          "retweetCount": 3,
+          "likeCount": 346,
+          "retweetCount": 16,
           "replyCount": 1,
-          "viewCount": 789,
+          "viewCount": 11187,
+          "quoteCount": 1,
+          "bookmarkCount": 22,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2132274560837754958",
+            "text": "LA Mayor Nithya Raman refers to Massachusetts, the state she grew up in, as \"a strange and distant land,\" in inauguration speech. https://t.co/J3jrygb7cr",
+            "url": "https://x.com/SpecNews1SoCal/status/2132274560837754958",
+            "lang": "en",
+            "createdAt": "2026-12-14T00:40:45.000Z",
+            "conversationId": "2132274560837754958",
+            "inReplyToId": null,
+            "author": {
+              "id": "1046792822039482368",
+              "username": "SpecNews1SoCal",
+              "name": "Spectrum News 1 SoCal",
+              "verified": false,
+              "followersCount": 11261,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1630691870140678144/YyOVL1m5_normal.jpg"
+            },
+            "likeCount": 230,
+            "retweetCount": 31,
+            "replyCount": 36,
+            "viewCount": 45571,
+            "quoteCount": 11,
+            "bookmarkCount": 59,
+            "media": [
+              {
+                "id": "2132274533134462976",
+                "type": "video",
+                "url": "https://video.twimg.com/ext_tw_video/2132274533134462976/pu/vid/avc1/720x1280/vd9nEDsvL-l1fTeS.mp4?tag=12",
+                "previewImageUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132274533134462976/pu/img/2XWTpa79ukwAIE6i.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2132322367062045009",
+          "text": "It’s also how you make fun of Jim McDonnell\nhttps://t.co/hmzQ91XTlx",
+          "url": "https://x.com/UnrigLA/status/2132322367062045009",
+          "lang": "en",
+          "createdAt": "2026-12-14T03:50:43.000Z",
+          "conversationId": "2132277348846412140",
+          "inReplyToId": "2132277348846412140",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16619,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 4,
+          "retweetCount": 0,
+          "replyCount": 0,
+          "viewCount": 340,
           "quoteCount": 0,
           "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": [
+              "https://x.com/unrigla/status/1851389464167530858?a=p_4mFFmGyOQF-vIrVcM&s=46"
+            ]
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "1851389464167530858",
+            "text": "Jim McDonnell's Boston accent isn't quite as strong, but still unsettling and another reason to oppose his appointment to LAPD Chief.",
+            "url": "https://x.com/UnrigLA/status/1851389464167530858",
+            "lang": "en",
+            "createdAt": "2024-10-29T22:23:40.000Z",
+            "conversationId": "1851389464167530858",
+            "inReplyToId": null,
+            "author": {
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
+              "verified": false,
+              "followersCount": 16619,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+            },
+            "likeCount": 2,
+            "retweetCount": 0,
+            "replyCount": 0,
+            "viewCount": 1096,
+            "quoteCount": 1,
+            "bookmarkCount": 0,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2132276771617927226",
+          "text": "RT @SpecNews1SoCal: LA Mayor Nithya Raman refers to Massachusetts, the state she grew up in, as \"a strange and distant land,\" in inaugurati…",
+          "url": "https://x.com/UnrigLA/status/2132276771617927226",
+          "lang": "en",
+          "createdAt": "2026-12-14T00:49:32.000Z",
+          "conversationId": "2132276771617927226",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16619,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 31,
+          "replyCount": 0,
+          "viewCount": 39,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "SpecNews1SoCal"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2132274560837754958",
+            "text": "LA Mayor Nithya Raman refers to Massachusetts, the state she grew up in, as \"a strange and distant land,\" in inauguration speech. https://t.co/J3jrygb7cr",
+            "url": "https://x.com/SpecNews1SoCal/status/2132274560837754958",
+            "lang": "en",
+            "createdAt": "2026-12-14T00:40:45.000Z",
+            "conversationId": "2132274560837754958",
+            "inReplyToId": null,
+            "author": {
+              "id": "1046792822039482368",
+              "username": "SpecNews1SoCal",
+              "name": "Spectrum News 1 SoCal",
+              "verified": false,
+              "followersCount": 11261,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1630691870140678144/YyOVL1m5_normal.jpg"
+            },
+            "likeCount": 230,
+            "retweetCount": 31,
+            "replyCount": 36,
+            "viewCount": 45571,
+            "quoteCount": 11,
+            "bookmarkCount": 59,
+            "media": [
+              {
+                "id": "2132274533134462976",
+                "type": "video",
+                "url": "https://video.twimg.com/ext_tw_video/2132274533134462976/pu/vid/avc1/720x1280/vd9nEDsvL-l1fTeS.mp4?tag=12",
+                "previewImageUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2132274533134462976/pu/img/2XWTpa79ukwAIE6i.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2132272266524451033",
+          "text": "Nithya Raman sworn in as Mayor of LA by her kids. https://t.co/SJeKN3QIwg",
+          "url": "https://x.com/UnrigLA/status/2132272266524451033",
+          "lang": "en",
+          "createdAt": "2026-12-14T00:31:38.000Z",
+          "conversationId": "2132272266524451033",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16619,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 154,
+          "retweetCount": 15,
+          "replyCount": 4,
+          "viewCount": 2684,
+          "quoteCount": 2,
+          "bookmarkCount": 9,
           "media": [
             {
-              "id": "2131926798724399104",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZYgIMUagAApC2t.jpg?name=orig",
-              "previewImageUrl": null
+              "id": "2132272084109934592",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2132272084109934592/vid/avc1/1262x720/qLGsftdyZVnb0apg.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132272084109934592/img/PTIawzMM1xam6dTx.jpg"
             }
           ],
           "entities": {
             "hashtags": [],
             "mentions": [],
-            "urls": [
-              "https://x.com/sherlyholmes/status/2131922101619835259?a=C2JiwBRu6-xyvwed95k&s=46"
-            ]
+            "urls": []
           },
           "article": null,
-          "quotedPost": {
-            "id": "2131922101619835259",
-            "text": "Response from @TraciParkforLA https://t.co/bZTJmaBdTW",
-            "url": "https://x.com/sherlyholmes/status/2131922101619835259",
-            "lang": "en",
-            "createdAt": "2026-12-13T01:20:12.000Z",
-            "conversationId": "2131922101619835259",
+          "quotedPost": null,
+          "retweetedPost": null
+        },
+        {
+          "id": "2132270508096053562",
+          "text": "RT @leodaube: Mayor @nithyavraman https://t.co/9393UwMojT",
+          "url": "https://x.com/UnrigLA/status/2132270508096053562",
+          "lang": "es",
+          "createdAt": "2026-12-14T00:24:39.000Z",
+          "conversationId": "2132270508096053562",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16619,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 36,
+          "replyCount": 0,
+          "viewCount": 45,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [
+            {
+              "id": "2132265551443709952",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZdUOMia0AAovdX.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "leodaube",
+              "nithyavraman"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2132265560675377600",
+            "text": "Mayor @nithyavraman https://t.co/9393UwMojT",
+            "url": "https://x.com/leodaube/status/2132265560675377600",
+            "lang": "es",
+            "createdAt": "2026-12-14T00:04:59.000Z",
+            "conversationId": "2132265560675377600",
             "inReplyToId": null,
             "author": {
-              "id": "13479902",
-              "username": "sherlyholmes",
-              "name": "Julia Wick",
-              "verified": false,
-              "followersCount": 15771,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2101441690485874688/M7UVZqEt_normal.jpg"
+              "id": "1285483809815670784",
+              "username": "leodaube",
+              "name": "Leo Daube",
+              "verified": true,
+              "followersCount": 1484,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2037706389037187072/Rrhe9at-_normal.jpg"
             },
-            "likeCount": 30,
-            "retweetCount": 6,
+            "likeCount": 445,
+            "retweetCount": 36,
             "replyCount": 3,
-            "viewCount": 4803,
-            "quoteCount": 4,
-            "bookmarkCount": 9,
+            "viewCount": 5999,
+            "quoteCount": 0,
+            "bookmarkCount": 7,
             "media": [
               {
-                "id": "2131922097140318208",
+                "id": "2132265551443709952",
                 "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZYb2hjawAAz_cl.jpg?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2131922097136164864",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZYb2hibYAA_rSR.jpg?name=orig",
+                "url": "https://pbs.twimg.com/media/HZdUOMia0AAovdX.jpg?name=orig",
                 "previewImageUrl": null
               }
             ],
             "entities": {
               "hashtags": [],
               "mentions": [
-                "TraciParkforLA"
+                "nithyavraman"
               ],
               "urls": []
             },
             "article": null
-          },
-          "retweetedPost": null
+          }
         },
         {
-          "id": "2131980605202338259",
-          "text": "CM Park’s consultant mentioning a couple things that would only be relevant for someone seeking to leverage this into a run for higher office. https://t.co/RjjZ5tcVBX",
-          "url": "https://x.com/UnrigLA/status/2131980605202338259",
+          "id": "2132264468919042328",
+          "text": "RT @doloresquintana: At the Inauguration of Mayor-elect Nithya Raman, some Spencer Pratt fans tried to disrupt the ceremony. They even insu…",
+          "url": "https://x.com/UnrigLA/status/2132264468919042328",
           "lang": "en",
-          "createdAt": "2026-12-13T05:12:41.000Z",
-          "conversationId": "2131913515372085657",
-          "inReplyToId": "2131926802323128561",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16614,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 22,
-          "retweetCount": 4,
-          "replyCount": 1,
-          "viewCount": 898,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2131980601649737729",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZZRD71bMAEKw3W.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": null
-        },
-        {
-          "id": "2131936833085075909",
-          "text": "RT @sherlyholmes: Raman was not involved in Park’s selection. \n\nHere’s statement from her senior staffer Dae Levine: https://t.co/BanES9Rajl",
-          "url": "https://x.com/UnrigLA/status/2131936833085075909",
-          "lang": "en",
-          "createdAt": "2026-12-13T02:18:45.000Z",
-          "conversationId": "2131936833085075909",
+          "createdAt": "2026-12-14T00:00:39.000Z",
+          "conversationId": "2132264468919042328",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4,
+          "retweetCount": 18,
           "replyCount": 0,
-          "viewCount": 44,
+          "viewCount": 46,
           "quoteCount": 0,
           "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2131930202607603712",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZYjOUxaUAAv9Hm.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
+          "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "sherlyholmes"
+              "doloresquintana"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2131930205828857930",
-            "text": "Raman was not involved in Park’s selection. \n\nHere’s statement from her senior staffer Dae Levine: https://t.co/BanES9Rajl",
-            "url": "https://x.com/sherlyholmes/status/2131930205828857930",
+            "id": "2132260420199358595",
+            "text": "At the Inauguration of Mayor-elect Nithya Raman, some Spencer Pratt fans tried to disrupt the ceremony. They even insulted me because I had the camera on them. It was mainly one guy who started shouting about deporting the Mayor. https://t.co/hhYdd8e5oB",
+            "url": "https://x.com/doloresquintana/status/2132260420199358595",
             "lang": "en",
-            "createdAt": "2026-12-13T01:52:25.000Z",
-            "conversationId": "2131930205828857930",
+            "createdAt": "2026-12-13T23:44:34.000Z",
+            "conversationId": "2132260420199358595",
             "inReplyToId": null,
             "author": {
-              "id": "13479902",
-              "username": "sherlyholmes",
-              "name": "Julia Wick",
+              "id": "29928441",
+              "username": "doloresquintana",
+              "name": "doloresquintana is scary all goddamn year",
               "verified": false,
-              "followersCount": 15771,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2101441690485874688/M7UVZqEt_normal.jpg"
+              "followersCount": 3929,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1706506447650185218/1xN6qnNl_normal.jpg"
             },
-            "likeCount": 18,
-            "retweetCount": 4,
-            "replyCount": 0,
-            "viewCount": 1219,
-            "quoteCount": 0,
-            "bookmarkCount": 1,
+            "likeCount": 65,
+            "retweetCount": 18,
+            "replyCount": 14,
+            "viewCount": 4336,
+            "quoteCount": 2,
+            "bookmarkCount": 10,
             "media": [
               {
-                "id": "2131930202607603712",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZYjOUxaUAAv9Hm.jpg?name=orig",
-                "previewImageUrl": null
+                "id": "2132260260408963072",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132260260408963072/vid/avc1/720x1280/LyBrI28SLYqBnMiM.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132260260408963072/img/pkU_ZOszdoXOFB4z.jpg"
               }
             ],
             "entities": {
@@ -543,60 +525,67 @@
           }
         },
         {
-          "id": "2131928741421224250",
-          "text": "RT @JonnyPeltz: Anthony Hopkins coming out of the Anaconda's mouth in Anaconda (1997)",
-          "url": "https://x.com/UnrigLA/status/2131928741421224250",
+          "id": "2132264190027169985",
+          "text": "RT @reporterliz: Someone just shouted out from somewhere, \"Deport Nithya Raman.\" It elicited boos from the audience. Seemingly the person h…",
+          "url": "https://x.com/UnrigLA/status/2132264190027169985",
           "lang": "en",
-          "createdAt": "2026-12-13T01:46:35.000Z",
-          "conversationId": "2131928741421224250",
+          "createdAt": "2026-12-13T23:59:33.000Z",
+          "conversationId": "2132264190027169985",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 1,
+          "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 45,
+          "viewCount": 35,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "JonnyPeltz"
+              "reporterliz"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2131927103918805241",
-            "text": "Anthony Hopkins coming out of the Anaconda's mouth in Anaconda (1997)",
-            "url": "https://x.com/JonnyPeltz/status/2131927103918805241",
+            "id": "2132254527529386126",
+            "text": "Someone just shouted out from somewhere, \"Deport Nithya Raman.\" It elicited boos from the audience. Seemingly the person has stopped. Then they moved onto the national anthem. https://t.co/ydh3d1gnoC",
+            "url": "https://x.com/reporterliz/status/2132254527529386126",
             "lang": "en",
-            "createdAt": "2026-12-13T01:40:05.000Z",
-            "conversationId": "2131927103918805241",
-            "inReplyToId": null,
+            "createdAt": "2026-12-13T23:21:09.000Z",
+            "conversationId": "2132210379262726277",
+            "inReplyToId": "2132246243111997675",
             "author": {
-              "id": "2242921189",
-              "username": "JonnyPeltz",
-              "name": "Jon peltz",
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 12998,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1661505692140998656/KDNZ5RaF_normal.jpg"
+              "followersCount": 5330,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 6,
-            "retweetCount": 1,
-            "replyCount": 0,
-            "viewCount": 698,
+            "likeCount": 19,
+            "retweetCount": 2,
+            "replyCount": 4,
+            "viewCount": 1750,
             "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [],
+            "bookmarkCount": 2,
+            "media": [
+              {
+                "id": "2132254498198536192",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132254498198536192/vid/avc1/1280x720/gvMh-pqtRqH1sc_I.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132254498198536192/img/Z41QB8xa0DMYddzq.jpg"
+              }
+            ],
             "entities": {
               "hashtags": [],
               "mentions": [],
@@ -606,72 +595,65 @@
           }
         },
         {
-          "id": "2131927183035953500",
-          "text": "RT @JonnyPeltz: TFW you're put in charge of Nithya Raman's district https://t.co/JycPrNQA76",
-          "url": "https://x.com/UnrigLA/status/2131927183035953500",
+          "id": "2132250449747292491",
+          "text": "RT @reporterliz: Boy, this crowd is not a fan of CM Traci Park, who just got named caretaker of Raman's CD4 district. Not sure if this came…",
+          "url": "https://x.com/UnrigLA/status/2132250449747292491",
           "lang": "en",
-          "createdAt": "2026-12-13T01:40:24.000Z",
-          "conversationId": "2131927183035953500",
+          "createdAt": "2026-12-13T23:04:57.000Z",
+          "conversationId": "2132250449747292491",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16614,
+            "followersCount": 16619,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 1,
+          "retweetCount": 7,
           "replyCount": 0,
-          "viewCount": 45,
+          "viewCount": 41,
           "quoteCount": 0,
           "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2131925467393597440",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZYe6suaoAA2TYF.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
+          "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "JonnyPeltz"
+              "reporterliz"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2131925474150605109",
-            "text": "TFW you're put in charge of Nithya Raman's district https://t.co/JycPrNQA76",
-            "url": "https://x.com/JonnyPeltz/status/2131925474150605109",
+            "id": "2132245168976011450",
+            "text": "Boy, this crowd is not a fan of CM Traci Park, who just got named caretaker of Raman's CD4 district. Not sure if this came through, but people boo'd when Park was announced. Big cheers for Mejia and new City Attorney Marissa Roy. https://t.co/02CGTXoJQ3",
+            "url": "https://x.com/reporterliz/status/2132245168976011450",
             "lang": "en",
-            "createdAt": "2026-12-13T01:33:36.000Z",
-            "conversationId": "2131925474150605109",
-            "inReplyToId": null,
+            "createdAt": "2026-12-13T22:43:58.000Z",
+            "conversationId": "2132210379262726277",
+            "inReplyToId": "2132236533579260000",
             "author": {
-              "id": "2242921189",
-              "username": "JonnyPeltz",
-              "name": "Jon peltz",
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 12998,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1661505692140998656/KDNZ5RaF_normal.jpg"
+              "followersCount": 5330,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 13,
-            "retweetCount": 1,
-            "replyCount": 0,
-            "viewCount": 892,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
+            "likeCount": 79,
+            "retweetCount": 7,
+            "replyCount": 3,
+            "viewCount": 5539,
+            "quoteCount": 3,
+            "bookmarkCount": 19,
             "media": [
               {
-                "id": "2131925467393597440",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZYe6suaoAA2TYF.jpg?name=orig",
-                "previewImageUrl": null
+                "id": "2132243758246989824",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132243758246989824/vid/avc1/720x1280/ALtSa-vRhvjA8ha-.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132243758246989824/img/sXi8PWIPZX2ATbcE.jpg"
               }
             ],
             "entities": {
@@ -684,8 +666,8 @@
         }
       ],
       "meta": {
-        "requestId": "2645b3fd-e46a-4c7d-97b8-22ae70b9336c",
-        "nextCursor": "v2.P-CYj_RGuoiIuxOjdL_Z2fcMZPcv1hkDFB1E8YfqhEGjOiEXdzaJcHej8zB9fs7UQ8JoGBpsnwEFYAiEjDuNG58Se3Jk_QiEziHB_IvVS262luNdjSIajmCQdkE9rw"
+        "requestId": "4399476f-6b2e-466b-a6a5-a73db59177c9",
+        "nextCursor": "v2.t7eq5X1UCo_6ZcRpYZbC9kAzGxTDPnYOwVQWIFIOYkGJNPE4oIg_lZMkXWuWVgx5kbKfqe_LSGf6crY88DJAMydhBklZgaPRwv6W6FnFdM8xfSKMsn0oHOwgPGaVCw"
       }
     }
   },
@@ -701,7 +683,7 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1125141238192021504/1629868702",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 6929,
+        "followersCount": 6928,
         "followingCount": 335,
         "statusesCount": 1089,
         "likeCount": 608,
@@ -712,7 +694,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "e2e1fa5d-35d9-42eb-bac4-7a9c6155cc41"
+        "requestId": "55e5fa87-fc50-4c4f-9c8d-1ff3763b4ac6"
       }
     },
     "posts": {
@@ -730,13 +712,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5071,
+          "viewCount": 5073,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -771,13 +753,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 9,
           "retweetCount": 9,
           "replyCount": 0,
-          "viewCount": 2913,
+          "viewCount": 2914,
           "quoteCount": 0,
           "bookmarkCount": 1,
           "media": [
@@ -812,13 +794,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 17,
           "retweetCount": 5,
           "replyCount": 1,
-          "viewCount": 2857,
+          "viewCount": 2859,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -846,13 +828,13 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 6,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 1214,
+          "viewCount": 1215,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -885,7 +867,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 4,
@@ -926,7 +908,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -994,7 +976,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 24,
@@ -1030,7 +1012,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1065,7 +1047,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4694,
+              "followersCount": 4695,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1100,7 +1082,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 0,
@@ -1133,7 +1115,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213633,
+              "followersCount": 213601,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1166,7 +1148,7 @@
             "username": "thelapod",
             "name": "LA Podcast",
             "verified": false,
-            "followersCount": 6929,
+            "followersCount": 6928,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1230168394780958720/vikWsfV4_normal.jpg"
           },
           "likeCount": 15,
@@ -1194,8 +1176,8 @@
         }
       ],
       "meta": {
-        "requestId": "74286db7-5322-4b78-a1c5-3461622294e5",
-        "nextCursor": "v2.zGyWShopaeMZjZM2CIILQjhRWNn1HFbsEEeUI3g4wm2Gze7PCuaDFpjayHcj4upo1uCTufy95z6o2HDnzzHL_bynnf6GWboGNF2IFFZJhTknYWg-s5O7aPkkHDrFFQ"
+        "requestId": "f8000cdb-4f52-4a8f-ab54-1e6366371933",
+        "nextCursor": "v2.83O8VBH7cxe_S7tKRWHU5SF6aXTEn-kevqq-X9xDg25jtykAVnU7PR9osz2gZ1Bq3L2wzcz2xBEopVBjYDbo1uxa8P4BzEaDWqGOqZB6GBkgCiq6dcyJylEkDHemtQ"
       }
     }
   }
