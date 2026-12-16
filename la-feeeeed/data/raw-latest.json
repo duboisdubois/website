@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16623,
+        "followersCount": 16628,
         "followingCount": 986,
-        "statusesCount": 31236,
-        "likeCount": 88632,
+        "statusesCount": 31250,
+        "likeCount": 88664,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "5f3ad84a-a21e-4027-8755-80ed94948d97"
+        "requestId": "490c9473-da93-4411-b0f0-d07ee2bc80a7"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103073,
+          "viewCount": 103303,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,195 +67,58 @@
           "retweetedPost": null
         },
         {
-          "id": "2132741402815795633",
-          "text": "RT @MattSeedorff: ICYMI: Some in the crowd booed as City Councilwoman @TraciParkforLA was introduced during the inauguration ceremony for n…",
-          "url": "https://x.com/UnrigLA/status/2132741402815795633",
+          "id": "2133032672251535808",
+          "text": "RT @WhosThatCop: Despite trampling protesters with horses and shooting them with hard foam projectiles, LAPD investigated itself and found…",
+          "url": "https://x.com/UnrigLA/status/2133032672251535808",
           "lang": "en",
-          "createdAt": "2026-12-15T07:35:49.000Z",
-          "conversationId": "2132741402815795633",
+          "createdAt": "2026-12-16T02:53:13.000Z",
+          "conversationId": "2133032672251535808",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 6,
+          "retweetCount": 26,
           "replyCount": 0,
-          "viewCount": 35,
+          "viewCount": 37,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "MattSeedorff",
-              "TraciParkforLA"
+              "WhosThatCop"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
           "retweetedPost": {
-            "id": "2132695650290769942",
-            "text": "ICYMI: Some in the crowd booed as City Councilwoman @TraciParkforLA was introduced during the inauguration ceremony for new @MayorOfLA Nithya Raman.\n\nPark has been outspoken in her criticism of the DSA, of which Raman is a member.\n\nPark, who represents District 11, is also serving as the temporary, non-voting “caretaker” of Raman’s former District 4 until a special election in June 2027.",
-            "url": "https://x.com/MattSeedorff/status/2132695650290769942",
+            "id": "2133028613016723777",
+            "text": "Despite trampling protesters with horses and shooting them with hard foam projectiles, LAPD investigated itself and found that it had done nothing wrong 99% of the time.",
+            "url": "https://x.com/WhosThatCop/status/2133028613016723777",
             "lang": "en",
-            "createdAt": "2026-12-15T04:34:01.000Z",
-            "conversationId": "2132695650290769942",
+            "createdAt": "2026-12-16T02:37:05.000Z",
+            "conversationId": "2133028613016723777",
             "inReplyToId": null,
             "author": {
-              "id": "253445705",
-              "username": "MattSeedorff",
-              "name": "Matthew Seedorff",
-              "verified": true,
-              "followersCount": 22623,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1885235816718360576/-wur1Klo_normal.jpg"
-            },
-            "likeCount": 26,
-            "retweetCount": 6,
-            "replyCount": 9,
-            "viewCount": 3636,
-            "quoteCount": 0,
-            "bookmarkCount": 4,
-            "media": [
-              {
-                "id": "2132695616358887424",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2132695616358887424/vid/avc1/1080x1920/zP7qVcY6KXB8WLU2.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132695616358887424/img/VidNAqqMz1nDspMq.jpg"
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [
-                "TraciParkforLA",
-                "MayorOfLA"
-              ],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2132704929097859207",
-          "text": "RT @LaurelRosenhall: A historic legal battle over the death penalty in California is coming down to two empty seats on the state Supreme Co…",
-          "url": "https://x.com/UnrigLA/status/2132704929097859207",
-          "lang": "en",
-          "createdAt": "2026-12-15T05:10:53.000Z",
-          "conversationId": "2132704929097859207",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16623,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 9,
-          "replyCount": 0,
-          "viewCount": 44,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "LaurelRosenhall"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132691181096296804",
-            "text": "A historic legal battle over the death penalty in California is coming down to two empty seats on the state Supreme Court.",
-            "url": "https://x.com/LaurelRosenhall/status/2132691181096296804",
-            "lang": "en",
-            "createdAt": "2026-12-15T04:16:15.000Z",
-            "conversationId": "2132691181096296804",
-            "inReplyToId": null,
-            "author": {
-              "id": "76837916",
-              "username": "LaurelRosenhall",
-              "name": "Laurel Rosenhall",
+              "id": "1567021607994163201",
+              "username": "WhosThatCop",
+              "name": "WhosThatCop",
               "verified": false,
-              "followersCount": 19468,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1883729004106313728/9__Wb1xh_normal.jpg"
+              "followersCount": 6671,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1567049421401243649/6maL8X5y_normal.jpg"
             },
-            "likeCount": 6,
-            "retweetCount": 9,
-            "replyCount": 1,
-            "viewCount": 1779,
+            "likeCount": 88,
+            "retweetCount": 26,
+            "replyCount": 2,
+            "viewCount": 1576,
             "quoteCount": 0,
-            "bookmarkCount": 1,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2132691766776332465",
-          "text": "RT @AugustaHollywd: CD4 residents Thread:\n\nIf you have concerns about the new caretaker appointment, you can call into the council at 10am…",
-          "url": "https://x.com/UnrigLA/status/2132691766776332465",
-          "lang": "en",
-          "createdAt": "2026-12-15T04:18:35.000Z",
-          "conversationId": "2132691766776332465",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16623,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 12,
-          "replyCount": 0,
-          "viewCount": 45,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "AugustaHollywd"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132672215271522731",
-            "text": "CD4 residents Thread:\n\nIf you have concerns about the new caretaker appointment, you can call into the council at 10am tomorrow!\n\nTo offer public comment to the Council via teleconference one should call, toll free, 833-435-1820 and use Meeting ID No. 165 917 6148 &amp; then press #.",
-            "url": "https://x.com/AugustaHollywd/status/2132672215271522731",
-            "lang": "en",
-            "createdAt": "2026-12-15T03:00:53.000Z",
-            "conversationId": "2132672215271522731",
-            "inReplyToId": null,
-            "author": {
-              "id": "2495820012",
-              "username": "AugustaHollywd",
-              "name": "AugustaWeaverJohnson 🧡",
-              "verified": false,
-              "followersCount": 1672,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1069085489741754368/SUSnmEyX_normal.jpg"
-            },
-            "likeCount": 21,
-            "retweetCount": 12,
-            "replyCount": 1,
-            "viewCount": 2286,
-            "quoteCount": 4,
             "bookmarkCount": 2,
             "media": [],
             "entities": {
@@ -267,121 +130,176 @@
           }
         },
         {
-          "id": "2132687272474706212",
-          "text": "RT @PresKrekorian: Patrice could never.",
-          "url": "https://x.com/UnrigLA/status/2132687272474706212",
+          "id": "2132933894601363789",
+          "text": "LA City Council is now officially in Winter Recess. https://t.co/ydtozKlqeA",
+          "url": "https://x.com/UnrigLA/status/2132933894601363789",
           "lang": "en",
-          "createdAt": "2026-12-15T04:00:43.000Z",
-          "conversationId": "2132687272474706212",
+          "createdAt": "2026-12-15T20:20:43.000Z",
+          "conversationId": "2132933894601363789",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
+          "likeCount": 22,
           "retweetCount": 1,
-          "replyCount": 0,
-          "viewCount": 42,
+          "replyCount": 2,
+          "viewCount": 911,
           "quoteCount": 0,
           "bookmarkCount": 0,
-          "media": [],
+          "media": [
+            {
+              "id": "2132933888830054400",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZm0EjUboAADlas.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
           "entities": {
             "hashtags": [],
-            "mentions": [
-              "PresKrekorian"
-            ],
+            "mentions": [],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132599518277603718",
-            "text": "Patrice could never.",
-            "url": "https://x.com/PresKrekorian/status/2132599518277603718",
+          "retweetedPost": null
+        },
+        {
+          "id": "2132933294690042245",
+          "text": "MHD when you ask him to select Council leadership: https://t.co/3w88u5RfpL",
+          "url": "https://x.com/UnrigLA/status/2132933294690042245",
+          "lang": "en",
+          "createdAt": "2026-12-15T20:18:20.000Z",
+          "conversationId": "2132933294690042245",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16628,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 19,
+          "retweetCount": 0,
+          "replyCount": 0,
+          "viewCount": 1466,
+          "quoteCount": 0,
+          "bookmarkCount": 2,
+          "media": [
+            {
+              "id": "1970863180122333184",
+              "type": "video",
+              "url": "https://video.twimg.com/ext_tw_video/1970863180122333184/pu/vid/avc1/480x486/xZSRFj5a2NzEoQ0H.mp4?tag=12",
+              "previewImageUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1970863180122333184/pu/img/Ll2jwfZD6eQ0wZuQ.jpg"
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": {
+            "id": "2132927990573199408",
+            "text": "Well played by CM Rodriguez. \n\nIt is *very* weird that women have made up a majority of the City Council for years, but women have been boxed out of the top two leadership spots since 2022. https://t.co/2QvK90Irh5",
+            "url": "https://x.com/UnrigLA/status/2132927990573199408",
             "lang": "en",
-            "createdAt": "2026-12-14T22:12:01.000Z",
-            "conversationId": "2132599518277603718",
+            "createdAt": "2026-12-15T19:57:15.000Z",
+            "conversationId": "2132927990573199408",
             "inReplyToId": null,
             "author": {
-              "id": "1694539375575744512",
-              "username": "PresKrekorian",
-              "name": "Fan of Major Events Paul Krekorian (parody)",
-              "verified": true,
-              "followersCount": 934,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1718505943191961600/tDDaBR4c_normal.jpg"
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
+              "verified": false,
+              "followersCount": 16628,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 2,
-            "retweetCount": 1,
-            "replyCount": 0,
-            "viewCount": 435,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [],
+            "likeCount": 43,
+            "retweetCount": 3,
+            "replyCount": 6,
+            "viewCount": 6012,
+            "quoteCount": 3,
+            "bookmarkCount": 8,
+            "media": [
+              {
+                "id": "2132927947136966656",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132927947136966656/vid/avc1/1270x720/kB80pH4h5WVchZyV.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132927947136966656/img/WMm5w4xh9rZdeeI5.jpg"
+              }
+            ],
             "entities": {
               "hashtags": [],
               "mentions": [],
               "urls": []
             },
             "article": null
-          }
+          },
+          "retweetedPost": null
         },
         {
-          "id": "2132687257673023611",
-          "text": "RT @PresKrekorian: For those wondering, I used the traditional communist barter system where I traded currency for goods and/or services.",
-          "url": "https://x.com/UnrigLA/status/2132687257673023611",
+          "id": "2132927990573199408",
+          "text": "Well played by CM Rodriguez. \n\nIt is *very* weird that women have made up a majority of the City Council for years, but women have been boxed out of the top two leadership spots since 2022. https://t.co/2QvK90Irh5",
+          "url": "https://x.com/UnrigLA/status/2132927990573199408",
           "lang": "en",
-          "createdAt": "2026-12-15T04:00:40.000Z",
-          "conversationId": "2132687257673023611",
+          "createdAt": "2026-12-15T19:57:15.000Z",
+          "conversationId": "2132927990573199408",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
-          "retweetCount": 2,
-          "replyCount": 0,
-          "viewCount": 41,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
+          "likeCount": 43,
+          "retweetCount": 3,
+          "replyCount": 6,
+          "viewCount": 6012,
+          "quoteCount": 3,
+          "bookmarkCount": 8,
+          "media": [
+            {
+              "id": "2132927947136966656",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2132927947136966656/vid/avc1/1270x720/kB80pH4h5WVchZyV.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132927947136966656/img/WMm5w4xh9rZdeeI5.jpg"
+            }
+          ],
           "entities": {
             "hashtags": [],
-            "mentions": [
-              "PresKrekorian"
-            ],
+            "mentions": [],
             "urls": []
           },
           "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132625051916943482",
-            "text": "For those wondering, I used the traditional communist barter system where I traded currency for goods and/or services.",
-            "url": "https://x.com/PresKrekorian/status/2132625051916943482",
+          "quotedPost": {
+            "id": "1856446316177469898",
+            "text": "Also a first for LA City Council. \n\n8 years ago we had 1 woman on LA City Council, and this December 8 out of 15 will be women.",
+            "url": "https://x.com/UnrigLA/status/1856446316177469898",
             "lang": "en",
-            "createdAt": "2026-12-14T23:53:29.000Z",
-            "conversationId": "2132625051916943482",
+            "createdAt": "2024-11-12T21:17:47.000Z",
+            "conversationId": "1856446316177469898",
             "inReplyToId": null,
             "author": {
-              "id": "1694539375575744512",
-              "username": "PresKrekorian",
-              "name": "Fan of Major Events Paul Krekorian (parody)",
-              "verified": true,
-              "followersCount": 934,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1718505943191961600/tDDaBR4c_normal.jpg"
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
+              "verified": false,
+              "followersCount": 16628,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 23,
-            "retweetCount": 2,
-            "replyCount": 0,
-            "viewCount": 1190,
-            "quoteCount": 0,
+            "likeCount": 19,
+            "retweetCount": 7,
+            "replyCount": 3,
+            "viewCount": 5686,
+            "quoteCount": 1,
             "bookmarkCount": 1,
             "media": [],
             "entities": {
@@ -390,140 +308,139 @@
               "urls": []
             },
             "article": null
-          }
+          },
+          "retweetedPost": null
         },
         {
-          "id": "2132627290064658900",
-          "text": "RT @SaraLibby: WOW: ICE agents testified under oath in federal court Monday that instead of obtaining an arrest warrant for immigrants they…",
-          "url": "https://x.com/UnrigLA/status/2132627290064658900",
+          "id": "2132932655796883963",
+          "text": "Nithya Raman is the only woman to hold the #3 spot in Council leadership, but that was a very brief stretch that ended this year w/ the Mayoral race.\nhttps://t.co/pRO0XSiNgG",
+          "url": "https://x.com/UnrigLA/status/2132932655796883963",
           "lang": "en",
-          "createdAt": "2026-12-15T00:02:22.000Z",
-          "conversationId": "2132627290064658900",
-          "inReplyToId": null,
+          "createdAt": "2026-12-15T20:15:47.000Z",
+          "conversationId": "2132927990573199408",
+          "inReplyToId": "2132927990573199408",
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 0,
-          "retweetCount": 1154,
+          "likeCount": 3,
+          "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 51,
+          "viewCount": 629,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
           "entities": {
             "hashtags": [],
-            "mentions": [
-              "SaraLibby"
-            ],
-            "urls": []
+            "mentions": [],
+            "urls": [
+              "https://x.com/unrigla/status/2132927990573199408?a=QCr7M6zRi5qoPVVEFYQ&s=46"
+            ]
           },
           "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132603107146437110",
-            "text": "WOW: ICE agents testified under oath in federal court Monday that instead of obtaining an arrest warrant for immigrants they pulled over, they relied on a heart emoji from a supervisor ... sent over Teams. https://t.co/R1dXGexruz",
-            "url": "https://x.com/SaraLibby/status/2132603107146437110",
+          "quotedPost": {
+            "id": "2132927990573199408",
+            "text": "Well played by CM Rodriguez. \n\nIt is *very* weird that women have made up a majority of the City Council for years, but women have been boxed out of the top two leadership spots since 2022. https://t.co/2QvK90Irh5",
+            "url": "https://x.com/UnrigLA/status/2132927990573199408",
             "lang": "en",
-            "createdAt": "2026-12-14T22:26:17.000Z",
-            "conversationId": "2132603107146437110",
-            "inReplyToId": null,
-            "author": {
-              "id": "30167133",
-              "username": "SaraLibby",
-              "name": "Sara Libby",
-              "verified": false,
-              "followersCount": 8462,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1506838636251156480/e8hJHLWe_normal.jpg"
-            },
-            "likeCount": 2520,
-            "retweetCount": 1154,
-            "replyCount": 173,
-            "viewCount": 111338,
-            "quoteCount": 100,
-            "bookmarkCount": 275,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://www.sfchronicle.com/politics/article/ice-bay-area-arrests-22580776.php"
-              ]
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2132585252044570727",
-          "text": "RT @UnrigLA: Someone buy Holly a drink after this. https://t.co/I32yAo3SCM",
-          "url": "https://x.com/UnrigLA/status/2132585252044570727",
-          "lang": "en",
-          "createdAt": "2026-12-14T21:15:20.000Z",
-          "conversationId": "2132585252044570727",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16623,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 3,
-          "replyCount": 0,
-          "viewCount": null,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "1602735090957631488",
-              "type": "video",
-              "url": "https://video.twimg.com/ext_tw_video/1602735090957631488/pu/vid/850x474/cwK2591zvMW2wYWu.mp4?tag=12",
-              "previewImageUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1602735090957631488/pu/img/xAXxXTugJJI379C-.jpg"
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "UnrigLA"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "1602735336169275395",
-            "text": "Someone buy Holly a drink after this. https://t.co/I32yAo3SCM",
-            "url": "https://x.com/UnrigLA/status/1602735336169275395",
-            "lang": "en",
-            "createdAt": "2022-12-13T18:40:56.000Z",
-            "conversationId": "1602735336169275395",
+            "createdAt": "2026-12-15T19:57:15.000Z",
+            "conversationId": "2132927990573199408",
             "inReplyToId": null,
             "author": {
               "id": "1022564507971801088",
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16623,
+              "followersCount": 16628,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 45,
+            "likeCount": 43,
             "retweetCount": 3,
-            "replyCount": 4,
-            "viewCount": null,
-            "quoteCount": 2,
-            "bookmarkCount": 6,
+            "replyCount": 6,
+            "viewCount": 6012,
+            "quoteCount": 3,
+            "bookmarkCount": 8,
             "media": [
               {
-                "id": "1602735090957631488",
+                "id": "2132927947136966656",
                 "type": "video",
-                "url": "https://video.twimg.com/ext_tw_video/1602735090957631488/pu/vid/850x474/cwK2591zvMW2wYWu.mp4?tag=12",
-                "previewImageUrl": "https://pbs.twimg.com/ext_tw_video_thumb/1602735090957631488/pu/img/xAXxXTugJJI379C-.jpg"
+                "url": "https://video.twimg.com/amplify_video/2132927947136966656/vid/avc1/1270x720/kB80pH4h5WVchZyV.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132927947136966656/img/WMm5w4xh9rZdeeI5.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          },
+          "retweetedPost": null
+        },
+        {
+          "id": "2132930980159848458",
+          "text": "RT @reporterliz: Harris-Dawson secured unanimous votes for president, but is saving his comments to later. \n\nHeather Hutt just nominated Hu…",
+          "url": "https://x.com/UnrigLA/status/2132930980159848458",
+          "lang": "en",
+          "createdAt": "2026-12-15T20:09:08.000Z",
+          "conversationId": "2132930980159848458",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16628,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 5,
+          "replyCount": 0,
+          "viewCount": 39,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "reporterliz"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2132925603804565927",
+            "text": "Harris-Dawson secured unanimous votes for president, but is saving his comments to later. \n\nHeather Hutt just nominated Hugo Soto-Martinez for 2nd in commend (President Pro-Tem) https://t.co/QaZBiEyhx8",
+            "url": "https://x.com/reporterliz/status/2132925603804565927",
+            "lang": "en",
+            "createdAt": "2026-12-15T19:47:46.000Z",
+            "conversationId": "2132901970801528938",
+            "inReplyToId": "2132903954787029108",
+            "author": {
+              "id": "37085458",
+              "username": "reporterliz",
+              "name": "Elizabeth Chou",
+              "verified": false,
+              "followersCount": 5345,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
+            },
+            "likeCount": 5,
+            "retweetCount": 5,
+            "replyCount": 1,
+            "viewCount": 1371,
+            "quoteCount": 0,
+            "bookmarkCount": 1,
+            "media": [
+              {
+                "id": "2132925426389708800",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132925426389708800/vid/avc1/1280x720/itJ0OcNQkpF0b_GU.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132925426389708800/img/JU6D3NZWmWHrrkwv.jpg"
               }
             ],
             "entities": {
@@ -535,126 +452,188 @@
           }
         },
         {
-          "id": "2132567055606120673",
-          "text": "“This year will be the fourth consecutive year in which traffic fatalities outnumber homicides.”",
-          "url": "https://x.com/UnrigLA/status/2132567055606120673",
+          "id": "2132908503954231730",
+          "text": "Sickly CM shoulda stayed home https://t.co/kPHK1DSoBD",
+          "url": "https://x.com/UnrigLA/status/2132908503954231730",
           "lang": "en",
-          "createdAt": "2026-12-14T20:03:01.000Z",
-          "conversationId": "2132567055606120673",
+          "createdAt": "2026-12-15T18:39:49.000Z",
+          "conversationId": "2132908503954231730",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 216,
-          "retweetCount": 54,
-          "replyCount": 8,
-          "viewCount": 4397,
+          "likeCount": 23,
+          "retweetCount": 2,
+          "replyCount": 3,
+          "viewCount": 2553,
           "quoteCount": 1,
-          "bookmarkCount": 15,
-          "media": [],
+          "bookmarkCount": 4,
+          "media": [
+            {
+              "id": "2132908472387993600",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2132908472387993600/vid/avc1/1270x720/YF_BWAL_XL1N2VAF.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132908472387993600/img/yQXtlzoRRWEO8w0w.jpg"
+            }
+          ],
           "entities": {
             "hashtags": [],
             "mentions": [],
             "urls": []
           },
           "article": null,
+          "quotedPost": null,
+          "retweetedPost": null
+        },
+        {
+          "id": "2132926426739556387",
+          "text": "There are 4 sickly CMs!\nhttps://t.co/1JEgrEG4O3 https://t.co/lgHnP7GCjh",
+          "url": "https://x.com/UnrigLA/status/2132926426739556387",
+          "lang": "en",
+          "createdAt": "2026-12-15T19:51:02.000Z",
+          "conversationId": "2132908503954231730",
+          "inReplyToId": "2132908503954231730",
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16628,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 6,
+          "retweetCount": 0,
+          "replyCount": 0,
+          "viewCount": 391,
+          "quoteCount": 0,
+          "bookmarkCount": 1,
+          "media": [
+            {
+              "id": "2132926401104019456",
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2132926401104019456/vid/avc1/1280x728/zblYhOdXXZMKTG2z.mp4?tag=29",
+              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132926401104019456/img/oWAxujeD60iVr4f1.jpg"
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [],
+            "urls": [
+              "https://x.com/unrigla/status/2132908503954231730?a=dn-J4LX_XoKGsKim6eU&s=46"
+            ]
+          },
+          "article": null,
           "quotedPost": {
-            "id": "2132525385271116161",
-            "text": "L.A. traffic deaths are up 14% from last year. Pedestrian deaths are up 21%. This year will be the fourth consecutive year in which traffic fatalities outnumber homicides.\nhttps://t.co/cGc5LCLbBv https://t.co/IvifJOD7SD",
-            "url": "https://x.com/CrosstownLA/status/2132525385271116161",
+            "id": "2132908503954231730",
+            "text": "Sickly CM shoulda stayed home https://t.co/kPHK1DSoBD",
+            "url": "https://x.com/UnrigLA/status/2132908503954231730",
             "lang": "en",
-            "createdAt": "2026-12-14T17:17:26.000Z",
-            "conversationId": "2132525385271116161",
+            "createdAt": "2026-12-15T18:39:49.000Z",
+            "conversationId": "2132908503954231730",
             "inReplyToId": null,
             "author": {
-              "id": "953856425058484224",
-              "username": "CrosstownLA",
-              "name": "Crosstown LA",
+              "id": "1022564507971801088",
+              "username": "UnrigLA",
+              "name": "Unrig LA",
               "verified": false,
-              "followersCount": 1567,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/999376880120741888/19RXB5Pz_normal.jpg"
+              "followersCount": 16628,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 58,
-            "retweetCount": 21,
-            "replyCount": 6,
-            "viewCount": 11687,
-            "quoteCount": 15,
-            "bookmarkCount": 8,
+            "likeCount": 23,
+            "retweetCount": 2,
+            "replyCount": 3,
+            "viewCount": 2553,
+            "quoteCount": 1,
+            "bookmarkCount": 4,
             "media": [
               {
-                "id": "2132525373602615296",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZhAh1gXUAARPNi.png?name=orig",
-                "previewImageUrl": null
+                "id": "2132908472387993600",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2132908472387993600/vid/avc1/1270x720/YF_BWAL_XL1N2VAF.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132908472387993600/img/yQXtlzoRRWEO8w0w.jpg"
               }
             ],
             "entities": {
               "hashtags": [],
               "mentions": [],
-              "urls": [
-                "https://xtown.la/2026/12/14/los-angeles-traffic-death-2026/"
-              ]
+              "urls": []
             },
             "article": null
           },
           "retweetedPost": null
         },
         {
-          "id": "2132560038648778935",
-          "text": "I didn't see the election of Council President on the agenda for Tuesday, so I was expecting a special meeting would be incoming. \n\nTurns out these proceedings are ONLY included on the PDF of the agenda, and do not appear on the electronic agenda in any form. LOVE @LACityClerk! https://t.co/EKm3Kf6V5q",
-          "url": "https://x.com/UnrigLA/status/2132560038648778935",
+          "id": "2132923403774693436",
+          "text": "RT @Tess_Harkin: American university goon cave son or Georgetown rat dorm daughter",
+          "url": "https://x.com/UnrigLA/status/2132923403774693436",
           "lang": "en",
-          "createdAt": "2026-12-14T19:35:08.000Z",
-          "conversationId": "2132560038648778935",
+          "createdAt": "2026-12-15T19:39:01.000Z",
+          "conversationId": "2132923403774693436",
           "inReplyToId": null,
           "author": {
             "id": "1022564507971801088",
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16623,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 22,
-          "retweetCount": 5,
-          "replyCount": 2,
-          "viewCount": 3745,
-          "quoteCount": 2,
-          "bookmarkCount": 2,
-          "media": [
-            {
-              "id": "2132559887230255104",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZhf6yybQAAEXmM.jpg?name=orig",
-              "previewImageUrl": null
-            },
-            {
-              "id": "2132559894796738560",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZhf7O-aoAA4G-l.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
+          "likeCount": 0,
+          "retweetCount": 424,
+          "replyCount": 0,
+          "viewCount": 41,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
           "entities": {
             "hashtags": [],
             "mentions": [
-              "LACityClerk"
+              "Tess_Harkin"
             ],
             "urls": []
           },
           "article": null,
           "quotedPost": null,
-          "retweetedPost": null
+          "retweetedPost": {
+            "id": "2132839965448909104",
+            "text": "American university goon cave son or Georgetown rat dorm daughter",
+            "url": "https://x.com/Tess_Harkin/status/2132839965448909104",
+            "lang": "en",
+            "createdAt": "2026-12-15T14:07:28.000Z",
+            "conversationId": "2132839965448909104",
+            "inReplyToId": null,
+            "author": {
+              "id": "473487498",
+              "username": "Tess_Harkin",
+              "name": "Tess Harkin",
+              "verified": false,
+              "followersCount": 1207,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2133024317113802752/iCFSkpsY_normal.jpg"
+            },
+            "likeCount": 5762,
+            "retweetCount": 424,
+            "replyCount": 17,
+            "viewCount": 124052,
+            "quoteCount": 26,
+            "bookmarkCount": 438,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
         }
       ],
       "meta": {
-        "requestId": "9cbd8d82-3ab6-4f09-8636-a38c287115b1",
-        "nextCursor": "v2.K3eza7AU-PFcKT-HoTM7rlOg4djC55Zc_hdBqnccHmm3XPlZGIu-B4LOVc-w5oqj8ebFaur18wSAbtqfNBMZKNCAb9jjgAxur6dknMea-QR9O0E066kBalki-q2ZkQ"
+        "requestId": "61fb2446-08a2-4007-8701-9374ed7ad921",
+        "nextCursor": "v2.b3ZKTmL1eHyToNonx2_gQLh_dcwidLrWRCzT9u7fM7wiYh236gPl3sK4UFB5D8FiMnzxfr0sjAW6ipzvhPUpUf0SaHhb242EXInRXCWto9YIoylQQeJ-AhLYd0EJrg"
       }
     }
   },
@@ -681,7 +660,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "56a63fe1-c61c-4c88-be27-dedce28ae60e"
+        "requestId": "289af93f-d75c-4625-89fb-94866e299025"
       }
     },
     "posts": {
@@ -860,7 +839,7 @@
           "likeCount": 4,
           "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 1077,
+          "viewCount": 1078,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -1034,7 +1013,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4694,
+              "followersCount": 4695,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1102,7 +1081,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213570,
+              "followersCount": 213569,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1163,8 +1142,8 @@
         }
       ],
       "meta": {
-        "requestId": "096f1925-e0dd-443e-b3a2-9cd3f391dd4b",
-        "nextCursor": "v2.yg8lSI4i_bBmxDJa-ViBjve905zdN9SwYmPOvLNKYa1vlZN8fDcAPCCKN-bK3YYKDC2oniIbMByhFGvbmoStlCQLSvaXNDMGqw40y2EOyItPAf_MXgewoVZ1qgLevA"
+        "requestId": "e11fbb03-666a-400d-9911-b652fd0a2981",
+        "nextCursor": "v2.Wdp0610pvrst6aLrAd-J0Sd2yw8h7oDoueM-kSx1z0s-HVLzimQpwTdvLNj3FHfaCZjRxGXVkRrl2KlwTzIgeKlOERd3NVsHxsLMol2fHULuA5JKEyWmgSD-q-CkfQ"
       }
     }
   }
