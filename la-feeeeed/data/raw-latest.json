@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16628,
+        "followersCount": 16629,
         "followingCount": 986,
-        "statusesCount": 31250,
-        "likeCount": 88664,
+        "statusesCount": 31252,
+        "likeCount": 88673,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "490c9473-da93-4411-b0f0-d07ee2bc80a7"
+        "requestId": "7600b630-9ce0-4c87-a38a-ba09b6b0b726"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103303,
+          "viewCount": 103327,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,141 @@
           "retweetedPost": null
         },
         {
+          "id": "2133307466683470061",
+          "text": "RT @LAcrimes: Officer initiated sex with a woman he’d detained days before on a 5150 - LAPD did little to hold him accountable so now the e…",
+          "url": "https://x.com/UnrigLA/status/2133307466683470061",
+          "lang": "en",
+          "createdAt": "2026-12-16T21:05:09.000Z",
+          "conversationId": "2133307466683470061",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16629,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 20,
+          "replyCount": 0,
+          "viewCount": 12,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "LAcrimes"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2133220985080037871",
+            "text": "Officer initiated sex with a woman he’d detained days before on a 5150 - LAPD did little to hold him accountable so now the ethics commission is coming for him https://t.co/nMriNB5Hm5",
+            "url": "https://x.com/LAcrimes/status/2133220985080037871",
+            "lang": "en",
+            "createdAt": "2026-12-16T15:21:30.000Z",
+            "conversationId": "2133220985080037871",
+            "inReplyToId": null,
+            "author": {
+              "id": "41418040",
+              "username": "LAcrimes",
+              "name": "Richard Winton",
+              "verified": true,
+              "followersCount": 19856,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1190396870549540864/HqqjvQHJ_normal.jpg"
+            },
+            "likeCount": 40,
+            "retweetCount": 20,
+            "replyCount": 5,
+            "viewCount": 2862,
+            "quoteCount": 3,
+            "bookmarkCount": 2,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.latimes.com/california/story/2026-12-16/officer-initiated-sex-with-woman-he-arrested-lapd-did-little-to-hold-him-accountable"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2133307452724744663",
+          "text": "RT @FilmThePoliceLA: Predator cop Gabriel Espadas makes the LA Times today. Why did McDonnell protect him when Internal Affairs says this:…",
+          "url": "https://x.com/UnrigLA/status/2133307452724744663",
+          "lang": "en",
+          "createdAt": "2026-12-16T21:05:06.000Z",
+          "conversationId": "2133307452724744663",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16629,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 6,
+          "replyCount": 0,
+          "viewCount": 8,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "FilmThePoliceLA"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2133259291503346115",
+            "text": "Predator cop Gabriel Espadas makes the LA Times today. Why did McDonnell protect him when Internal Affairs says this: \n\n“There is a level of deceit and nefarious activity that Espadas would obtain cell phone number without her consent and contact her upon her release from a 5150WIC Hold.\n\nLastly and equaling troubling, is Espadas request to watch having sex with a dog. The request is not only disturbing but akin to criminal behavior. Espadas' behavior is clear and undeniable misconduct.”\n\nToday is Gabriel’s birthday btw. Happy birthday predator.",
+            "url": "https://x.com/FilmThePoliceLA/status/2133259291503346115",
+            "lang": "en",
+            "createdAt": "2026-12-16T17:53:43.000Z",
+            "conversationId": "2133259291503346115",
+            "inReplyToId": null,
+            "author": {
+              "id": "16858860",
+              "username": "FilmThePoliceLA",
+              "name": "Film The Police LA",
+              "verified": true,
+              "followersCount": 100423,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+            },
+            "likeCount": 17,
+            "retweetCount": 6,
+            "replyCount": 3,
+            "viewCount": 1103,
+            "quoteCount": 1,
+            "bookmarkCount": 1,
+            "media": [
+              {
+                "id": "2133259287397068801",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZrcBPca8AEPIlk.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2133032672251535808",
           "text": "RT @WhosThatCop: Despite trampling protesters with horses and shooting them with hard foam projectiles, LAPD investigated itself and found…",
           "url": "https://x.com/UnrigLA/status/2133032672251535808",
@@ -79,13 +214,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 26,
+          "retweetCount": 50,
           "replyCount": 0,
-          "viewCount": 37,
+          "viewCount": 44,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -111,15 +246,15 @@
               "username": "WhosThatCop",
               "name": "WhosThatCop",
               "verified": false,
-              "followersCount": 6671,
+              "followersCount": 6674,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1567049421401243649/6maL8X5y_normal.jpg"
             },
-            "likeCount": 88,
-            "retweetCount": 26,
-            "replyCount": 2,
-            "viewCount": 1576,
+            "likeCount": 205,
+            "retweetCount": 50,
+            "replyCount": 4,
+            "viewCount": 2519,
             "quoteCount": 0,
-            "bookmarkCount": 2,
+            "bookmarkCount": 4,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -142,13 +277,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 22,
-          "retweetCount": 1,
+          "likeCount": 26,
+          "retweetCount": 2,
           "replyCount": 2,
-          "viewCount": 911,
+          "viewCount": 1053,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -181,13 +316,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 19,
+          "likeCount": 24,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 1466,
+          "viewCount": 1672,
           "quoteCount": 0,
           "bookmarkCount": 2,
           "media": [
@@ -217,13 +352,13 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16628,
+              "followersCount": 16629,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 43,
-            "retweetCount": 3,
+            "likeCount": 49,
+            "retweetCount": 4,
             "replyCount": 6,
-            "viewCount": 6012,
+            "viewCount": 6687,
             "quoteCount": 3,
             "bookmarkCount": 8,
             "media": [
@@ -256,13 +391,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 43,
-          "retweetCount": 3,
+          "likeCount": 49,
+          "retweetCount": 4,
           "replyCount": 6,
-          "viewCount": 6012,
+          "viewCount": 6687,
           "quoteCount": 3,
           "bookmarkCount": 8,
           "media": [
@@ -292,13 +427,13 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16628,
+              "followersCount": 16629,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
             "likeCount": 19,
             "retweetCount": 7,
             "replyCount": 3,
-            "viewCount": 5686,
+            "viewCount": 5999,
             "quoteCount": 1,
             "bookmarkCount": 1,
             "media": [],
@@ -324,13 +459,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 3,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 629,
+          "viewCount": 686,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -355,13 +490,13 @@
               "username": "UnrigLA",
               "name": "Unrig LA",
               "verified": false,
-              "followersCount": 16628,
+              "followersCount": 16629,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
             },
-            "likeCount": 43,
-            "retweetCount": 3,
+            "likeCount": 49,
+            "retweetCount": 4,
             "replyCount": 6,
-            "viewCount": 6012,
+            "viewCount": 6687,
             "quoteCount": 3,
             "bookmarkCount": 8,
             "media": [
@@ -394,13 +529,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 5,
           "replyCount": 0,
-          "viewCount": 39,
+          "viewCount": 43,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -432,7 +567,7 @@
             "likeCount": 5,
             "retweetCount": 5,
             "replyCount": 1,
-            "viewCount": 1371,
+            "viewCount": 1455,
             "quoteCount": 0,
             "bookmarkCount": 1,
             "media": [
@@ -464,13 +599,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16628,
+            "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 23,
           "retweetCount": 2,
           "replyCount": 3,
-          "viewCount": 2553,
+          "viewCount": 2698,
           "quoteCount": 1,
           "bookmarkCount": 4,
           "media": [
@@ -489,151 +624,11 @@
           "article": null,
           "quotedPost": null,
           "retweetedPost": null
-        },
-        {
-          "id": "2132926426739556387",
-          "text": "There are 4 sickly CMs!\nhttps://t.co/1JEgrEG4O3 https://t.co/lgHnP7GCjh",
-          "url": "https://x.com/UnrigLA/status/2132926426739556387",
-          "lang": "en",
-          "createdAt": "2026-12-15T19:51:02.000Z",
-          "conversationId": "2132908503954231730",
-          "inReplyToId": "2132908503954231730",
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16628,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 6,
-          "retweetCount": 0,
-          "replyCount": 0,
-          "viewCount": 391,
-          "quoteCount": 0,
-          "bookmarkCount": 1,
-          "media": [
-            {
-              "id": "2132926401104019456",
-              "type": "video",
-              "url": "https://video.twimg.com/amplify_video/2132926401104019456/vid/avc1/1280x728/zblYhOdXXZMKTG2z.mp4?tag=29",
-              "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132926401104019456/img/oWAxujeD60iVr4f1.jpg"
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": [
-              "https://x.com/unrigla/status/2132908503954231730?a=dn-J4LX_XoKGsKim6eU&s=46"
-            ]
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2132908503954231730",
-            "text": "Sickly CM shoulda stayed home https://t.co/kPHK1DSoBD",
-            "url": "https://x.com/UnrigLA/status/2132908503954231730",
-            "lang": "en",
-            "createdAt": "2026-12-15T18:39:49.000Z",
-            "conversationId": "2132908503954231730",
-            "inReplyToId": null,
-            "author": {
-              "id": "1022564507971801088",
-              "username": "UnrigLA",
-              "name": "Unrig LA",
-              "verified": false,
-              "followersCount": 16628,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-            },
-            "likeCount": 23,
-            "retweetCount": 2,
-            "replyCount": 3,
-            "viewCount": 2553,
-            "quoteCount": 1,
-            "bookmarkCount": 4,
-            "media": [
-              {
-                "id": "2132908472387993600",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2132908472387993600/vid/avc1/1270x720/YF_BWAL_XL1N2VAF.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2132908472387993600/img/yQXtlzoRRWEO8w0w.jpg"
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
-          "retweetedPost": null
-        },
-        {
-          "id": "2132923403774693436",
-          "text": "RT @Tess_Harkin: American university goon cave son or Georgetown rat dorm daughter",
-          "url": "https://x.com/UnrigLA/status/2132923403774693436",
-          "lang": "en",
-          "createdAt": "2026-12-15T19:39:01.000Z",
-          "conversationId": "2132923403774693436",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16628,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 424,
-          "replyCount": 0,
-          "viewCount": 41,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "Tess_Harkin"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2132839965448909104",
-            "text": "American university goon cave son or Georgetown rat dorm daughter",
-            "url": "https://x.com/Tess_Harkin/status/2132839965448909104",
-            "lang": "en",
-            "createdAt": "2026-12-15T14:07:28.000Z",
-            "conversationId": "2132839965448909104",
-            "inReplyToId": null,
-            "author": {
-              "id": "473487498",
-              "username": "Tess_Harkin",
-              "name": "Tess Harkin",
-              "verified": false,
-              "followersCount": 1207,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2133024317113802752/iCFSkpsY_normal.jpg"
-            },
-            "likeCount": 5762,
-            "retweetCount": 424,
-            "replyCount": 17,
-            "viewCount": 124052,
-            "quoteCount": 26,
-            "bookmarkCount": 438,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "61fb2446-08a2-4007-8701-9374ed7ad921",
-        "nextCursor": "v2.b3ZKTmL1eHyToNonx2_gQLh_dcwidLrWRCzT9u7fM7wiYh236gPl3sK4UFB5D8FiMnzxfr0sjAW6ipzvhPUpUf0SaHhb242EXInRXCWto9YIoylQQeJ-AhLYd0EJrg"
+        "requestId": "36f3b5d8-419d-41b8-82c4-3207430fc5c0",
+        "nextCursor": "v2.WU0mbfMGxr4QSw4EZydaz_vOc1iHKAFsotupZuxXp8mF3Zqo03HSlfjtWS9iqW-B_oVfBqbFz4GLS6eUlCRU3xIAI1dojTnS0rbnSlECzI9p9M8BRCCqU0iv8jpoyw"
       }
     }
   },
@@ -660,7 +655,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "289af93f-d75c-4625-89fb-94866e299025"
+        "requestId": "75c40725-617f-4c02-bbdc-59a2b5a8983f"
       }
     },
     "posts": {
@@ -684,7 +679,7 @@
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5073,
+          "viewCount": 5074,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -766,7 +761,7 @@
           "likeCount": 17,
           "retweetCount": 5,
           "replyCount": 1,
-          "viewCount": 2859,
+          "viewCount": 2860,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -1013,7 +1008,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4695,
+              "followersCount": 4699,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1081,7 +1076,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213569,
+              "followersCount": 213560,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1142,8 +1137,8 @@
         }
       ],
       "meta": {
-        "requestId": "e11fbb03-666a-400d-9911-b652fd0a2981",
-        "nextCursor": "v2.Wdp0610pvrst6aLrAd-J0Sd2yw8h7oDoueM-kSx1z0s-HVLzimQpwTdvLNj3FHfaCZjRxGXVkRrl2KlwTzIgeKlOERd3NVsHxsLMol2fHULuA5JKEyWmgSD-q-CkfQ"
+        "requestId": "e4bf3b39-4be9-4900-bb69-88b7298ce24d",
+        "nextCursor": "v2.Ujayagl3iFFS5dbNDmSGSzbTz1GXdfUVxOaMvGa2LVbTxgQdW6meHPfaCibZKdlX3GBgMQXYLeuWDNZFNdzNv-_BdLnlcREXK5yy2zN04yQJ7woHX6c5rl-YgHQDCQ"
       }
     }
   }
