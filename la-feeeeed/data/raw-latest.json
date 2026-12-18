@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16631,
-        "followingCount": 986,
+        "followersCount": 16630,
+        "followingCount": 985,
         "statusesCount": 31264,
-        "likeCount": 88719,
+        "likeCount": 88725,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "4af1bde3-ed27-4bc2-be86-a91a1500811f"
+        "requestId": "4b0fd7de-6f77-4bb8-8baa-12e72a52032c"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103412,
+          "viewCount": 103427,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -79,13 +79,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 74,
+          "retweetCount": 108,
           "replyCount": 0,
-          "viewCount": 31,
+          "viewCount": 48,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -114,12 +114,12 @@
               "followersCount": 16837,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/470709060891721729/WIQcqI77_normal.jpeg"
             },
-            "likeCount": 644,
-            "retweetCount": 74,
-            "replyCount": 7,
-            "viewCount": 79393,
-            "quoteCount": 13,
-            "bookmarkCount": 47,
+            "likeCount": 1010,
+            "retweetCount": 108,
+            "replyCount": 8,
+            "viewCount": 99937,
+            "quoteCount": 15,
+            "bookmarkCount": 82,
             "media": [
               {
                 "id": "2133419723442278400",
@@ -151,13 +151,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 1568,
+          "retweetCount": 2395,
           "replyCount": 0,
-          "viewCount": 33,
+          "viewCount": 45,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -190,15 +190,15 @@
               "username": "PoorlyAgedStuff",
               "name": "Poorly Aged Things",
               "verified": true,
-              "followersCount": 1000750,
+              "followersCount": 1000744,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1670639644378005508/Flv2gLEd_normal.jpg"
             },
-            "likeCount": 19916,
-            "retweetCount": 1568,
-            "replyCount": 27,
-            "viewCount": 187220,
-            "quoteCount": 11,
-            "bookmarkCount": 516,
+            "likeCount": 30412,
+            "retweetCount": 2395,
+            "replyCount": 39,
+            "viewCount": 275661,
+            "quoteCount": 15,
+            "bookmarkCount": 803,
             "media": [
               {
                 "id": "2133619174123438080",
@@ -228,13 +228,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 6,
+          "retweetCount": 11,
           "replyCount": 0,
-          "viewCount": 27,
+          "viewCount": 38,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -263,12 +263,12 @@
               "followersCount": 10355,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2118893226015039488/LTyB5ZOX_normal.jpg"
             },
-            "likeCount": 18,
-            "retweetCount": 6,
-            "replyCount": 3,
-            "viewCount": 1785,
+            "likeCount": 36,
+            "retweetCount": 11,
+            "replyCount": 7,
+            "viewCount": 3923,
             "quoteCount": 1,
-            "bookmarkCount": 4,
+            "bookmarkCount": 6,
             "media": [
               {
                 "id": "2133660427477479424",
@@ -298,13 +298,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4175,
+          "retweetCount": 7725,
           "replyCount": 0,
-          "viewCount": 38,
+          "viewCount": 49,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -330,15 +330,15 @@
               "username": "DatFishe",
               "name": "Dat Fishe",
               "verified": false,
-              "followersCount": 1382,
+              "followersCount": 1393,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1322970807358746624/UIxOipu1_normal.jpg"
             },
-            "likeCount": 73246,
-            "retweetCount": 4175,
-            "replyCount": 33,
-            "viewCount": 719091,
-            "quoteCount": 14,
-            "bookmarkCount": 1320,
+            "likeCount": 124429,
+            "retweetCount": 7725,
+            "replyCount": 70,
+            "viewCount": 1292611,
+            "quoteCount": 21,
+            "bookmarkCount": 2590,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -361,15 +361,15 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 15,
-          "retweetCount": 2,
+          "likeCount": 31,
+          "retweetCount": 3,
           "replyCount": 0,
-          "viewCount": 829,
+          "viewCount": 1860,
           "quoteCount": 0,
-          "bookmarkCount": 1,
+          "bookmarkCount": 2,
           "media": [
             {
               "id": "2133650341875113984",
@@ -397,15 +397,15 @@
               "username": "reporterliz",
               "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 5354,
+              "followersCount": 5353,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 54,
-            "retweetCount": 9,
-            "replyCount": 4,
-            "viewCount": 5626,
+            "likeCount": 78,
+            "retweetCount": 14,
+            "replyCount": 9,
+            "viewCount": 9546,
             "quoteCount": 3,
-            "bookmarkCount": 11,
+            "bookmarkCount": 15,
             "media": [
               {
                 "id": "2133637962256855040",
@@ -448,13 +448,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
           "retweetCount": 8,
           "replyCount": 0,
-          "viewCount": 34,
+          "viewCount": 43,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -480,13 +480,13 @@
               "username": "JamesQueallyLAT",
               "name": "James Queally",
               "verified": false,
-              "followersCount": 21146,
+              "followersCount": 21144,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1314964800477175808/ZbOPigvC_normal.jpg"
             },
-            "likeCount": 6,
+            "likeCount": 8,
             "retweetCount": 8,
             "replyCount": 1,
-            "viewCount": 3637,
+            "viewCount": 4335,
             "quoteCount": 2,
             "bookmarkCount": 4,
             "media": [],
@@ -515,13 +515,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 12,
+          "retweetCount": 15,
           "replyCount": 0,
-          "viewCount": 39,
+          "viewCount": 50,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -547,15 +547,15 @@
               "username": "rothschildmd",
               "name": "Mike (not a) Rothschild",
               "verified": true,
-              "followersCount": 72244,
+              "followersCount": 72245,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1752447234397061120/NNmZtOOd_normal.jpg"
             },
-            "likeCount": 96,
-            "retweetCount": 12,
+            "likeCount": 105,
+            "retweetCount": 15,
             "replyCount": 0,
-            "viewCount": 2618,
+            "viewCount": 3011,
             "quoteCount": 0,
-            "bookmarkCount": 1,
+            "bookmarkCount": 2,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -578,13 +578,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 6584,
+          "retweetCount": 7200,
           "replyCount": 0,
-          "viewCount": 33,
+          "viewCount": 42,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -617,15 +617,15 @@
               "username": "Thiss_Youu",
               "name": "This You?",
               "verified": true,
-              "followersCount": 230328,
+              "followersCount": 230447,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2107393126532825088/FIaziaES_normal.jpg"
             },
-            "likeCount": 33716,
-            "retweetCount": 6584,
-            "replyCount": 303,
-            "viewCount": 608916,
-            "quoteCount": 253,
-            "bookmarkCount": 2617,
+            "likeCount": 36709,
+            "retweetCount": 7200,
+            "replyCount": 328,
+            "viewCount": 690537,
+            "quoteCount": 266,
+            "bookmarkCount": 2871,
             "media": [
               {
                 "id": "2133463076670144512",
@@ -667,13 +667,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16631,
+            "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 11,
+          "retweetCount": 13,
           "replyCount": 0,
-          "viewCount": 34,
+          "viewCount": 35,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -701,15 +701,15 @@
               "username": "latimes",
               "name": "Los Angeles Times",
               "verified": true,
-              "followersCount": 3812348,
+              "followersCount": 3812345,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1587517258129035264/GVhkwB-D_normal.jpg"
             },
-            "likeCount": 25,
-            "retweetCount": 11,
-            "replyCount": 14,
-            "viewCount": 16591,
-            "quoteCount": 9,
-            "bookmarkCount": 5,
+            "likeCount": 33,
+            "retweetCount": 13,
+            "replyCount": 15,
+            "viewCount": 18797,
+            "quoteCount": 10,
+            "bookmarkCount": 8,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -723,8 +723,8 @@
         }
       ],
       "meta": {
-        "requestId": "f5fb53a9-0685-4c92-8499-61c404576470",
-        "nextCursor": "v2.PfkBsToDXAkelkx-IDAu4CTixc9-lgZIhbaDxmwHYtVyp58Mxigd1s9Bzpl43qI-4sfV1J-99xt_Hywwql5194TMbidlp9903ouRr8oAiFDzmjQ4v92DLlvA1JWbuw"
+        "requestId": "c901ba17-8e84-4456-80b8-5c40b8cdd817",
+        "nextCursor": "v2.wYPjXlR6iTWjdkCswxk-zPcJlhLm8fRypav4QzKNbzsyhMWM2Z3WPVH7ipqpezOp2MFko3kXd7k5KLzYTmtdzKQ5x4rMmvZSJWo6tOC8AuThROa4_J_7zEyk1myGSA"
       }
     }
   },
@@ -751,7 +751,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "391431f3-3c6a-4da9-862a-fe1ab80f0c05"
+        "requestId": "28f8a30c-5ce6-4899-9dc7-d12fcba3ff9e"
       }
     },
     "posts": {
@@ -1104,7 +1104,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4701,
+              "followersCount": 4700,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1172,7 +1172,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213553,
+              "followersCount": 213547,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1233,8 +1233,8 @@
         }
       ],
       "meta": {
-        "requestId": "16478c97-b62d-4f13-95f9-f449cf4833db",
-        "nextCursor": "v2.kyPNwTvJ4PJ-EZ02-G9E46HOzzJBBNjjfKhp49zsQWPlVLswxfR3SouF53wukFUPfuvWmy9IKXtscYiR4S_7oswruilV6pYhC9pbFlKfvqLDLjsEh11d-vGXJoAqTQ"
+        "requestId": "f6277b20-0af2-41d6-b77f-769a5c3be380",
+        "nextCursor": "v2.QzPpxj5eBQb0OnagDWMY2JnkT5mT9dgx-3r1zv3KA8pTeA5Gxvcu0dtDUq67VEtkdNkiBOg0MRx6OLXD_-0NFj7HgtjHONyQuPutjyOEkCl6EMB3IeCyXcQyIUoXTQ"
       }
     }
   }
