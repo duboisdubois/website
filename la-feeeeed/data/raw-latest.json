@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16629,
+        "followersCount": 16631,
         "followingCount": 985,
-        "statusesCount": 31264,
-        "likeCount": 88727,
+        "statusesCount": 31266,
+        "likeCount": 88744,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "ff015f90-5ca2-408f-a8bb-902db03f5a5c"
+        "requestId": "de0948c2-dd33-4c78-8c18-cc0c8fb490ec"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103431,
+          "viewCount": 103442,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,150 @@
           "retweetedPost": null
         },
         {
+          "id": "2134039157538422808",
+          "text": "RT @fox_sheldon: Surveillance shows other angle of Tesla Cybercab encountered by @MiamiBeachPD while stopped at Ocean Dr Sunday. Days later…",
+          "url": "https://x.com/UnrigLA/status/2134039157538422808",
+          "lang": "en",
+          "createdAt": "2026-12-18T21:32:38.000Z",
+          "conversationId": "2134039157538422808",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16631,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 27,
+          "replyCount": 0,
+          "viewCount": 26,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "fox_sheldon",
+              "MiamiBeachPD"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2133911857660678200",
+            "text": "Surveillance shows other angle of Tesla Cybercab encountered by @MiamiBeachPD while stopped at Ocean Dr Sunday. Days later, another Cybercab drove onto pedestrian-only Beachwalk. @wsvn story: https://t.co/yJiecdSRIL",
+            "url": "https://x.com/fox_sheldon/status/2133911857660678200",
+            "lang": "en",
+            "createdAt": "2026-12-18T13:06:47.000Z",
+            "conversationId": "2133911857660678200",
+            "inReplyToId": null,
+            "author": {
+              "id": "263402927",
+              "username": "fox_sheldon",
+              "name": "Sheldon Fox-7 News",
+              "verified": true,
+              "followersCount": 11899,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/553196984400879616/oh0LN4Gs_normal.jpeg"
+            },
+            "likeCount": 116,
+            "retweetCount": 27,
+            "replyCount": 68,
+            "viewCount": 22382,
+            "quoteCount": 5,
+            "bookmarkCount": 28,
+            "media": [
+              {
+                "id": "2133911727007797248",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2133911727007797248/vid/avc1/1180x680/sNFnr_w0ofBcjl_M.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2133911727007797248/img/i-nPm5PFup1KO92y.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [
+                "MiamiBeachPD",
+                "wsvn"
+              ],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2133994342759236050",
+          "text": "RT @ByMikeBaker: Four years ago, 22% of men under 30 said legal sports betting is a bad thing for society.\n\nNow? 47%. \n\n(via Pew Research)…",
+          "url": "https://x.com/UnrigLA/status/2133994342759236050",
+          "lang": "en",
+          "createdAt": "2026-12-18T18:34:33.000Z",
+          "conversationId": "2133994342759236050",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16631,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 138,
+          "replyCount": 0,
+          "viewCount": 31,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "ByMikeBaker"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2133974214189494717",
+            "text": "Four years ago, 22% of men under 30 said legal sports betting is a bad thing for society.\n\nNow? 47%. \n\n(via Pew Research) https://t.co/toUeaaBysz",
+            "url": "https://x.com/ByMikeBaker/status/2133974214189494717",
+            "lang": "en",
+            "createdAt": "2026-12-18T17:14:34.000Z",
+            "conversationId": "2133974214189494717",
+            "inReplyToId": null,
+            "author": {
+              "id": "178065733",
+              "username": "ByMikeBaker",
+              "name": "Mike Baker",
+              "verified": false,
+              "followersCount": 91053,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1880294836915564548/43lvN0af_normal.jpg"
+            },
+            "likeCount": 498,
+            "retweetCount": 138,
+            "replyCount": 12,
+            "viewCount": 32668,
+            "quoteCount": 13,
+            "bookmarkCount": 37,
+            "media": [
+              {
+                "id": "2133974030864855043",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZ1mEyWbsAMTXku.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2133671968289534453",
           "text": "RT @nick_field90: When I think back through all the Trump Years, this card's existence is probably still the most shocking moment. Not beca…",
           "url": "https://x.com/UnrigLA/status/2133671968289534453",
@@ -79,11 +223,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 114,
+          "retweetCount": 121,
           "replyCount": 0,
           "viewCount": 48,
           "quoteCount": 0,
@@ -111,15 +255,15 @@
               "username": "nick_field90",
               "name": "Nick Field",
               "verified": false,
-              "followersCount": 16837,
+              "followersCount": 16833,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/470709060891721729/WIQcqI77_normal.jpeg"
             },
-            "likeCount": 1071,
-            "retweetCount": 114,
+            "likeCount": 1130,
+            "retweetCount": 121,
             "replyCount": 8,
-            "viewCount": 103892,
+            "viewCount": 107813,
             "quoteCount": 15,
-            "bookmarkCount": 89,
+            "bookmarkCount": 96,
             "media": [
               {
                 "id": "2133419723442278400",
@@ -151,11 +295,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 2737,
+          "retweetCount": 3009,
           "replyCount": 0,
           "viewCount": 46,
           "quoteCount": 0,
@@ -190,15 +334,15 @@
               "username": "PoorlyAgedStuff",
               "name": "Poorly Aged Things",
               "verified": true,
-              "followersCount": 1000734,
+              "followersCount": 1000704,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1670639644378005508/Flv2gLEd_normal.jpg"
             },
-            "likeCount": 35494,
-            "retweetCount": 2737,
-            "replyCount": 44,
-            "viewCount": 315902,
-            "quoteCount": 16,
-            "bookmarkCount": 945,
+            "likeCount": 39204,
+            "retweetCount": 3009,
+            "replyCount": 45,
+            "viewCount": 348391,
+            "quoteCount": 18,
+            "bookmarkCount": 1051,
             "media": [
               {
                 "id": "2133619174123438080",
@@ -228,11 +372,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 11,
+          "retweetCount": 15,
           "replyCount": 0,
           "viewCount": 39,
           "quoteCount": 0,
@@ -260,13 +404,13 @@
               "username": "paulmitche11",
               "name": "Paul Mitchell",
               "verified": true,
-              "followersCount": 10355,
+              "followersCount": 10354,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2118893226015039488/LTyB5ZOX_normal.jpg"
             },
-            "likeCount": 39,
-            "retweetCount": 11,
-            "replyCount": 8,
-            "viewCount": 4389,
+            "likeCount": 42,
+            "retweetCount": 15,
+            "replyCount": 9,
+            "viewCount": 5393,
             "quoteCount": 1,
             "bookmarkCount": 6,
             "media": [
@@ -298,11 +442,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 8964,
+          "retweetCount": 10885,
           "replyCount": 0,
           "viewCount": 49,
           "quoteCount": 0,
@@ -330,15 +474,15 @@
               "username": "DatFishe",
               "name": "Dat Fishe",
               "verified": false,
-              "followersCount": 1397,
+              "followersCount": 1407,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1322970807358746624/UIxOipu1_normal.jpg"
             },
-            "likeCount": 144314,
-            "retweetCount": 8964,
-            "replyCount": 84,
-            "viewCount": 1516348,
-            "quoteCount": 26,
-            "bookmarkCount": 3110,
+            "likeCount": 173953,
+            "retweetCount": 10885,
+            "replyCount": 92,
+            "viewCount": 1922770,
+            "quoteCount": 31,
+            "bookmarkCount": 3834,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -361,13 +505,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 32,
+          "likeCount": 33,
           "retweetCount": 4,
           "replyCount": 0,
-          "viewCount": 2061,
+          "viewCount": 2522,
           "quoteCount": 0,
           "bookmarkCount": 4,
           "media": [
@@ -397,13 +541,13 @@
               "username": "reporterliz",
               "name": "Elizabeth Chou",
               "verified": false,
-              "followersCount": 5354,
+              "followersCount": 5356,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
             },
-            "likeCount": 78,
+            "likeCount": 79,
             "retweetCount": 14,
             "replyCount": 9,
-            "viewCount": 10296,
+            "viewCount": 11507,
             "quoteCount": 3,
             "bookmarkCount": 15,
             "media": [
@@ -448,11 +592,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 9,
+          "retweetCount": 10,
           "replyCount": 0,
           "viewCount": 43,
           "quoteCount": 0,
@@ -480,15 +624,15 @@
               "username": "JamesQueallyLAT",
               "name": "James Queally",
               "verified": false,
-              "followersCount": 21148,
+              "followersCount": 21150,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1314964800477175808/ZbOPigvC_normal.jpg"
             },
-            "likeCount": 9,
-            "retweetCount": 9,
+            "likeCount": 10,
+            "retweetCount": 10,
             "replyCount": 1,
-            "viewCount": 4610,
+            "viewCount": 4979,
             "quoteCount": 2,
-            "bookmarkCount": 4,
+            "bookmarkCount": 5,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -515,7 +659,7 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16629,
+            "followersCount": 16631,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
@@ -547,13 +691,13 @@
               "username": "rothschildmd",
               "name": "Mike (not a) Rothschild",
               "verified": true,
-              "followersCount": 72245,
+              "followersCount": 72241,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1752447234397061120/NNmZtOOd_normal.jpg"
             },
-            "likeCount": 107,
+            "likeCount": 112,
             "retweetCount": 15,
             "replyCount": 0,
-            "viewCount": 3101,
+            "viewCount": 3183,
             "quoteCount": 0,
             "bookmarkCount": 2,
             "media": [],
@@ -564,167 +708,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2133638441753796933",
-          "text": "RT @Thiss_Youu: all aged fucking horribly lol https://t.co/h3EtNfyWc4",
-          "url": "https://x.com/UnrigLA/status/2133638441753796933",
-          "lang": "en",
-          "createdAt": "2026-12-17T19:00:20.000Z",
-          "conversationId": "2133638441753796933",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16629,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 7415,
-          "replyCount": 0,
-          "viewCount": 42,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2133463076670144512",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZuVXVpWAAAcNJM.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "Thiss_Youu"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133463083331019057",
-            "text": "all aged fucking horribly lol https://t.co/h3EtNfyWc4",
-            "url": "https://x.com/Thiss_Youu/status/2133463083331019057",
-            "lang": "en",
-            "createdAt": "2026-12-17T07:23:31.000Z",
-            "conversationId": "2133463083331019057",
-            "inReplyToId": null,
-            "author": {
-              "id": "1881058018189803520",
-              "username": "Thiss_Youu",
-              "name": "This You?",
-              "verified": true,
-              "followersCount": 230484,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2107393126532825088/FIaziaES_normal.jpg"
-            },
-            "likeCount": 37708,
-            "retweetCount": 7415,
-            "replyCount": 330,
-            "viewCount": 713610,
-            "quoteCount": 273,
-            "bookmarkCount": 2946,
-            "media": [
-              {
-                "id": "2133463076670144512",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZuVXVpWAAAcNJM.jpg?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2133463076615700481",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZuVXVcXQAEw4sN.jpg?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2133463076674408449",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZuVXVqXEAEbge3.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2133406267846820329",
-          "text": "RT @latimes: An O.C. sheriff's deputy shot her fiancée nine times. She said it was a tragic mistake https://t.co/1bmtlElx2d",
-          "url": "https://x.com/UnrigLA/status/2133406267846820329",
-          "lang": "en",
-          "createdAt": "2026-12-17T03:37:45.000Z",
-          "conversationId": "2133406267846820329",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16629,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 15,
-          "replyCount": 0,
-          "viewCount": 35,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "latimes"
-            ],
-            "urls": [
-              "https://www.latimes.com/california/story/2026-12-16/orange-county-sheriffs-deputy-shot-fiancee-nine-times-sentenced"
-            ]
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133397529098142186",
-            "text": "An O.C. sheriff's deputy shot her fiancée nine times. She said it was a tragic mistake https://t.co/1bmtlElx2d",
-            "url": "https://x.com/latimes/status/2133397529098142186",
-            "lang": "en",
-            "createdAt": "2026-12-17T03:03:02.000Z",
-            "conversationId": "2133397529098142186",
-            "inReplyToId": null,
-            "author": {
-              "id": "16664681",
-              "username": "latimes",
-              "name": "Los Angeles Times",
-              "verified": true,
-              "followersCount": 3812335,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1587517258129035264/GVhkwB-D_normal.jpg"
-            },
-            "likeCount": 36,
-            "retweetCount": 15,
-            "replyCount": 16,
-            "viewCount": 25202,
-            "quoteCount": 12,
-            "bookmarkCount": 9,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://www.latimes.com/california/story/2026-12-16/orange-county-sheriffs-deputy-shot-fiancee-nine-times-sentenced"
-              ]
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "91d29e49-55fe-4359-a0aa-9f6e818cfbb7",
-        "nextCursor": "v2.tx0GKiQjHFtQOr1jh0yO1YheLFT6VxGyl7fPXE5mkXO04-80dwrj6_SMzPEq6Q-BBBLSOvnCc1Bv-cUIlyRoU-tJLtGRm04ijZC84l5K-8bFwUpupnyYXNg1TeGTyA"
+        "requestId": "da0b1697-53f6-470b-a393-5b7f77272cd1",
+        "nextCursor": "v2.xK3IzLb3cMGHWk-BTIS92F3vBxJzAxG4_xp7YnNJ2avMu9hc9AQ-XiIjjw3Lfg0u9XA5MupsvjNxVb3AQ3VpYD2ev-lBf0OEQ0kb-joyENxUiV2FweoQldoqheykzQ"
       }
     }
   },
@@ -751,7 +739,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "af008de0-b649-412b-abc1-9f65ad09f0e0"
+        "requestId": "344222f5-3877-49e6-8ce1-88246ff0c4c3"
       }
     },
     "posts": {
@@ -775,7 +763,7 @@
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5074,
+          "viewCount": 5075,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -816,7 +804,7 @@
           "likeCount": 9,
           "retweetCount": 9,
           "replyCount": 0,
-          "viewCount": 2916,
+          "viewCount": 2917,
           "quoteCount": 0,
           "bookmarkCount": 1,
           "media": [
@@ -1104,7 +1092,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4698,
+              "followersCount": 4699,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1172,7 +1160,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213534,
+              "followersCount": 213528,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1233,8 +1221,8 @@
         }
       ],
       "meta": {
-        "requestId": "3e08d625-abf5-4e8b-ab49-0d94f3099673",
-        "nextCursor": "v2._wXE5L3zPQ8mRp0B6IUDsBuTgbR4jDEy6rpCwHy9UD-6A0IR186OMNx2L3MBsUbS1eUrvo_3KRzVPkM-seT9LYMlDJWrQtDDBbzyKMljEYvjRBdHJv2DR5CP6ijzhw"
+        "requestId": "3f6e8164-7b73-415b-b7d5-a42da5884792",
+        "nextCursor": "v2.f5j3F1fc_umA_jn7aQJ997PxmMurnaC-TAFTJpnlmN-1VI-T_9E5B0TqUyOz28zXPWqY6rknbPEJtikpw9OA22yBUKXgdpHaADHv3XhuxedxabyADyGkgVxkz1_mNA"
       }
     }
   }
