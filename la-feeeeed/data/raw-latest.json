@@ -14,7 +14,7 @@
         "followersCount": 16632,
         "followingCount": 985,
         "statusesCount": 31272,
-        "likeCount": 88792,
+        "likeCount": 88795,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "61ec5642-8e2a-42be-9b3f-c8bcedadbdd0"
+        "requestId": "5de69025-a84c-4365-b882-237c2cae10a3"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103484,
+          "viewCount": 103500,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -85,7 +85,7 @@
           "likeCount": 0,
           "retweetCount": 3,
           "replyCount": 0,
-          "viewCount": 55,
+          "viewCount": 56,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -114,12 +114,12 @@
               "followersCount": 378,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1899657187930128384/oVoGKWhx_normal.jpg"
             },
-            "likeCount": 430,
+            "likeCount": 432,
             "retweetCount": 3,
             "replyCount": 2,
-            "viewCount": 31678,
+            "viewCount": 31767,
             "quoteCount": 0,
-            "bookmarkCount": 51,
+            "bookmarkCount": 50,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -146,9 +146,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 2203,
+          "retweetCount": 2589,
           "replyCount": 0,
-          "viewCount": 46,
+          "viewCount": 47,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -174,15 +174,15 @@
               "username": "0ddette",
               "name": "detty",
               "verified": true,
-              "followersCount": 22450,
+              "followersCount": 22444,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2047634468484087808/dln1UC9-_normal.jpg"
             },
-            "likeCount": 41930,
-            "retweetCount": 2203,
-            "replyCount": 52,
-            "viewCount": 461295,
-            "quoteCount": 63,
-            "bookmarkCount": 1337,
+            "likeCount": 49451,
+            "retweetCount": 2589,
+            "replyCount": 60,
+            "viewCount": 551782,
+            "quoteCount": 71,
+            "bookmarkCount": 1594,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -209,9 +209,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 93,
+          "retweetCount": 127,
           "replyCount": 0,
-          "viewCount": 46,
+          "viewCount": 47,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -237,15 +237,15 @@
               "username": "ProducerCities",
               "name": "Jim Russell",
               "verified": false,
-              "followersCount": 6586,
+              "followersCount": 6600,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1067079474666061824/noroumnS_normal.jpg"
             },
-            "likeCount": 943,
-            "retweetCount": 93,
-            "replyCount": 12,
-            "viewCount": 71832,
-            "quoteCount": 24,
-            "bookmarkCount": 159,
+            "likeCount": 1177,
+            "retweetCount": 127,
+            "replyCount": 14,
+            "viewCount": 109363,
+            "quoteCount": 31,
+            "bookmarkCount": 192,
             "media": [
               {
                 "id": "2134326375699857408",
@@ -281,9 +281,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4347,
+          "retweetCount": 4578,
           "replyCount": 0,
-          "viewCount": 49,
+          "viewCount": 50,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -309,15 +309,15 @@
               "username": "kpottermn",
               "name": "Kyle Potter",
               "verified": true,
-              "followersCount": 21288,
+              "followersCount": 21294,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/514551921714409472/VuxiiNu0_normal.jpeg"
             },
-            "likeCount": 45135,
-            "retweetCount": 4347,
-            "replyCount": 179,
-            "viewCount": 921488,
-            "quoteCount": 70,
-            "bookmarkCount": 839,
+            "likeCount": 47558,
+            "retweetCount": 4578,
+            "replyCount": 187,
+            "viewCount": 966795,
+            "quoteCount": 72,
+            "bookmarkCount": 876,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -344,7 +344,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4811,
+          "retweetCount": 4982,
           "replyCount": 0,
           "viewCount": 55,
           "quoteCount": 0,
@@ -372,15 +372,15 @@
               "username": "hasanthehun",
               "name": "hasanabi",
               "verified": true,
-              "followersCount": 1817920,
+              "followersCount": 1818175,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1915957431299100672/uIhGgd8B_normal.jpg"
             },
-            "likeCount": 106330,
-            "retweetCount": 4811,
-            "replyCount": 411,
-            "viewCount": 1045137,
-            "quoteCount": 66,
-            "bookmarkCount": 2807,
+            "likeCount": 109394,
+            "retweetCount": 4982,
+            "replyCount": 419,
+            "viewCount": 1079959,
+            "quoteCount": 72,
+            "bookmarkCount": 2904,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -435,15 +435,15 @@
               "username": "kyledcheney",
               "name": "Kyle Cheney",
               "verified": true,
-              "followersCount": 328294,
+              "followersCount": 328297,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1857862961831809024/1_VjJzLk_normal.jpg"
             },
-            "likeCount": 7130,
+            "likeCount": 7132,
             "retweetCount": 436,
             "replyCount": 44,
-            "viewCount": 166908,
+            "viewCount": 167076,
             "quoteCount": 3,
-            "bookmarkCount": 158,
+            "bookmarkCount": 157,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -470,7 +470,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 52,
+          "retweetCount": 53,
           "replyCount": 0,
           "viewCount": 47,
           "quoteCount": 0,
@@ -499,13 +499,13 @@
               "username": "fox_sheldon",
               "name": "Sheldon Fox-7 News",
               "verified": true,
-              "followersCount": 11902,
+              "followersCount": 11901,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/553196984400879616/oh0LN4Gs_normal.jpeg"
             },
-            "likeCount": 210,
-            "retweetCount": 52,
-            "replyCount": 97,
-            "viewCount": 42843,
+            "likeCount": 211,
+            "retweetCount": 53,
+            "replyCount": 96,
+            "viewCount": 43334,
             "quoteCount": 10,
             "bookmarkCount": 56,
             "media": [
@@ -544,9 +544,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 206,
+          "retweetCount": 207,
           "replyCount": 0,
-          "viewCount": 46,
+          "viewCount": 47,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -572,13 +572,13 @@
               "username": "ByMikeBaker",
               "name": "Mike Baker",
               "verified": false,
-              "followersCount": 91048,
+              "followersCount": 91046,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1880294836915564548/43lvN0af_normal.jpg"
             },
-            "likeCount": 855,
-            "retweetCount": 206,
+            "likeCount": 861,
+            "retweetCount": 207,
             "replyCount": 20,
-            "viewCount": 53992,
+            "viewCount": 54606,
             "quoteCount": 21,
             "bookmarkCount": 59,
             "media": [
@@ -642,15 +642,15 @@
               "username": "nick_field90",
               "name": "Nick Field",
               "verified": false,
-              "followersCount": 16833,
+              "followersCount": 16839,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/470709060891721729/WIQcqI77_normal.jpeg"
             },
-            "likeCount": 1150,
+            "likeCount": 1151,
             "retweetCount": 121,
             "replyCount": 9,
-            "viewCount": 109895,
+            "viewCount": 110016,
             "quoteCount": 15,
-            "bookmarkCount": 100,
+            "bookmarkCount": 99,
             "media": [
               {
                 "id": "2133419723442278400",
@@ -671,8 +671,8 @@
         }
       ],
       "meta": {
-        "requestId": "b3ed2135-f41e-423d-9001-6d357e77520c",
-        "nextCursor": "v2.avoHzEwcXVlDWK5mC5UZMqYq4s9bm15KdVqN2pcpCko4-jcfWaHaDqB4LMyKCkNMCqJiBsdSC4PL2DGzByEwH8_JSJLud8v-7qasJl5ABMyhEEdhotOXnnPuA46gOw"
+        "requestId": "8fc61015-7050-4865-9c73-6add7b86daa8",
+        "nextCursor": "v2.E7De2XjqlFUk2eI4z0a3TXM4X7DYrXXxt_PJCsPenIj6_h75fGI4ouOyytpZXs0y4qQ_zIkSErz7oIfHTZWkIQl3hmB5HJt8w7qpjlzIM13j-V3wcgPVr3aceXu-2g"
       }
     }
   },
@@ -699,7 +699,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "ef63c69d-11c2-4ac4-8b08-b477c5e648c6"
+        "requestId": "282c21ef-8765-4b0b-827a-1edae8fd11a7"
       }
     },
     "posts": {
@@ -878,7 +878,7 @@
           "likeCount": 4,
           "retweetCount": 2,
           "replyCount": 0,
-          "viewCount": 1079,
+          "viewCount": 1081,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -1052,7 +1052,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4708,
+              "followersCount": 4707,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1120,7 +1120,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213497,
+              "followersCount": 213504,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1181,8 +1181,8 @@
         }
       ],
       "meta": {
-        "requestId": "8f219ad9-b067-4288-bc4b-7d647213baad",
-        "nextCursor": "v2.zrs13iZoKwYWt1YETenWtZNpb17CsggeHEbqlmdbZczY_OXsxXuQHIRuVToiRA3yvBjaPMUZ2yF1dgEpno69qH6LkBoEQh81hvNg5oU80Fk9uGg_Q2hF38vQv4qomA"
+        "requestId": "16549eb9-34ea-445f-bb57-a36f0811eedb",
+        "nextCursor": "v2.v90Xp0pUy6p74hBa4IFZwcjjnlSSIJUv0D0TOTN9viSIZ8o6V0UKiYgOWYcqpknHJLqhBOGN2uELyXUFmc_c_HoUYmzSCl6CyTJTvftfWqMtrpw8-Rk3fhM97WUn7Q"
       }
     }
   }
