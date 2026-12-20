@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16632,
         "followingCount": 985,
-        "statusesCount": 31268,
-        "likeCount": 88760,
+        "statusesCount": 31272,
+        "likeCount": 88792,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "cca64690-3854-4efc-8a54-211be69fc843"
+        "requestId": "61ec5642-8e2a-42be-9b3f-c8bcedadbdd0"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103468,
+          "viewCount": 103484,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,267 @@
           "retweetedPost": null
         },
         {
+          "id": "2134393524624003360",
+          "text": "RT @IncogsRants: “Their relationship was strictly basketball” had me rolling for like 2 minutes straight",
+          "url": "https://x.com/UnrigLA/status/2134393524624003360",
+          "lang": "en",
+          "createdAt": "2026-12-19T21:00:46.000Z",
+          "conversationId": "2134393524624003360",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16632,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 3,
+          "replyCount": 0,
+          "viewCount": 55,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "IncogsRants"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2134114694814117988",
+            "text": "“Their relationship was strictly basketball” had me rolling for like 2 minutes straight",
+            "url": "https://x.com/IncogsRants/status/2134114694814117988",
+            "lang": "en",
+            "createdAt": "2026-12-19T02:32:47.000Z",
+            "conversationId": "2134114694814117988",
+            "inReplyToId": null,
+            "author": {
+              "id": "1477973740579401732",
+              "username": "IncogsRants",
+              "name": "IncogVI (sh🧀🧀t MLF)",
+              "verified": false,
+              "followersCount": 378,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1899657187930128384/oVoGKWhx_normal.jpg"
+            },
+            "likeCount": 430,
+            "retweetCount": 3,
+            "replyCount": 2,
+            "viewCount": 31678,
+            "quoteCount": 0,
+            "bookmarkCount": 51,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2134391010398769659",
+          "text": "RT @0ddette: I’m sure Kylie knows nothing about powerful matriarchies who use men for breeding and with great acumen manipulate the levers…",
+          "url": "https://x.com/UnrigLA/status/2134391010398769659",
+          "lang": "en",
+          "createdAt": "2026-12-19T20:50:46.000Z",
+          "conversationId": "2134391010398769659",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16632,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 2203,
+          "replyCount": 0,
+          "viewCount": 46,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "0ddette"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2134336692253241425",
+            "text": "I’m sure Kylie knows nothing about powerful matriarchies who use men for breeding and with great acumen manipulate the levers of power and industry to rule over an empire.",
+            "url": "https://x.com/0ddette/status/2134336692253241425",
+            "lang": "en",
+            "createdAt": "2026-12-19T17:14:56.000Z",
+            "conversationId": "2134336692253241425",
+            "inReplyToId": null,
+            "author": {
+              "id": "2761481534",
+              "username": "0ddette",
+              "name": "detty",
+              "verified": true,
+              "followersCount": 22450,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2047634468484087808/dln1UC9-_normal.jpg"
+            },
+            "likeCount": 41930,
+            "retweetCount": 2203,
+            "replyCount": 52,
+            "viewCount": 461295,
+            "quoteCount": 63,
+            "bookmarkCount": 1337,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2134375074635645013",
+          "text": "RT @ProducerCities: “I have been doing some calculations &amp; it appears that the US center of population shifted back eastward for the 1st ti…",
+          "url": "https://x.com/UnrigLA/status/2134375074635645013",
+          "lang": "en",
+          "createdAt": "2026-12-19T19:47:27.000Z",
+          "conversationId": "2134375074635645013",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16632,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 93,
+          "replyCount": 0,
+          "viewCount": 46,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "ProducerCities"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2134326617828651064",
+            "text": "“I have been doing some calculations &amp; it appears that the US center of population shifted back eastward for the 1st time since the country’s founding after 2020 as a result of so many people moving out of the West &amp; increased migration to the South” https://t.co/LrlYHXe7ru https://t.co/0qnT01TCHF",
+            "url": "https://x.com/ProducerCities/status/2134326617828651064",
+            "lang": "en",
+            "createdAt": "2026-12-19T16:34:54.000Z",
+            "conversationId": "2134326617828651064",
+            "inReplyToId": null,
+            "author": {
+              "id": "1067076966380171265",
+              "username": "ProducerCities",
+              "name": "Jim Russell",
+              "verified": false,
+              "followersCount": 6586,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1067079474666061824/noroumnS_normal.jpg"
+            },
+            "likeCount": 943,
+            "retweetCount": 93,
+            "replyCount": 12,
+            "viewCount": 71832,
+            "quoteCount": 24,
+            "bookmarkCount": 159,
+            "media": [
+              {
+                "id": "2134326375699857408",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZ6mh9JWQAAbZvd.png?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://cardinalnews.org/2026/12/18/census-bureau-virginia-now-sees-its-slowest-population-growth-since-the-depression-two-factors-explain-this/"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2134357541522215087",
+          "text": "RT @kpottermn: “I’m sorry, you’re right. There was already another plane on that runway. You’re right to call that out.”",
+          "url": "https://x.com/UnrigLA/status/2134357541522215087",
+          "lang": "en",
+          "createdAt": "2026-12-19T18:37:47.000Z",
+          "conversationId": "2134357541522215087",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16632,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 4347,
+          "replyCount": 0,
+          "viewCount": 49,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "kpottermn"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2134152512848511365",
+            "text": "“I’m sorry, you’re right. There was already another plane on that runway. You’re right to call that out.”",
+            "url": "https://x.com/kpottermn/status/2134152512848511365",
+            "lang": "en",
+            "createdAt": "2026-12-19T05:03:04.000Z",
+            "conversationId": "2134152512848511365",
+            "inReplyToId": null,
+            "author": {
+              "id": "128360328",
+              "username": "kpottermn",
+              "name": "Kyle Potter",
+              "verified": true,
+              "followersCount": 21288,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/514551921714409472/VuxiiNu0_normal.jpeg"
+            },
+            "likeCount": 45135,
+            "retweetCount": 4347,
+            "replyCount": 179,
+            "viewCount": 921488,
+            "quoteCount": 70,
+            "bookmarkCount": 839,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2134060461721268366",
           "text": "RT @hasanthehun: there's only one gender now",
           "url": "https://x.com/UnrigLA/status/2134060461721268366",
@@ -83,9 +344,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 3967,
+          "retweetCount": 4811,
           "replyCount": 0,
-          "viewCount": 54,
+          "viewCount": 55,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -111,15 +372,15 @@
               "username": "hasanthehun",
               "name": "hasanabi",
               "verified": true,
-              "followersCount": 1817412,
+              "followersCount": 1817920,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1915957431299100672/uIhGgd8B_normal.jpg"
             },
-            "likeCount": 89161,
-            "retweetCount": 3967,
-            "replyCount": 356,
-            "viewCount": 859935,
-            "quoteCount": 54,
-            "bookmarkCount": 2279,
+            "likeCount": 106330,
+            "retweetCount": 4811,
+            "replyCount": 411,
+            "viewCount": 1045137,
+            "quoteCount": 66,
+            "bookmarkCount": 2807,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -146,9 +407,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 437,
+          "retweetCount": 436,
           "replyCount": 0,
-          "viewCount": 43,
+          "viewCount": 45,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -174,15 +435,15 @@
               "username": "kyledcheney",
               "name": "Kyle Cheney",
               "verified": true,
-              "followersCount": 328297,
+              "followersCount": 328294,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1857862961831809024/1_VjJzLk_normal.jpg"
             },
-            "likeCount": 7095,
-            "retweetCount": 437,
+            "likeCount": 7130,
+            "retweetCount": 436,
             "replyCount": 44,
-            "viewCount": 164841,
+            "viewCount": 166908,
             "quoteCount": 3,
-            "bookmarkCount": 157,
+            "bookmarkCount": 158,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -209,9 +470,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 46,
+          "retweetCount": 52,
           "replyCount": 0,
-          "viewCount": 46,
+          "viewCount": 47,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -238,15 +499,15 @@
               "username": "fox_sheldon",
               "name": "Sheldon Fox-7 News",
               "verified": true,
-              "followersCount": 11904,
+              "followersCount": 11902,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/553196984400879616/oh0LN4Gs_normal.jpeg"
             },
-            "likeCount": 183,
-            "retweetCount": 46,
-            "replyCount": 88,
-            "viewCount": 38420,
+            "likeCount": 210,
+            "retweetCount": 52,
+            "replyCount": 97,
+            "viewCount": 42843,
             "quoteCount": 10,
-            "bookmarkCount": 49,
+            "bookmarkCount": 56,
             "media": [
               {
                 "id": "2133911727007797248",
@@ -283,9 +544,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 193,
+          "retweetCount": 206,
           "replyCount": 0,
-          "viewCount": 44,
+          "viewCount": 46,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -311,15 +572,15 @@
               "username": "ByMikeBaker",
               "name": "Mike Baker",
               "verified": false,
-              "followersCount": 91053,
+              "followersCount": 91048,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1880294836915564548/43lvN0af_normal.jpg"
             },
-            "likeCount": 796,
-            "retweetCount": 193,
-            "replyCount": 17,
-            "viewCount": 49041,
-            "quoteCount": 19,
-            "bookmarkCount": 55,
+            "likeCount": 855,
+            "retweetCount": 206,
+            "replyCount": 20,
+            "viewCount": 53992,
+            "quoteCount": 21,
+            "bookmarkCount": 59,
             "media": [
               {
                 "id": "2133974030864855043",
@@ -355,7 +616,7 @@
           "likeCount": 0,
           "retweetCount": 121,
           "replyCount": 0,
-          "viewCount": 51,
+          "viewCount": 52,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -387,7 +648,7 @@
             "likeCount": 1150,
             "retweetCount": 121,
             "replyCount": 9,
-            "viewCount": 109451,
+            "viewCount": 109895,
             "quoteCount": 15,
             "bookmarkCount": 100,
             "media": [
@@ -407,308 +668,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2133664283875795209",
-          "text": "RT @PoorlyAgedStuff: https://t.co/f5vsy4W47L",
-          "url": "https://x.com/UnrigLA/status/2133664283875795209",
-          "lang": "zxx",
-          "createdAt": "2026-12-17T20:43:01.000Z",
-          "conversationId": "2133664283875795209",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16632,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 3037,
-          "replyCount": 0,
-          "viewCount": 50,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [
-            {
-              "id": "2133619174123438080",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZwjVZ-XAAAXFOb.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "PoorlyAgedStuff"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133619178229621223",
-            "text": "https://t.co/f5vsy4W47L",
-            "url": "https://x.com/PoorlyAgedStuff/status/2133619178229621223",
-            "lang": "zxx",
-            "createdAt": "2026-12-17T17:43:47.000Z",
-            "conversationId": "2133619178229621223",
-            "inReplyToId": null,
-            "author": {
-              "id": "1235610347500974081",
-              "username": "PoorlyAgedStuff",
-              "name": "Poorly Aged Things",
-              "verified": true,
-              "followersCount": 1000671,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1670639644378005508/Flv2gLEd_normal.jpg"
-            },
-            "likeCount": 39973,
-            "retweetCount": 3037,
-            "replyCount": 45,
-            "viewCount": 359635,
-            "quoteCount": 18,
-            "bookmarkCount": 1061,
-            "media": [
-              {
-                "id": "2133619174123438080",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZwjVZ-XAAAXFOb.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2133661186248135122",
-          "text": "RT @paulmitche11: If we froze the census at today’s released estimates, CA would barely hold on to 50 seats, just 0.3% away from dropping t…",
-          "url": "https://x.com/UnrigLA/status/2133661186248135122",
-          "lang": "en",
-          "createdAt": "2026-12-17T20:30:42.000Z",
-          "conversationId": "2133661186248135122",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16632,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 15,
-          "replyCount": 0,
-          "viewCount": 42,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "paulmitche11"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133660430606442778",
-            "text": "If we froze the census at today’s released estimates, CA would barely hold on to 50 seats, just 0.3% away from dropping to 49.  \n\nTexas… I mean Blexas, gets 2 seats as does Florida.\n\nWe are mid-decade so this will change!  CA more likely to be at -3 or on the cusp of -4 by 2030. https://t.co/gg8gp8dw3G",
-            "url": "https://x.com/paulmitche11/status/2133660430606442778",
-            "lang": "en",
-            "createdAt": "2026-12-17T20:27:42.000Z",
-            "conversationId": "2133660430606442778",
-            "inReplyToId": null,
-            "author": {
-              "id": "18268819",
-              "username": "paulmitche11",
-              "name": "Paul Mitchell",
-              "verified": true,
-              "followersCount": 10353,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2118893226015039488/LTyB5ZOX_normal.jpg"
-            },
-            "likeCount": 42,
-            "retweetCount": 15,
-            "replyCount": 9,
-            "viewCount": 5633,
-            "quoteCount": 1,
-            "bookmarkCount": 8,
-            "media": [
-              {
-                "id": "2133660427477479424",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZxI2qsacAAMQCF.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2133659425152069992",
-          "text": "RT @DatFishe: Getting my dog to swallow his pill by covering it in peanut butter",
-          "url": "https://x.com/UnrigLA/status/2133659425152069992",
-          "lang": "en",
-          "createdAt": "2026-12-17T20:23:43.000Z",
-          "conversationId": "2133659425152069992",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16632,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 12332,
-          "replyCount": 0,
-          "viewCount": 53,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "DatFishe"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133590218024378872",
-            "text": "Getting my dog to swallow his pill by covering it in peanut butter",
-            "url": "https://x.com/DatFishe/status/2133590218024378872",
-            "lang": "en",
-            "createdAt": "2026-12-17T15:48:42.000Z",
-            "conversationId": "2133590218024378872",
-            "inReplyToId": null,
-            "author": {
-              "id": "1197908802915295234",
-              "username": "DatFishe",
-              "name": "Dat Fishe",
-              "verified": false,
-              "followersCount": 1409,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1322970807358746624/UIxOipu1_normal.jpg"
-            },
-            "likeCount": 196577,
-            "retweetCount": 12332,
-            "replyCount": 103,
-            "viewCount": 2191905,
-            "quoteCount": 33,
-            "bookmarkCount": 4490,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2133651224100802872",
-          "text": "I Can't imagine the City Attorney is happy w/ the Clerk saying CM Park has this authority!\n\nSome have suggested there's a potential conflict of interest issue w/ CA law here but it's not clear cut &amp; Park/MHD had been way more careful in describing limited authority over staff. https://t.co/jVHrIwP5U7",
-          "url": "https://x.com/UnrigLA/status/2133651224100802872",
-          "lang": "en",
-          "createdAt": "2026-12-17T19:51:07.000Z",
-          "conversationId": "2133651224100802872",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16632,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 33,
-          "retweetCount": 4,
-          "replyCount": 1,
-          "viewCount": 2681,
-          "quoteCount": 0,
-          "bookmarkCount": 4,
-          "media": [
-            {
-              "id": "2133650341875113984",
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HZw_rm5bYAAnbo8.jpg?name=orig",
-              "previewImageUrl": null
-            }
-          ],
-          "entities": {
-            "hashtags": [],
-            "mentions": [],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": {
-            "id": "2133638517599473831",
-            "text": "CD4 SHAKE-UP: Mayor Raman's former CD4 staffers who planned to stay with the district 'til the end of the year (per LA Times), have actually been transferred out, the City Clerk's office told me this morning. \n\nCD11 council member Park took over as CD4 caretaker this week. https://t.co/NKXqlAgqPp",
-            "url": "https://x.com/reporterliz/status/2133638517599473831",
-            "lang": "en",
-            "createdAt": "2026-12-17T19:00:38.000Z",
-            "conversationId": "2133638517599473831",
-            "inReplyToId": null,
-            "author": {
-              "id": "37085458",
-              "username": "reporterliz",
-              "name": "Elizabeth Chou",
-              "verified": false,
-              "followersCount": 5361,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2085103524539695104/qGrB1jBv_normal.jpg"
-            },
-            "likeCount": 80,
-            "retweetCount": 14,
-            "replyCount": 9,
-            "viewCount": 13157,
-            "quoteCount": 4,
-            "bookmarkCount": 15,
-            "media": [
-              {
-                "id": "2133637962256855040",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZw0bBObsAApMph.png?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2133638201592160256",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZw0o80aoAAReF1.jpg?name=orig",
-                "previewImageUrl": null
-              },
-              {
-                "id": "2133638279883026432",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZw0tgeacAAiyon.png?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          },
-          "retweetedPost": null
         }
       ],
       "meta": {
-        "requestId": "7800af1b-68a7-4633-b6e0-c2acf5dcbf65",
-        "nextCursor": "v2.ZJoPpvz5CPRpq3YsohI4kpkvpqegxLgOtB4l4zvVO0cYlZbhs411RETzVkD2fh167L50kmdjKgBDBe_ivjVVvzfC6h0ue6lFfKStNk_qoJ12Zm2DcP5I9TmpOTc8WA"
+        "requestId": "b3ed2135-f41e-423d-9001-6d357e77520c",
+        "nextCursor": "v2.avoHzEwcXVlDWK5mC5UZMqYq4s9bm15KdVqN2pcpCko4-jcfWaHaDqB4LMyKCkNMCqJiBsdSC4PL2DGzByEwH8_JSJLud8v-7qasJl5ABMyhEEdhotOXnnPuA46gOw"
       }
     }
   },
@@ -735,7 +699,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "04c59236-b813-4a59-9d03-3f84ea1c04c7"
+        "requestId": "ef63c69d-11c2-4ac4-8b08-b477c5e648c6"
       }
     },
     "posts": {
@@ -1156,7 +1120,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213504,
+              "followersCount": 213497,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1217,8 +1181,8 @@
         }
       ],
       "meta": {
-        "requestId": "c853aaf0-aa34-4a62-829c-424f49033516",
-        "nextCursor": "v2.Q5nYcmgm2TewunvFTFFV8aJDQnAo6wWbGG1UuA8jHzilJJaCksz-U_GkvVDQKUppcsuc93n3g4Ken0V3MZxiFu-658ybLLJ4QzDlX4zEbAMN7GKTnQDlH-4JIRbtow"
+        "requestId": "8f219ad9-b067-4288-bc4b-7d647213baad",
+        "nextCursor": "v2.zrs13iZoKwYWt1YETenWtZNpb17CsggeHEbqlmdbZczY_OXsxXuQHIRuVToiRA3yvBjaPMUZ2yF1dgEpno69qH6LkBoEQh81hvNg5oU80Fk9uGg_Q2hF38vQv4qomA"
       }
     }
   }
