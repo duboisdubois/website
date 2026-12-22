@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16629,
         "followingCount": 985,
-        "statusesCount": 31274,
-        "likeCount": 88803,
+        "statusesCount": 31277,
+        "likeCount": 88824,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "79eeb4cf-b495-489c-ad05-9e2cad92f407"
+        "requestId": "992b3d32-7b74-4fce-affb-085d47de7f27"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103514,
+          "viewCount": 103535,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,206 @@
           "retweetedPost": null
         },
         {
+          "id": "2135127963045933246",
+          "text": "RT @TVietor08: Spencer Pratt demanded a $1,000,000 fee to help senate republicans this past cycle. What a shocking development who could ha…",
+          "url": "https://x.com/UnrigLA/status/2135127963045933246",
+          "lang": "en",
+          "createdAt": "2026-12-21T21:39:09.000Z",
+          "conversationId": "2135127963045933246",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16629,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 88,
+          "replyCount": 0,
+          "viewCount": 32,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "TVietor08"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2135045927060836489",
+            "text": "Spencer Pratt demanded a $1,000,000 fee to help senate republicans this past cycle. What a shocking development who could have seen this coming?",
+            "url": "https://x.com/TVietor08/status/2135045927060836489",
+            "lang": "en",
+            "createdAt": "2026-12-21T16:13:10.000Z",
+            "conversationId": "2135045927060836489",
+            "inReplyToId": null,
+            "author": {
+              "id": "155784594",
+              "username": "TVietor08",
+              "name": "Tommy Vietor",
+              "verified": true,
+              "followersCount": 545185,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2031765839423414272/XS2cho-x_normal.jpg"
+            },
+            "likeCount": 1561,
+            "retweetCount": 88,
+            "replyCount": 28,
+            "viewCount": 84979,
+            "quoteCount": 6,
+            "bookmarkCount": 32,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2135121074316828684",
+          "text": "RT @ShawnHubler: NEW: A week into the tenure of Mayor Nithya Raman, Los Angeles's former mayor, Karen Bass, has joined California Dems incl…",
+          "url": "https://x.com/UnrigLA/status/2135121074316828684",
+          "lang": "en",
+          "createdAt": "2026-12-21T21:11:47.000Z",
+          "conversationId": "2135121074316828684",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16629,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 24,
+          "replyCount": 0,
+          "viewCount": 37,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "ShawnHubler"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2134900000316633488",
+            "text": "NEW: A week into the tenure of Mayor Nithya Raman, Los Angeles's former mayor, Karen Bass, has joined California Dems including Barbara Boxer and Antonio Villaraigosa at a high-powered political firm.  https://t.co/MYHcobF9fb",
+            "url": "https://x.com/ShawnHubler/status/2134900000316633488",
+            "lang": "en",
+            "createdAt": "2026-12-21T06:33:19.000Z",
+            "conversationId": "2134900000316633488",
+            "inReplyToId": null,
+            "author": {
+              "id": "2828876503",
+              "username": "ShawnHubler",
+              "name": "Shawn Hubler",
+              "verified": false,
+              "followersCount": 5476,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1269015556671193088/EBRu-la9_normal.jpg"
+            },
+            "likeCount": 137,
+            "retweetCount": 24,
+            "replyCount": 13,
+            "viewCount": 29235,
+            "quoteCount": 3,
+            "bookmarkCount": 54,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html?smid=tw-share"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2135102422062448924",
+          "text": "RT @FilmThePoliceLA: Bass won the White vote by *21 points*.\n\nBlaming her loss on racism related to the Palisades fire is nonsense. https:/…",
+          "url": "https://x.com/UnrigLA/status/2135102422062448924",
+          "lang": "en",
+          "createdAt": "2026-12-21T19:57:40.000Z",
+          "conversationId": "2135102422062448924",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16629,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 12,
+          "replyCount": 0,
+          "viewCount": 30,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "FilmThePoliceLA"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2135098226755928064",
+            "text": "Bass won the White vote by *21 points*.\n\nBlaming her loss on racism related to the Palisades fire is nonsense. https://t.co/3WGwGyQihQ https://t.co/wtfdpXp0aI",
+            "url": "https://x.com/FilmThePoliceLA/status/2135098226755928064",
+            "lang": "en",
+            "createdAt": "2026-12-21T19:41:00.000Z",
+            "conversationId": "2135098226755928064",
+            "inReplyToId": null,
+            "author": {
+              "id": "16858860",
+              "username": "FilmThePoliceLA",
+              "name": "Film The Police LA",
+              "verified": true,
+              "followersCount": 99526,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+            },
+            "likeCount": 89,
+            "retweetCount": 12,
+            "replyCount": 4,
+            "viewCount": 3117,
+            "quoteCount": 1,
+            "bookmarkCount": 12,
+            "media": [
+              {
+                "id": "2135097863462064129",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HaFkMdBaEAEcCx9.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.aasc.ucla.edu/resources/policyreports/2026LACityElection_Nov2026.pdf?utm_source=chatgpt.com#page=1"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2134885385146970193",
           "text": "RT @osamabishounen: thank god, i was so tired of the like count cluttering up all the 25,000-character claude essays in my feed",
           "url": "https://x.com/UnrigLA/status/2134885385146970193",
@@ -83,9 +283,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 239,
+          "retweetCount": 689,
           "replyCount": 0,
-          "viewCount": 23,
+          "viewCount": 55,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -111,15 +311,15 @@
               "username": "osamabishounen",
               "name": "that one wasian who lowkey gets all the white boys",
               "verified": false,
-              "followersCount": 17368,
+              "followersCount": 17371,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1180294449772945408/NTmVdfE5_normal.jpg"
             },
-            "likeCount": 5920,
-            "retweetCount": 239,
-            "replyCount": 10,
-            "viewCount": 70274,
+            "likeCount": 17926,
+            "retweetCount": 689,
+            "replyCount": 23,
+            "viewCount": 224611,
             "quoteCount": 0,
-            "bookmarkCount": 38,
+            "bookmarkCount": 118,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -145,12 +345,12 @@
             "followersCount": 16629,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 17,
-          "retweetCount": 2,
+          "likeCount": 21,
+          "retweetCount": 3,
           "replyCount": 1,
-          "viewCount": 1601,
+          "viewCount": 2162,
           "quoteCount": 0,
-          "bookmarkCount": 1,
+          "bookmarkCount": 2,
           "media": [],
           "entities": {
             "hashtags": [],
@@ -171,15 +371,15 @@
               "username": "FilmThePoliceLA",
               "name": "Film The Police LA",
               "verified": true,
-              "followersCount": 100114,
+              "followersCount": 99526,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
             },
-            "likeCount": 72,
-            "retweetCount": 12,
-            "replyCount": 12,
-            "viewCount": 5639,
-            "quoteCount": 4,
-            "bookmarkCount": 6,
+            "likeCount": 81,
+            "retweetCount": 13,
+            "replyCount": 13,
+            "viewCount": 8011,
+            "quoteCount": 5,
+            "bookmarkCount": 7,
             "media": [
               {
                 "id": "2134679328667705345",
@@ -248,9 +448,9 @@
             "likeCount": 432,
             "retweetCount": 3,
             "replyCount": 2,
-            "viewCount": 31798,
+            "viewCount": 31828,
             "quoteCount": 0,
-            "bookmarkCount": 50,
+            "bookmarkCount": 47,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -277,7 +477,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 2620,
+          "retweetCount": 2640,
           "replyCount": 0,
           "viewCount": 47,
           "quoteCount": 0,
@@ -305,15 +505,15 @@
               "username": "0ddette",
               "name": "detty",
               "verified": true,
-              "followersCount": 22451,
+              "followersCount": 22449,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2047634468484087808/dln1UC9-_normal.jpg"
             },
-            "likeCount": 50275,
-            "retweetCount": 2620,
+            "likeCount": 50473,
+            "retweetCount": 2640,
             "replyCount": 60,
-            "viewCount": 564246,
+            "viewCount": 570190,
             "quoteCount": 74,
-            "bookmarkCount": 1623,
+            "bookmarkCount": 1627,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -340,7 +540,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 137,
+          "retweetCount": 144,
           "replyCount": 0,
           "viewCount": 47,
           "quoteCount": 0,
@@ -368,15 +568,15 @@
               "username": "ProducerCities",
               "name": "Jim Russell",
               "verified": false,
-              "followersCount": 6608,
+              "followersCount": 6638,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1067079474666061824/noroumnS_normal.jpg"
             },
-            "likeCount": 1302,
-            "retweetCount": 137,
-            "replyCount": 15,
-            "viewCount": 143027,
-            "quoteCount": 36,
-            "bookmarkCount": 213,
+            "likeCount": 1414,
+            "retweetCount": 144,
+            "replyCount": 16,
+            "viewCount": 165913,
+            "quoteCount": 39,
+            "bookmarkCount": 238,
             "media": [
               {
                 "id": "2134326375699857408",
@@ -412,7 +612,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4618,
+          "retweetCount": 4640,
           "replyCount": 0,
           "viewCount": 50,
           "quoteCount": 0,
@@ -443,216 +643,16 @@
               "followersCount": 21295,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/514551921714409472/VuxiiNu0_normal.jpeg"
             },
-            "likeCount": 47812,
-            "retweetCount": 4618,
+            "likeCount": 48026,
+            "retweetCount": 4640,
             "replyCount": 188,
-            "viewCount": 977687,
+            "viewCount": 985874,
             "quoteCount": 75,
-            "bookmarkCount": 877,
+            "bookmarkCount": 881,
             "media": [],
             "entities": {
               "hashtags": [],
               "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2134060461721268366",
-          "text": "RT @hasanthehun: there's only one gender now",
-          "url": "https://x.com/UnrigLA/status/2134060461721268366",
-          "lang": "en",
-          "createdAt": "2026-12-18T22:57:17.000Z",
-          "conversationId": "2134060461721268366",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16629,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 4983,
-          "replyCount": 0,
-          "viewCount": 55,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "hasanthehun"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2134023540844462565",
-            "text": "there's only one gender now",
-            "url": "https://x.com/hasanthehun/status/2134023540844462565",
-            "lang": "en",
-            "createdAt": "2026-12-18T20:30:35.000Z",
-            "conversationId": "2134023540844462565",
-            "inReplyToId": null,
-            "author": {
-              "id": "326756275",
-              "username": "hasanthehun",
-              "name": "hasanabi",
-              "verified": true,
-              "followersCount": 1818345,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1915957431299100672/uIhGgd8B_normal.jpg"
-            },
-            "likeCount": 109499,
-            "retweetCount": 4983,
-            "replyCount": 418,
-            "viewCount": 1083462,
-            "quoteCount": 72,
-            "bookmarkCount": 2898,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2134050585712419139",
-          "text": "RT @kyledcheney: I know it was 192 years ago but in 2024, Democrats forced the sitting Democratic president to drop his reelection bid over…",
-          "url": "https://x.com/UnrigLA/status/2134050585712419139",
-          "lang": "en",
-          "createdAt": "2026-12-18T22:18:03.000Z",
-          "conversationId": "2134050585712419139",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16629,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 436,
-          "replyCount": 0,
-          "viewCount": 45,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "kyledcheney"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133769485693988865",
-            "text": "I know it was 192 years ago but in 2024, Democrats forced the sitting Democratic president to drop his reelection bid over concerns about his frailty",
-            "url": "https://x.com/kyledcheney/status/2133769485693988865",
-            "lang": "en",
-            "createdAt": "2026-12-18T03:41:03.000Z",
-            "conversationId": "2133769485693988865",
-            "inReplyToId": null,
-            "author": {
-              "id": "23578274",
-              "username": "kyledcheney",
-              "name": "Kyle Cheney",
-              "verified": true,
-              "followersCount": 328290,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1857862961831809024/1_VjJzLk_normal.jpg"
-            },
-            "likeCount": 7133,
-            "retweetCount": 436,
-            "replyCount": 44,
-            "viewCount": 167150,
-            "quoteCount": 3,
-            "bookmarkCount": 157,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2134039157538422808",
-          "text": "RT @fox_sheldon: Surveillance shows other angle of Tesla Cybercab encountered by @MiamiBeachPD while stopped at Ocean Dr Sunday. Days later…",
-          "url": "https://x.com/UnrigLA/status/2134039157538422808",
-          "lang": "en",
-          "createdAt": "2026-12-18T21:32:38.000Z",
-          "conversationId": "2134039157538422808",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16629,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 53,
-          "replyCount": 0,
-          "viewCount": 47,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "fox_sheldon",
-              "MiamiBeachPD"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2133911857660678200",
-            "text": "Surveillance shows other angle of Tesla Cybercab encountered by @MiamiBeachPD while stopped at Ocean Dr Sunday. Days later, another Cybercab drove onto pedestrian-only Beachwalk. @wsvn story: https://t.co/yJiecdSRIL",
-            "url": "https://x.com/fox_sheldon/status/2133911857660678200",
-            "lang": "en",
-            "createdAt": "2026-12-18T13:06:47.000Z",
-            "conversationId": "2133911857660678200",
-            "inReplyToId": null,
-            "author": {
-              "id": "263402927",
-              "username": "fox_sheldon",
-              "name": "Sheldon Fox-7 News",
-              "verified": true,
-              "followersCount": 11899,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/553196984400879616/oh0LN4Gs_normal.jpeg"
-            },
-            "likeCount": 213,
-            "retweetCount": 53,
-            "replyCount": 96,
-            "viewCount": 43522,
-            "quoteCount": 10,
-            "bookmarkCount": 56,
-            "media": [
-              {
-                "id": "2133911727007797248",
-                "type": "video",
-                "url": "https://video.twimg.com/amplify_video/2133911727007797248/vid/avc1/1180x680/sNFnr_w0ofBcjl_M.mp4?tag=29",
-                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2133911727007797248/img/i-nPm5PFup1KO92y.jpg"
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [
-                "MiamiBeachPD",
-                "wsvn"
-              ],
               "urls": []
             },
             "article": null
@@ -660,8 +660,8 @@
         }
       ],
       "meta": {
-        "requestId": "9b59d193-fa82-43bf-8b2c-c176c118aaba",
-        "nextCursor": "v2.by0Whf_sPI5yXU0Tf14fZG-2qYQfYjkhdHSxaPsEKPpvOsQaUwK5DZ5ZuE315-U1L8honriind_68ljkrnmMxiYsivyTtNFj3O0tk3JJwBdKkr2mvfQY6h-m6Lo9Rg"
+        "requestId": "4b11873f-6a94-4827-b77d-ebfba510216f",
+        "nextCursor": "v2.NA9kflS8gS2ItgRpJwYnu1a_tjoYrQmxtOtHFtOAYAjd9ZSh_Psjb8ZMXIPPCvLPT7d24j3-K3yDpBSxUEFDQrVW67f-_VSn8pQPdo7uJ6G2T9LTcV_nlgwArRVbFw"
       }
     }
   },
@@ -688,7 +688,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "3c91c22f-dfa6-47a4-9b10-12343e2eb64c"
+        "requestId": "e8acd3ca-6d81-4f4a-8c67-8de8b448e938"
       }
     },
     "posts": {
@@ -1041,7 +1041,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4708,
+              "followersCount": 4707,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1109,7 +1109,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213504,
+              "followersCount": 213483,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1170,8 +1170,8 @@
         }
       ],
       "meta": {
-        "requestId": "e094dd8d-3adb-43c0-bd6f-653f36cfc570",
-        "nextCursor": "v2.GgdMweYCCnE26ZvtdrgsVxzIxTh6JNZMrrRzHGnf7KiU5BYixOerlSQbyZN2CyqQrj-IoceLm1JrVAOdt_tkO1WABzytBkFPjM-Xz751jeVi9WrRA0eueRDWwbw1sw"
+        "requestId": "5a8f435f-c147-4c58-beaa-96be8b93ddd9",
+        "nextCursor": "v2.Dm3j27ZRehJJwYcPhyQIMqyJDROfdmoNSlCV7RZWamys3--xf7DtGvzbuc9qdElxvQl6eJrLwYxkhTitfMFlkiuXaKU67-pL5aHgLJAL4iet2wSeoFUyAotOjUd07Q"
       }
     }
   }
