@@ -12,9 +12,9 @@
         "location": "Los Angeles, CA",
         "verified": false,
         "followersCount": 16627,
-        "followingCount": 984,
-        "statusesCount": 31278,
-        "likeCount": 88833,
+        "followingCount": 985,
+        "statusesCount": 31280,
+        "likeCount": 88836,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2a005-dbb2-70ff-84b1-ddafe42b6d9e"
+        "requestId": "01a2a181-3ae8-7edf-91fa-d1fc8b89154b"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103558,
+          "viewCount": 103563,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,155 @@
           "retweetedPost": null
         },
         {
+          "id": "2135616635855851713",
+          "text": "RT @Karmir_Kovkas: https://t.co/gm7AejlIhO",
+          "url": "https://x.com/UnrigLA/status/2135616635855851713",
+          "lang": "zxx",
+          "createdAt": "2026-12-23T06:00:58.000Z",
+          "conversationId": "2135616635855851713",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16627,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 1669,
+          "replyCount": 0,
+          "viewCount": 22,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [
+            {
+              "id": "2135555376133345281",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HaMETMiakAEBSxA.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "Karmir_Kovkas"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2135555380747063478",
+            "text": "https://t.co/gm7AejlIhO",
+            "url": "https://x.com/Karmir_Kovkas/status/2135555380747063478",
+            "lang": "zxx",
+            "createdAt": "2026-12-23T01:57:34.000Z",
+            "conversationId": "2135555380747063478",
+            "inReplyToId": null,
+            "author": {
+              "id": "857085523998908416",
+              "username": "Karmir_Kovkas",
+              "name": "Shant|Շանթ 🇦🇲🏳️‍🌈",
+              "verified": false,
+              "followersCount": 3068,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1964546559867289600/bBqCZKN3_normal.jpg"
+            },
+            "likeCount": 10491,
+            "retweetCount": 1669,
+            "replyCount": 18,
+            "viewCount": 63749,
+            "quoteCount": 11,
+            "bookmarkCount": 638,
+            "media": [
+              {
+                "id": "2135555376133345281",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HaMETMiakAEBSxA.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2135612913096515857",
+          "text": "RT @FACoalition: VICTORY! A federal judge has ordered that the City of Los Angeles cannot enforce its word ban, writing the ban “clearly vi…",
+          "url": "https://x.com/UnrigLA/status/2135612913096515857",
+          "lang": "en",
+          "createdAt": "2026-12-23T05:46:10.000Z",
+          "conversationId": "2135612913096515857",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16627,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 4,
+          "replyCount": 0,
+          "viewCount": 26,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "FACoalition"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2135560276044828883",
+            "text": "VICTORY! A federal judge has ordered that the City of Los Angeles cannot enforce its word ban, writing the ban “clearly violate[s] the freedom of speech guaranteed by the First Amendment.” https://t.co/ni6xFJCgGZ https://t.co/pmBzKE96gc",
+            "url": "https://x.com/FACoalition/status/2135560276044828883",
+            "lang": "en",
+            "createdAt": "2026-12-23T02:17:01.000Z",
+            "conversationId": "2135560276044828883",
+            "inReplyToId": null,
+            "author": {
+              "id": "76721967",
+              "username": "FACoalition",
+              "name": "First Amendment Coalition (follow us on Bluesky)",
+              "verified": false,
+              "followersCount": 5407,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1763749197680148480/FW4le084_normal.png"
+            },
+            "likeCount": 8,
+            "retweetCount": 4,
+            "replyCount": 0,
+            "viewCount": 274,
+            "quoteCount": 0,
+            "bookmarkCount": 1,
+            "media": [
+              {
+                "id": "2135560274010599424",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HaMIwSjWcAA8WG5.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": [
+                "https://www.usatoday.com/story/news/nation/2026/12/22/judge-blocks-los-angeles-councils-slur-ban/93348451007/"
+              ]
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2135444857426723292",
           "text": "RT @sahrasulaiman: Whatever is happening behind the scenes, the current police commission public comment period has definitely been seeded…",
           "url": "https://x.com/UnrigLA/status/2135444857426723292",
@@ -85,7 +234,7 @@
           "likeCount": 0,
           "retweetCount": 1,
           "replyCount": 0,
-          "viewCount": 34,
+          "viewCount": 39,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -111,13 +260,13 @@
               "username": "sahrasulaiman",
               "name": "sahra",
               "verified": false,
-              "followersCount": 8495,
+              "followersCount": 8496,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2029031057904009216/78oGX95h_normal.jpg"
             },
-            "likeCount": 4,
+            "likeCount": 6,
             "retweetCount": 1,
             "replyCount": 0,
-            "viewCount": 342,
+            "viewCount": 416,
             "quoteCount": 0,
             "bookmarkCount": 0,
             "media": [],
@@ -146,9 +295,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 126,
+          "retweetCount": 127,
           "replyCount": 0,
-          "viewCount": 45,
+          "viewCount": 46,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -174,15 +323,15 @@
               "username": "TVietor08",
               "name": "Tommy Vietor",
               "verified": true,
-              "followersCount": 545176,
+              "followersCount": 545188,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2031765839423414272/XS2cho-x_normal.jpg"
             },
-            "likeCount": 2030,
-            "retweetCount": 126,
+            "likeCount": 2038,
+            "retweetCount": 127,
             "replyCount": 40,
-            "viewCount": 110714,
+            "viewCount": 111389,
             "quoteCount": 6,
-            "bookmarkCount": 37,
+            "bookmarkCount": 39,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -211,7 +360,7 @@
           "likeCount": 0,
           "retweetCount": 28,
           "replyCount": 0,
-          "viewCount": 48,
+          "viewCount": 49,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -243,7 +392,7 @@
             "likeCount": 150,
             "retweetCount": 28,
             "replyCount": 14,
-            "viewCount": 32005,
+            "viewCount": 32094,
             "quoteCount": 3,
             "bookmarkCount": 53,
             "media": [],
@@ -276,7 +425,7 @@
           "likeCount": 0,
           "retweetCount": 16,
           "replyCount": 0,
-          "viewCount": 41,
+          "viewCount": 42,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -302,13 +451,13 @@
               "username": "FilmThePoliceLA",
               "name": "Film The Police LA",
               "verified": true,
-              "followersCount": 98914,
+              "followersCount": 98912,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
             },
-            "likeCount": 137,
+            "likeCount": 138,
             "retweetCount": 16,
             "replyCount": 6,
-            "viewCount": 4504,
+            "viewCount": 4592,
             "quoteCount": 2,
             "bookmarkCount": 15,
             "media": [
@@ -348,7 +497,7 @@
           "likeCount": 0,
           "retweetCount": 708,
           "replyCount": 0,
-          "viewCount": 61,
+          "viewCount": 63,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -374,13 +523,13 @@
               "username": "osamabishounen",
               "name": "that one wasian who lowkey gets all the white boys",
               "verified": false,
-              "followersCount": 17370,
+              "followersCount": 17371,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1180294449772945408/NTmVdfE5_normal.jpg"
             },
-            "likeCount": 18322,
+            "likeCount": 18347,
             "retweetCount": 708,
             "replyCount": 23,
-            "viewCount": 232413,
+            "viewCount": 233094,
             "quoteCount": 1,
             "bookmarkCount": 124,
             "media": [],
@@ -411,7 +560,7 @@
           "likeCount": 21,
           "retweetCount": 3,
           "replyCount": 1,
-          "viewCount": 2287,
+          "viewCount": 2299,
           "quoteCount": 0,
           "bookmarkCount": 2,
           "media": [],
@@ -434,13 +583,13 @@
               "username": "FilmThePoliceLA",
               "name": "Film The Police LA",
               "verified": true,
-              "followersCount": 98914,
+              "followersCount": 98912,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
             },
             "likeCount": 83,
             "retweetCount": 13,
             "replyCount": 13,
-            "viewCount": 10958,
+            "viewCount": 11151,
             "quoteCount": 5,
             "bookmarkCount": 8,
             "media": [
@@ -479,7 +628,7 @@
           "likeCount": 0,
           "retweetCount": 3,
           "replyCount": 0,
-          "viewCount": 56,
+          "viewCount": 57,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -508,10 +657,10 @@
               "followersCount": 379,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1899657187930128384/oVoGKWhx_normal.jpg"
             },
-            "likeCount": 433,
+            "likeCount": 432,
             "retweetCount": 3,
             "replyCount": 2,
-            "viewCount": 31837,
+            "viewCount": 31839,
             "quoteCount": 0,
             "bookmarkCount": 46,
             "media": [],
@@ -522,146 +671,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2134391010398769659",
-          "text": "RT @0ddette: I’m sure Kylie knows nothing about powerful matriarchies who use men for breeding and with great acumen manipulate the levers…",
-          "url": "https://x.com/UnrigLA/status/2134391010398769659",
-          "lang": "en",
-          "createdAt": "2026-12-19T20:50:46.000Z",
-          "conversationId": "2134391010398769659",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16627,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 2644,
-          "replyCount": 0,
-          "viewCount": 47,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "0ddette"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2134336692253241425",
-            "text": "I’m sure Kylie knows nothing about powerful matriarchies who use men for breeding and with great acumen manipulate the levers of power and industry to rule over an empire.",
-            "url": "https://x.com/0ddette/status/2134336692253241425",
-            "lang": "en",
-            "createdAt": "2026-12-19T17:14:56.000Z",
-            "conversationId": "2134336692253241425",
-            "inReplyToId": null,
-            "author": {
-              "id": "2761481534",
-              "username": "0ddette",
-              "name": "detty",
-              "verified": true,
-              "followersCount": 22450,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2047634468484087808/dln1UC9-_normal.jpg"
-            },
-            "likeCount": 50478,
-            "retweetCount": 2644,
-            "replyCount": 61,
-            "viewCount": 571806,
-            "quoteCount": 74,
-            "bookmarkCount": 1627,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2134375074635645013",
-          "text": "RT @ProducerCities: “I have been doing some calculations &amp; it appears that the US center of population shifted back eastward for the 1st ti…",
-          "url": "https://x.com/UnrigLA/status/2134375074635645013",
-          "lang": "en",
-          "createdAt": "2026-12-19T19:47:27.000Z",
-          "conversationId": "2134375074635645013",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16627,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 145,
-          "replyCount": 0,
-          "viewCount": 47,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "ProducerCities"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2134326617828651064",
-            "text": "“I have been doing some calculations &amp; it appears that the US center of population shifted back eastward for the 1st time since the country’s founding after 2020 as a result of so many people moving out of the West &amp; increased migration to the South” https://t.co/LrlYHXe7ru https://t.co/0qnT01TCHF",
-            "url": "https://x.com/ProducerCities/status/2134326617828651064",
-            "lang": "en",
-            "createdAt": "2026-12-19T16:34:54.000Z",
-            "conversationId": "2134326617828651064",
-            "inReplyToId": null,
-            "author": {
-              "id": "1067076966380171265",
-              "username": "ProducerCities",
-              "name": "Jim Russell",
-              "verified": false,
-              "followersCount": 6749,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1067079474666061824/noroumnS_normal.jpg"
-            },
-            "likeCount": 1420,
-            "retweetCount": 145,
-            "replyCount": 16,
-            "viewCount": 167013,
-            "quoteCount": 39,
-            "bookmarkCount": 239,
-            "media": [
-              {
-                "id": "2134326375699857408",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZ6mh9JWQAAbZvd.png?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://cardinalnews.org/2026/12/18/census-bureau-virginia-now-sees-its-slowest-population-growth-since-the-depression-two-factors-explain-this/"
-              ]
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "01a2a005-db86-7a73-a32f-9c399e04fd2b",
-        "nextCursor": "v2.BTgnV0CAIEUl4XLcJdnFrAARyjjiCp9eZZJID3F4C25f8wN1NhNJPqeIc8HQSicwHTcvlTfnG7u0ov7rfKrvd-hNT52ywKM_-q7EUKtQebLUbi6_KjlIWCcdGM0YBQ"
+        "requestId": "01a2a181-3aea-7365-b066-ce09380accd3",
+        "nextCursor": "v2.4BG5r0yrvVli0OfOQA0PfKNGqiOgTOBeEDPk97gacGHO4DSy0aYgyIUnt2LNh29wzeQOeD0QaIPU2IkpP8g5p6bSUZavhy6JJAzdYlU8fZs8UiJudnx3FiRq9qFIIA"
       }
     }
   },
@@ -688,7 +702,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2a005-f4e6-7d12-92bd-9cdb91710c05"
+        "requestId": "01a2a181-5c39-7316-91e2-46f00f072da4"
       }
     },
     "posts": {
@@ -753,7 +767,7 @@
           "likeCount": 9,
           "retweetCount": 9,
           "replyCount": 0,
-          "viewCount": 2918,
+          "viewCount": 2919,
           "quoteCount": 0,
           "bookmarkCount": 1,
           "media": [
@@ -794,7 +808,7 @@
           "likeCount": 17,
           "retweetCount": 5,
           "replyCount": 1,
-          "viewCount": 2861,
+          "viewCount": 2863,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -1041,7 +1055,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4709,
+              "followersCount": 4713,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1109,7 +1123,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213485,
+              "followersCount": 213487,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1170,8 +1184,8 @@
         }
       ],
       "meta": {
-        "requestId": "01a2a005-f4e8-7d70-b28e-5913ad32acaa",
-        "nextCursor": "v2.bM3X1gj5i5gIcu9iEpiGx1gTg_bebeR6Kthus7BcDtOLdmKEjB-xeKcJovDYdZpPq64zZhgRd1UZHgUCnov28N9pK4a4F70dYdcvPP3RaD51Eas4VCyteX4Kg3M_hA"
+        "requestId": "01a2a181-59d6-7c41-8ce5-d4d36575dc05",
+        "nextCursor": "v2.egFj-XWMBQs98uIhMSajhRFiJRe1-d_r8MDY8bupZV7D72JGYvU8Y4nnSX79VYSesMX4XDlP-fRxjav_4lkui64JqNX5Mp56x4xTTF-qVdj4l6OpYlisMMA7RBW9Uw"
       }
     }
   }
