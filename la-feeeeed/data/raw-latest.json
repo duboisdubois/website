@@ -11,10 +11,10 @@
         "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1022564507971801088/1611270110",
         "location": "Los Angeles, CA",
         "verified": false,
-        "followersCount": 16630,
+        "followersCount": 16628,
         "followingCount": 985,
-        "statusesCount": 31296,
-        "likeCount": 88855,
+        "statusesCount": 31298,
+        "likeCount": 88877,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2aa47-31f5-75e3-ae09-6dd3b76e8a21"
+        "requestId": "01a2abd0-6eaa-74e9-b894-797dbe15664e"
       }
     },
     "posts": {
@@ -40,13 +40,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103630,
+          "viewCount": 103642,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,76 @@
           "retweetedPost": null
         },
         {
+          "id": "2136239925569945764",
+          "text": "RT @FilmThePoliceLA: LAPD Ruben Lopez steals the guy’s phone, smashes it, then pushed the guy when he attempted to retrieve his smashed pho…",
+          "url": "https://x.com/UnrigLA/status/2136239925569945764",
+          "lang": "en",
+          "createdAt": "2026-12-24T23:17:42.000Z",
+          "conversationId": "2136239925569945764",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16628,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 300,
+          "replyCount": 0,
+          "viewCount": 35,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "FilmThePoliceLA"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2136195844286427317",
+            "text": "LAPD Ruben Lopez steals the guy’s phone, smashes it, then pushed the guy when he attempted to retrieve his smashed phone. \n\nLAPD does this because they know they’ll never be held accountable. https://t.co/mPHMU8zd1e",
+            "url": "https://x.com/FilmThePoliceLA/status/2136195844286427317",
+            "lang": "en",
+            "createdAt": "2026-12-24T20:22:32.000Z",
+            "conversationId": "2136195844286427317",
+            "inReplyToId": null,
+            "author": {
+              "id": "16858860",
+              "username": "FilmThePoliceLA",
+              "name": "Film The Police LA",
+              "verified": true,
+              "followersCount": 98450,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
+            },
+            "likeCount": 960,
+            "retweetCount": 300,
+            "replyCount": 47,
+            "viewCount": 22526,
+            "quoteCount": 7,
+            "bookmarkCount": 39,
+            "media": [
+              {
+                "id": "2136195830164164608",
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2136195830164164608/vid/avc1/360x640/sh-bTHVfWR9m-bU6.mp4?tag=29",
+                "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2136195830164164608/img/iaazjiKHcwpSCFMY.jpg"
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2136172235140509722",
           "text": "Unfortunately this is gonna bump up CM Lee's favorability rating by 10+ pts. https://t.co/34eutRxxrR",
           "url": "https://x.com/UnrigLA/status/2136172235140509722",
@@ -79,13 +149,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 7,
           "retweetCount": 0,
-          "replyCount": 2,
-          "viewCount": 894,
+          "replyCount": 3,
+          "viewCount": 1239,
           "quoteCount": 0,
           "bookmarkCount": 1,
           "media": [
@@ -118,13 +188,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 4,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 206,
+          "viewCount": 248,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -157,13 +227,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 115,
+          "likeCount": 116,
           "retweetCount": 15,
           "replyCount": 6,
-          "viewCount": 5274,
+          "viewCount": 5520,
           "quoteCount": 5,
           "bookmarkCount": 4,
           "media": [
@@ -198,8 +268,8 @@
             },
             "likeCount": 163,
             "retweetCount": 14,
-            "replyCount": 39,
-            "viewCount": 32896,
+            "replyCount": 40,
+            "viewCount": 33347,
             "quoteCount": 15,
             "bookmarkCount": 30,
             "media": [
@@ -232,13 +302,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 20,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 598,
+          "viewCount": 614,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -266,13 +336,13 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 15,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 450,
+          "viewCount": 458,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -298,11 +368,11 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4514,
+          "retweetCount": 4520,
           "replyCount": 0,
           "viewCount": 54,
           "quoteCount": 0,
@@ -340,12 +410,12 @@
               "followersCount": 3081,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1964546559867289600/bBqCZKN3_normal.jpg"
             },
-            "likeCount": 27471,
-            "retweetCount": 4514,
+            "likeCount": 27497,
+            "retweetCount": 4520,
             "replyCount": 40,
-            "viewCount": 197638,
-            "quoteCount": 46,
-            "bookmarkCount": 1758,
+            "viewCount": 198873,
+            "quoteCount": 47,
+            "bookmarkCount": 1756,
             "media": [
               {
                 "id": "2135555376133345281",
@@ -375,7 +445,7 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
@@ -413,7 +483,7 @@
             "likeCount": 12,
             "retweetCount": 5,
             "replyCount": 1,
-            "viewCount": 585,
+            "viewCount": 591,
             "quoteCount": 0,
             "bookmarkCount": 2,
             "media": [
@@ -447,7 +517,7 @@
             "username": "UnrigLA",
             "name": "Unrig LA",
             "verified": false,
-            "followersCount": 16630,
+            "followersCount": 16628,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
@@ -485,72 +555,9 @@
             "likeCount": 6,
             "retweetCount": 1,
             "replyCount": 0,
-            "viewCount": 480,
+            "viewCount": 481,
             "quoteCount": 0,
             "bookmarkCount": 0,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2135127963045933246",
-          "text": "RT @TVietor08: Spencer Pratt demanded a $1,000,000 fee to help senate republicans this past cycle. What a shocking development who could ha…",
-          "url": "https://x.com/UnrigLA/status/2135127963045933246",
-          "lang": "en",
-          "createdAt": "2026-12-21T21:39:09.000Z",
-          "conversationId": "2135127963045933246",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16630,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 127,
-          "replyCount": 0,
-          "viewCount": 48,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "TVietor08"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2135045927060836489",
-            "text": "Spencer Pratt demanded a $1,000,000 fee to help senate republicans this past cycle. What a shocking development who could have seen this coming?",
-            "url": "https://x.com/TVietor08/status/2135045927060836489",
-            "lang": "en",
-            "createdAt": "2026-12-21T16:13:10.000Z",
-            "conversationId": "2135045927060836489",
-            "inReplyToId": null,
-            "author": {
-              "id": "155784594",
-              "username": "TVietor08",
-              "name": "Tommy Vietor",
-              "verified": true,
-              "followersCount": 545191,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2031765839423414272/XS2cho-x_normal.jpg"
-            },
-            "likeCount": 2042,
-            "retweetCount": 127,
-            "replyCount": 40,
-            "viewCount": 112267,
-            "quoteCount": 6,
-            "bookmarkCount": 39,
             "media": [],
             "entities": {
               "hashtags": [],
@@ -562,8 +569,8 @@
         }
       ],
       "meta": {
-        "requestId": "01a2aa47-31e3-783a-86ce-23527e82588b",
-        "nextCursor": "v2.VQQw-hor3I2Ow2tag9VR7eodvQaIdkTJ5n7Nm5WcEGq49OdmlY1rrp1gD1tGt5Va24Ca5o_5Kwaj_QiHmEMFrVQgp-TRURr8RBMS811NGzlTuTVkfebOIayk61Zlbw"
+        "requestId": "01a2abd0-6ea6-7bd1-a77e-e684844d38e7",
+        "nextCursor": "v2.oN6ovhoKTddaEua-2Larc1i43XSASxMrSBc5ZHjj-VH4O6t-byKyEuxYd_7EvwPaVcYwe2FpCnvgnP9vsbi5BT3Kpr78i7xtHYzOg1iWVIPKk48RmRt5Q4ZQcq5aJQ"
       }
     }
   },
@@ -590,7 +597,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2aa47-39c2-7994-8e05-c41a9a5fe05b"
+        "requestId": "01a2abd0-7c04-704a-b264-67e95241920f"
       }
     },
     "posts": {
@@ -614,7 +621,7 @@
           "likeCount": 10,
           "retweetCount": 7,
           "replyCount": 2,
-          "viewCount": 5077,
+          "viewCount": 5078,
           "quoteCount": 1,
           "bookmarkCount": 3,
           "media": [
@@ -1011,7 +1018,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213459,
+              "followersCount": 213449,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1072,8 +1079,8 @@
         }
       ],
       "meta": {
-        "requestId": "01a2aa47-3940-7aed-86e1-0796c522f884",
-        "nextCursor": "v2.DXaoqhjY8pBHajigcUgmE8VXSIv6wTPSj2HFChsAawArknaQGaMf4Rc97iWooX-eXUWOepa-VCKV-pKdz4TjQtRjJu-lwwWZJWYr_eLPWdeginPbMZj0uxnUPFlSMA"
+        "requestId": "01a2abd0-7c12-7700-9880-69aa12e5971e",
+        "nextCursor": "v2.xdLJFW9t3PJm907r8z5Xr-yBN214KHZGjd9j29sG5GxyLleyKVT11FlnZPB_O8o7dbjf0RU4qP4aJPg85LnHSHZ2JcZOEKH3juAjBrjAMewQyIdOGlTM2NuaMVy_Bg"
       }
     }
   }
