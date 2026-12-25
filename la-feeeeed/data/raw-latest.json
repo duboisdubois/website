@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16630,
         "followingCount": 985,
-        "statusesCount": 31298,
-        "likeCount": 88883,
+        "statusesCount": 31300,
+        "likeCount": 88890,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2ad7a-c88f-7d87-bcde-2f8df8cb9387"
+        "requestId": "01a2af6d-8905-7f6d-9dad-d0bec12a6a6f"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 381,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103653,
+          "viewCount": 103659,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -67,6 +67,146 @@
           "retweetedPost": null
         },
         {
+          "id": "2136594869116342521",
+          "text": "RT @ggwen6936: Chicago freaked up wtf https://t.co/nJzvwSHKqi",
+          "url": "https://x.com/UnrigLA/status/2136594869116342521",
+          "lang": "en",
+          "createdAt": "2026-12-25T22:48:07.000Z",
+          "conversationId": "2136594869116342521",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16630,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 383,
+          "replyCount": 0,
+          "viewCount": 18,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [
+            {
+              "id": "2136212310515437568",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HaVZxz0W0AAYeDB.jpg?name=orig",
+              "previewImageUrl": null
+            }
+          ],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "ggwen6936"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2136212315884159479",
+            "text": "Chicago freaked up wtf https://t.co/nJzvwSHKqi",
+            "url": "https://x.com/ggwen6936/status/2136212315884159479",
+            "lang": "en",
+            "createdAt": "2026-12-24T21:27:59.000Z",
+            "conversationId": "2136212315884159479",
+            "inReplyToId": null,
+            "author": {
+              "id": "824409341713383424",
+              "username": "ggwen6936",
+              "name": "gwen",
+              "verified": false,
+              "followersCount": 769,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2038833583264043008/Z8pNGcCn_normal.jpg"
+            },
+            "likeCount": 7193,
+            "retweetCount": 383,
+            "replyCount": 20,
+            "viewCount": 63185,
+            "quoteCount": 40,
+            "bookmarkCount": 195,
+            "media": [
+              {
+                "id": "2136212310515437568",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HaVZxz0W0AAYeDB.jpg?name=orig",
+                "previewImageUrl": null
+              }
+            ],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2136584947934863530",
+          "text": "RT @sahrasulaiman: There was some question in L.A. about whether Metro's hardened fare gates might inadvertently trap people in stations w/…",
+          "url": "https://x.com/UnrigLA/status/2136584947934863530",
+          "lang": "en",
+          "createdAt": "2026-12-25T22:08:42.000Z",
+          "conversationId": "2136584947934863530",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16630,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 6,
+          "replyCount": 0,
+          "viewCount": 29,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "sahrasulaiman"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2136548334622085510",
+            "text": "There was some question in L.A. about whether Metro's hardened fare gates might inadvertently trap people in stations w/ ICE. I don't know if we anticipated ICE being the fare dodgers &amp; having to push themselves though the gates like bulky sofas, but I'm here for that function.",
+            "url": "https://x.com/sahrasulaiman/status/2136548334622085510",
+            "lang": "en",
+            "createdAt": "2026-12-25T19:43:12.000Z",
+            "conversationId": "2136548334622085510",
+            "inReplyToId": null,
+            "author": {
+              "id": "2408381136",
+              "username": "sahrasulaiman",
+              "name": "sahra",
+              "verified": false,
+              "followersCount": 8496,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/2029031057904009216/78oGX95h_normal.jpg"
+            },
+            "likeCount": 47,
+            "retweetCount": 6,
+            "replyCount": 1,
+            "viewCount": 1519,
+            "quoteCount": 0,
+            "bookmarkCount": 1,
+            "media": [],
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2136239925569945764",
           "text": "RT @FilmThePoliceLA: LAPD Ruben Lopez steals the guy’s phone, smashes it, then pushed the guy when he attempted to retrieve his smashed pho…",
           "url": "https://x.com/UnrigLA/status/2136239925569945764",
@@ -83,9 +223,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 378,
+          "retweetCount": 468,
           "replyCount": 0,
-          "viewCount": 37,
+          "viewCount": 38,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -111,15 +251,15 @@
               "username": "FilmThePoliceLA",
               "name": "Film The Police LA",
               "verified": true,
-              "followersCount": 98559,
+              "followersCount": 98714,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1350144666277040131/8dyEZCIy_normal.jpg"
             },
-            "likeCount": 1181,
-            "retweetCount": 378,
-            "replyCount": 57,
-            "viewCount": 28011,
-            "quoteCount": 11,
-            "bookmarkCount": 58,
+            "likeCount": 1440,
+            "retweetCount": 468,
+            "replyCount": 65,
+            "viewCount": 34227,
+            "quoteCount": 14,
+            "bookmarkCount": 78,
             "media": [
               {
                 "id": "2136195830164164608",
@@ -152,10 +292,10 @@
             "followersCount": 16630,
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
-          "likeCount": 7,
+          "likeCount": 8,
           "retweetCount": 0,
           "replyCount": 3,
-          "viewCount": 1370,
+          "viewCount": 1485,
           "quoteCount": 0,
           "bookmarkCount": 1,
           "media": [
@@ -194,7 +334,7 @@
           "likeCount": 4,
           "retweetCount": 0,
           "replyCount": 0,
-          "viewCount": 263,
+          "viewCount": 276,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [
@@ -233,7 +373,7 @@
           "likeCount": 116,
           "retweetCount": 15,
           "replyCount": 6,
-          "viewCount": 5586,
+          "viewCount": 5669,
           "quoteCount": 5,
           "bookmarkCount": 4,
           "media": [
@@ -269,7 +409,7 @@
             "likeCount": 163,
             "retweetCount": 14,
             "replyCount": 40,
-            "viewCount": 33507,
+            "viewCount": 33694,
             "quoteCount": 15,
             "bookmarkCount": 30,
             "media": [
@@ -308,7 +448,7 @@
           "likeCount": 20,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 620,
+          "viewCount": 630,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -342,7 +482,7 @@
           "likeCount": 15,
           "retweetCount": 0,
           "replyCount": 1,
-          "viewCount": 462,
+          "viewCount": 470,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -372,7 +512,7 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 4521,
+          "retweetCount": 4519,
           "replyCount": 0,
           "viewCount": 54,
           "quoteCount": 0,
@@ -407,15 +547,15 @@
               "username": "Karmir_Kovkas",
               "name": "Shant|Շանթ 🇦🇲🏳️‍🌈",
               "verified": false,
-              "followersCount": 3081,
+              "followersCount": 3083,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1964546559867289600/bBqCZKN3_normal.jpg"
             },
-            "likeCount": 27508,
-            "retweetCount": 4521,
+            "likeCount": 27517,
+            "retweetCount": 4519,
             "replyCount": 40,
-            "viewCount": 199617,
+            "viewCount": 201103,
             "quoteCount": 47,
-            "bookmarkCount": 1753,
+            "bookmarkCount": 1754,
             "media": [
               {
                 "id": "2135555376133345281",
@@ -431,146 +571,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2135612913096515857",
-          "text": "RT @FACoalition: VICTORY! A federal judge has ordered that the City of Los Angeles cannot enforce its word ban, writing the ban “clearly vi…",
-          "url": "https://x.com/UnrigLA/status/2135612913096515857",
-          "lang": "en",
-          "createdAt": "2026-12-23T05:46:10.000Z",
-          "conversationId": "2135612913096515857",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16630,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 5,
-          "replyCount": 0,
-          "viewCount": 53,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "FACoalition"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2135560276044828883",
-            "text": "VICTORY! A federal judge has ordered that the City of Los Angeles cannot enforce its word ban, writing the ban “clearly violate[s] the freedom of speech guaranteed by the First Amendment.” https://t.co/ni6xFJCgGZ https://t.co/pmBzKE96gc",
-            "url": "https://x.com/FACoalition/status/2135560276044828883",
-            "lang": "en",
-            "createdAt": "2026-12-23T02:17:01.000Z",
-            "conversationId": "2135560276044828883",
-            "inReplyToId": null,
-            "author": {
-              "id": "76721967",
-              "username": "FACoalition",
-              "name": "First Amendment Coalition (follow us on Bluesky)",
-              "verified": false,
-              "followersCount": 5408,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1763749197680148480/FW4le084_normal.png"
-            },
-            "likeCount": 12,
-            "retweetCount": 5,
-            "replyCount": 1,
-            "viewCount": 593,
-            "quoteCount": 0,
-            "bookmarkCount": 2,
-            "media": [
-              {
-                "id": "2135560274010599424",
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HaMIwSjWcAA8WG5.jpg?name=orig",
-                "previewImageUrl": null
-              }
-            ],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "https://www.usatoday.com/story/news/nation/2026/12/22/judge-blocks-los-angeles-councils-slur-ban/93348451007/"
-              ]
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2135444857426723292",
-          "text": "RT @sahrasulaiman: Whatever is happening behind the scenes, the current police commission public comment period has definitely been seeded…",
-          "url": "https://x.com/UnrigLA/status/2135444857426723292",
-          "lang": "en",
-          "createdAt": "2026-12-22T18:38:23.000Z",
-          "conversationId": "2135444857426723292",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16630,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 1,
-          "replyCount": 0,
-          "viewCount": 44,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "sahrasulaiman"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2135442111613067458",
-            "text": "Whatever is happening behind the scenes, the current police commission public comment period has definitely been seeded with people falling over themselves to fawn over McDonnell like he's the second coming.",
-            "url": "https://x.com/sahrasulaiman/status/2135442111613067458",
-            "lang": "en",
-            "createdAt": "2026-12-22T18:27:28.000Z",
-            "conversationId": "2135442111613067458",
-            "inReplyToId": null,
-            "author": {
-              "id": "2408381136",
-              "username": "sahrasulaiman",
-              "name": "sahra",
-              "verified": false,
-              "followersCount": 8495,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/2029031057904009216/78oGX95h_normal.jpg"
-            },
-            "likeCount": 6,
-            "retweetCount": 1,
-            "replyCount": 0,
-            "viewCount": 484,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [],
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "01a2ad7a-c886-70a3-b8f5-5e619dabe4fb",
-        "nextCursor": "v2.zh5d2f6E_LgG1trlNPLEax1MZwDqeJSgVyEaYl6g9kg7wWgloZ43lQNeRIrbAvzhs8LJfX81UaKj-IwBzdzH9btbUtMvclQWey6X8T2UVHYE_so27DZpjWV864CWMg"
+        "requestId": "01a2af6d-8903-7e6d-a5ce-4f43eaf8b9d0",
+        "nextCursor": "v2.2yjaU2kGRtaNRta4M6y0q1eFpVDrWMT-1viCpFX_GvE-JN_PVhQVOvz8uwrg6H23dQWE-eFGLMyN6cgQgn0maTYxSdJVJZijA1YHJOdt10uLiK-8nN-w5B8hsa_KwQ"
       }
     }
   },
@@ -597,7 +602,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2ad7a-cf88-74f5-a412-682e5c7333f5"
+        "requestId": "01a2af6d-92f2-7b70-b4d1-3e94fbe7f021"
       }
     },
     "posts": {
@@ -950,7 +955,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4725,
+              "followersCount": 4727,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1018,7 +1023,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213440,
+              "followersCount": 213436,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1079,8 +1084,8 @@
         }
       ],
       "meta": {
-        "requestId": "01a2ad7a-cf80-714b-bc19-7aca7047f0fb",
-        "nextCursor": "v2.f7VJLyPjzmrXr_IJsGH5-iXx1zE7IGp2cQfbP9La7yIsFu_TTkQKMZQsCMvXctxpkXx163EQfQlLF2NoNqhZOX4pJKbpyNwBVmmskXRiHa5CIpyHb3GsuhdHZbD-gg"
+        "requestId": "01a2af6d-92f4-72d5-b51a-9f847f615f61",
+        "nextCursor": "v2.W5TnmiOFihIFq8DudmG3X8r3BMJFVB0AJaDkOuQ0-4XXNksPneKi1uYVXoqV_QJbnDWf3AksqSs8dReVxggaVmLnp2Aegg3SkCPgxMWHo3wormtMiTgY5APPANVumA"
       }
     }
   }
