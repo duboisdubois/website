@@ -13,8 +13,8 @@
         "verified": false,
         "followersCount": 16631,
         "followingCount": 984,
-        "statusesCount": 31315,
-        "likeCount": 89074,
+        "statusesCount": 31317,
+        "likeCount": 89081,
         "createdAt": "2018-07-26T19:29:11.000Z",
         "pinnedPostIds": [
           "1938684970152927421"
@@ -22,7 +22,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2c951-f8e2-7f5a-aca9-0a2936757f8b"
+        "requestId": "01a2cac9-ef61-79f5-b07f-a79eb39fa452"
       }
     },
     "posts": {
@@ -46,7 +46,7 @@
           "likeCount": 380,
           "retweetCount": 66,
           "replyCount": 25,
-          "viewCount": 103811,
+          "viewCount": 103815,
           "quoteCount": 9,
           "bookmarkCount": 24,
           "media": [
@@ -70,6 +70,157 @@
           "retweetedPost": null
         },
         {
+          "id": "2138492362032869645",
+          "text": "RT @alex_kirshner: Nithya Raman is famously the mayor of Pasadena and also famously in control of the weather",
+          "url": "https://x.com/UnrigLA/status/2138492362032869645",
+          "lang": "en",
+          "createdAt": "2026-12-31T04:28:05.000Z",
+          "conversationId": "2138492362032869645",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16631,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 96,
+          "replyCount": 0,
+          "viewCount": 39,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [],
+          "poll": null,
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "alex_kirshner"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2138458180925690264",
+            "text": "Nithya Raman is famously the mayor of Pasadena and also famously in control of the weather",
+            "url": "https://x.com/alex_kirshner/status/2138458180925690264",
+            "lang": "en",
+            "createdAt": "2026-12-31T02:12:15.000Z",
+            "conversationId": "2138458180925690264",
+            "inReplyToId": null,
+            "author": {
+              "id": "886019726",
+              "username": "alex_kirshner",
+              "name": "Alex Kirshner",
+              "verified": false,
+              "followersCount": 33664,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1765497332848582656/rcC7nlnm_normal.jpg"
+            },
+            "likeCount": 1946,
+            "retweetCount": 96,
+            "replyCount": 10,
+            "viewCount": 42060,
+            "quoteCount": 2,
+            "bookmarkCount": 27,
+            "media": [],
+            "poll": null,
+            "entities": {
+              "hashtags": [],
+              "mentions": [],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
+          "id": "2138438168114569436",
+          "text": "RT @ayogist: the tesla driver survived this idiotic decision to beat the @metrolaalerts train 😡 https://t.co/ylji8PnRM3",
+          "url": "https://x.com/UnrigLA/status/2138438168114569436",
+          "lang": "en",
+          "createdAt": "2026-12-31T00:52:44.000Z",
+          "conversationId": "2138438168114569436",
+          "inReplyToId": null,
+          "author": {
+            "id": "1022564507971801088",
+            "username": "UnrigLA",
+            "name": "Unrig LA",
+            "verified": false,
+            "followersCount": 16631,
+            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
+          },
+          "likeCount": 0,
+          "retweetCount": 5,
+          "replyCount": 0,
+          "viewCount": 50,
+          "quoteCount": 0,
+          "bookmarkCount": 0,
+          "media": [
+            {
+              "id": "2138428694876295168",
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/Ha05kW-akAA2pTf.jpg?name=orig",
+              "previewImageUrl": null,
+              "durationMs": null,
+              "streamUrl": null
+            }
+          ],
+          "poll": null,
+          "entities": {
+            "hashtags": [],
+            "mentions": [
+              "ayogist",
+              "metrolaalerts"
+            ],
+            "urls": []
+          },
+          "article": null,
+          "quotedPost": null,
+          "retweetedPost": {
+            "id": "2138428709438910885",
+            "text": "the tesla driver survived this idiotic decision to beat the @metrolaalerts train 😡 https://t.co/ylji8PnRM3",
+            "url": "https://x.com/ayogist/status/2138428709438910885",
+            "lang": "en",
+            "createdAt": "2026-12-31T00:15:09.000Z",
+            "conversationId": "2138428709438910885",
+            "inReplyToId": null,
+            "author": {
+              "id": "25176517",
+              "username": "ayogist",
+              "name": "joni",
+              "verified": false,
+              "followersCount": 5489,
+              "profileImageUrl": "https://pbs.twimg.com/profile_images/1289048653/ayogist_square_normal.jpg"
+            },
+            "likeCount": 9,
+            "retweetCount": 5,
+            "replyCount": 1,
+            "viewCount": 530,
+            "quoteCount": 1,
+            "bookmarkCount": 1,
+            "media": [
+              {
+                "id": "2138428694876295168",
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/Ha05kW-akAA2pTf.jpg?name=orig",
+                "previewImageUrl": null,
+                "durationMs": null,
+                "streamUrl": null
+              }
+            ],
+            "poll": null,
+            "entities": {
+              "hashtags": [],
+              "mentions": [
+                "metrolaalerts"
+              ],
+              "urls": []
+            },
+            "article": null
+          }
+        },
+        {
           "id": "2138381324063068285",
           "text": "RT @TylerKatzen: This move is likely to disappoint consumer advocates, who viewed Chopra as a progressive champion uniquely suited to chall…",
           "url": "https://x.com/UnrigLA/status/2138381324063068285",
@@ -88,7 +239,7 @@
           "likeCount": 0,
           "retweetCount": 7,
           "replyCount": 0,
-          "viewCount": 39,
+          "viewCount": 47,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -115,15 +266,15 @@
               "username": "TylerKatzen",
               "name": "Tyler Katzenberger",
               "verified": true,
-              "followersCount": 3681,
+              "followersCount": 3698,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1982649054384271360/8PmiIGl6_normal.jpg"
             },
-            "likeCount": 20,
+            "likeCount": 38,
             "retweetCount": 7,
-            "replyCount": 1,
-            "viewCount": 1563,
+            "replyCount": 2,
+            "viewCount": 2101,
             "quoteCount": 0,
-            "bookmarkCount": 0,
+            "bookmarkCount": 1,
             "media": [],
             "poll": null,
             "entities": {
@@ -151,9 +302,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 350,
+          "retweetCount": 355,
           "replyCount": 0,
-          "viewCount": 53,
+          "viewCount": 56,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -180,15 +331,15 @@
               "username": "WMATASoldier",
               "name": "reconstructionist_atheart",
               "verified": false,
-              "followersCount": 1418,
+              "followersCount": 1419,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2109909918769647616/0oOOGQYe_normal.jpg"
             },
-            "likeCount": 6014,
-            "retweetCount": 350,
+            "likeCount": 6103,
+            "retweetCount": 355,
             "replyCount": 22,
-            "viewCount": 128660,
+            "viewCount": 132052,
             "quoteCount": 5,
-            "bookmarkCount": 233,
+            "bookmarkCount": 238,
             "media": [],
             "poll": null,
             "entities": {
@@ -216,9 +367,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 234,
+          "retweetCount": 236,
           "replyCount": 0,
-          "viewCount": 53,
+          "viewCount": 56,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -245,13 +396,13 @@
               "username": "drunklibshill",
               "name": "Drunk Lib Shill",
               "verified": false,
-              "followersCount": 906,
+              "followersCount": 909,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2113472345104859136/nXhmQQi__normal.jpg"
             },
-            "likeCount": 11308,
-            "retweetCount": 234,
+            "likeCount": 11427,
+            "retweetCount": 236,
             "replyCount": 3,
-            "viewCount": 97612,
+            "viewCount": 98778,
             "quoteCount": 0,
             "bookmarkCount": 65,
             "media": [],
@@ -281,9 +432,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 194,
+          "retweetCount": 197,
           "replyCount": 0,
-          "viewCount": 53,
+          "viewCount": 55,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -313,12 +464,12 @@
               "followersCount": 129223,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2132865370830614528/ZrNhiR0u_normal.jpg"
             },
-            "likeCount": 908,
-            "retweetCount": 194,
+            "likeCount": 913,
+            "retweetCount": 197,
             "replyCount": 104,
-            "viewCount": 222921,
-            "quoteCount": 105,
-            "bookmarkCount": 353,
+            "viewCount": 225872,
+            "quoteCount": 107,
+            "bookmarkCount": 356,
             "media": [],
             "poll": null,
             "entities": {
@@ -351,9 +502,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 940,
+          "retweetCount": 952,
           "replyCount": 0,
-          "viewCount": 50,
+          "viewCount": 52,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -380,15 +531,15 @@
               "username": "MatinaStevis",
               "name": "Matina Stevis-Gridneff",
               "verified": true,
-              "followersCount": 92975,
+              "followersCount": 92984,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1917659328586170368/WGOPcsx9_normal.jpg"
             },
-            "likeCount": 4053,
-            "retweetCount": 940,
-            "replyCount": 438,
-            "viewCount": 1700915,
-            "quoteCount": 573,
-            "bookmarkCount": 1613,
+            "likeCount": 4101,
+            "retweetCount": 952,
+            "replyCount": 451,
+            "viewCount": 1816684,
+            "quoteCount": 581,
+            "bookmarkCount": 1632,
             "media": [],
             "poll": null,
             "entities": {
@@ -420,9 +571,9 @@
             "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
           },
           "likeCount": 0,
-          "retweetCount": 348,
+          "retweetCount": 368,
           "replyCount": 0,
-          "viewCount": 48,
+          "viewCount": 50,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -449,15 +600,15 @@
               "username": "MayorOfLA",
               "name": "Mayor Nithya Raman",
               "verified": true,
-              "followersCount": 657420,
+              "followersCount": 657491,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2132497216145387520/NYX4kjHU_normal.jpg"
             },
-            "likeCount": 3840,
-            "retweetCount": 348,
-            "replyCount": 134,
-            "viewCount": 249848,
-            "quoteCount": 68,
-            "bookmarkCount": 161,
+            "likeCount": 4106,
+            "retweetCount": 368,
+            "replyCount": 143,
+            "viewCount": 316485,
+            "quoteCount": 75,
+            "bookmarkCount": 176,
             "media": [
               {
                 "id": "2137965129723715584",
@@ -498,7 +649,7 @@
           "likeCount": 0,
           "retweetCount": 5,
           "replyCount": 0,
-          "viewCount": 43,
+          "viewCount": 44,
           "quoteCount": 0,
           "bookmarkCount": 0,
           "media": [],
@@ -527,13 +678,13 @@
               "username": "TheBasinLA",
               "name": "The Basin",
               "verified": true,
-              "followersCount": 5410,
+              "followersCount": 5414,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2088649543797673984/7FDzeNgM_normal.jpg"
             },
             "likeCount": 14,
             "retweetCount": 5,
             "replyCount": 0,
-            "viewCount": 2822,
+            "viewCount": 2857,
             "quoteCount": 1,
             "bookmarkCount": 4,
             "media": [],
@@ -547,145 +698,11 @@
             },
             "article": null
           }
-        },
-        {
-          "id": "2137680029907865946",
-          "text": "RT @LindseyPHorvath: A series of winter storms are forecasted for this week, with major rainfall Wednesday until Friday, including New Year…",
-          "url": "https://x.com/UnrigLA/status/2137680029907865946",
-          "lang": "en",
-          "createdAt": "2026-12-28T22:40:09.000Z",
-          "conversationId": "2137680029907865946",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16631,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 7,
-          "replyCount": 0,
-          "viewCount": 53,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "poll": null,
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "LindseyPHorvath"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2137678958086828044",
-            "text": "A series of winter storms are forecasted for this week, with major rainfall Wednesday until Friday, including New Year's Eve. \n\nLike we’ve seen in storms this year, significantly higher rainfall totals in foothill and mountain communities may especially impact burn scar areas. \n\nGet prepared, check on your neighbors, stay safe. \n\n⚠️📲Emergency Alerts: https://t.co/I7fILDf5DJ\n🪏Sandbags: https://t.co/9Wk4rPJ2VI\n☔Rain resources: https://t.co/A97UT3fziV",
-            "url": "https://x.com/LindseyPHorvath/status/2137678958086828044",
-            "lang": "en",
-            "createdAt": "2026-12-28T22:35:54.000Z",
-            "conversationId": "2137678958086828044",
-            "inReplyToId": null,
-            "author": {
-              "id": "192390432",
-              "username": "LindseyPHorvath",
-              "name": "Lindsey P. Horvath",
-              "verified": true,
-              "followersCount": 25266,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1679923512344195072/KpVxqEuQ_normal.jpg"
-            },
-            "likeCount": 13,
-            "retweetCount": 7,
-            "replyCount": 3,
-            "viewCount": 1198,
-            "quoteCount": 0,
-            "bookmarkCount": 0,
-            "media": [],
-            "poll": null,
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": [
-                "http://alert.lacounty.gov",
-                "http://pw.lacounty.gov/dsg/sandbags/",
-                "http://ready.lacounty.gov/rain"
-              ]
-            },
-            "article": null
-          }
-        },
-        {
-          "id": "2137642388676046888",
-          "text": "RT @AZinCLE: This feels like when some local PD posts a photo of a drug bust where they seized like 1 bag of weed and $500.",
-          "url": "https://x.com/UnrigLA/status/2137642388676046888",
-          "lang": "en",
-          "createdAt": "2026-12-28T20:10:35.000Z",
-          "conversationId": "2137642388676046888",
-          "inReplyToId": null,
-          "author": {
-            "id": "1022564507971801088",
-            "username": "UnrigLA",
-            "name": "Unrig LA",
-            "verified": false,
-            "followersCount": 16631,
-            "profileImageUrl": "https://pbs.twimg.com/profile_images/1179148691996721152/z38zFDv5_normal.jpg"
-          },
-          "likeCount": 0,
-          "retweetCount": 314,
-          "replyCount": 0,
-          "viewCount": 49,
-          "quoteCount": 0,
-          "bookmarkCount": 0,
-          "media": [],
-          "poll": null,
-          "entities": {
-            "hashtags": [],
-            "mentions": [
-              "AZinCLE"
-            ],
-            "urls": []
-          },
-          "article": null,
-          "quotedPost": null,
-          "retweetedPost": {
-            "id": "2137586557695533358",
-            "text": "This feels like when some local PD posts a photo of a drug bust where they seized like 1 bag of weed and $500.",
-            "url": "https://x.com/AZinCLE/status/2137586557695533358",
-            "lang": "en",
-            "createdAt": "2026-12-28T16:28:44.000Z",
-            "conversationId": "2137586557695533358",
-            "inReplyToId": null,
-            "author": {
-              "id": "770050195136667649",
-              "username": "AZinCLE",
-              "name": "Alex Z",
-              "verified": false,
-              "followersCount": 1083,
-              "profileImageUrl": "https://pbs.twimg.com/profile_images/1768086092861825024/YBW_VMRt_normal.jpg"
-            },
-            "likeCount": 3776,
-            "retweetCount": 314,
-            "replyCount": 24,
-            "viewCount": 46137,
-            "quoteCount": 4,
-            "bookmarkCount": 99,
-            "media": [],
-            "poll": null,
-            "entities": {
-              "hashtags": [],
-              "mentions": [],
-              "urls": []
-            },
-            "article": null
-          }
         }
       ],
       "meta": {
-        "requestId": "01a2c951-f8ec-7bab-89a9-84fda1ab35f9",
-        "nextCursor": "v2.13410LJNDkVQ-6yzwSnvIeA7IB3-y49_7jYdHpBtWkeqcijPz9qg7MF3G5CLWyj8nh1fxxNYBHrcBCJqNWiGqL6LHz9l1koQvqPePWNErWB8W-8YhuUhnCmrBgHxlw"
+        "requestId": "01a2cac9-ef63-7742-991e-42bcf56a010c",
+        "nextCursor": "v2.p_MLNt3R50q0jdYbcUdoTUVEsv3fK31VZCXyr-zMshvHLV3x-DtwG-jBuHkQd-9P0xYDrzuSpkABGXtmkXq70PnEWOiCiSK2Yi2c1eJyzuPOlvHGLUyv_FObnWqE_A"
       }
     }
   },
@@ -712,7 +729,7 @@
         "protected": false
       },
       "meta": {
-        "requestId": "01a2c952-00d0-7f11-8072-68dd5323f7e1"
+        "requestId": "01a2cac9-f8fb-7026-affc-e9712afc7d93"
       }
     },
     "posts": {
@@ -1082,7 +1099,7 @@
               "username": "rooflesser",
               "name": "landless is back",
               "verified": false,
-              "followersCount": 4732,
+              "followersCount": 4733,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/2096056141210062848/_-od5EMc_normal.jpg"
             },
             "likeCount": 5,
@@ -1152,7 +1169,7 @@
               "username": "StreetsblogLA",
               "name": "StreetsblogLA",
               "verified": false,
-              "followersCount": 213381,
+              "followersCount": 213385,
               "profileImageUrl": "https://pbs.twimg.com/profile_images/1542890723/streetsblog-la-twitter_normal.png"
             },
             "likeCount": 45,
@@ -1217,8 +1234,8 @@
         }
       ],
       "meta": {
-        "requestId": "01a2c952-00d4-7dd5-a2ce-80cd55544194",
-        "nextCursor": "v2.tIyFI99V1T3NyzP_rjSFJykIE5cjpuAk3Wxdrmt5DWi49RQ435Rxi2Zx8tvRqd3WckuathsYSUfuIN9wOeg-lBhJShpRenmXHI-X6pr7lTwC4WIuyAqUOStgd1cSEA"
+        "requestId": "01a2cac9-f8fa-7ebd-aca6-2d7e847b8f84",
+        "nextCursor": "v2.o1fsO6TfSnFBJhAgjKZm83xQroEYk7X2yxJ22nplIHMyzAKmCbZvRopSTYDtfE-qfU50Ctmtn_shDyooK0mGBGcbCSS4vhrb3Duspn4hVuj0k7j0gbUoXdopBq-f0w"
       }
     }
   }
